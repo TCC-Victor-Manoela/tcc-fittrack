@@ -1,83 +1,78 @@
-\chapter{Introdução}
-\label{1-introducao}
+﻿\chapter{Introdução}
+\label{cap:introducao}
 
-% Este capítulo deve apresentar uma visão geral do trabalho
-% Comece com uma contextualização ampla e vá afunilando até seu tema específico
+Este trabalho propõe o FitTrack, uma solução móvel baseada em Sistemas Multiagentes (SMA) para apoiar o monitoramento integrado de saúde, dieta e atividade física no contexto brasileiro. A proposta parte do problema da fragmentação das ferramentas digitais disponíveis, que normalmente tratam essas dimensões de forma isolada, e da dificuldade de transformar os dados registrados em orientações contextualizadas para o usuário. Neste capítulo, são apresentados a contextualização do problema, a questão de pesquisa, a justificativa, os objetivos, uma síntese da metodologia e a organização do trabalho.
 
 \section{Contextualização}
-\label{1-contextualizacao}
-% Apresente o contexto geral do problema
-% Descreva a área de pesquisa e sua relevância atual
+\label{sec:contextualizacao}
+A saúde e o bem-estar não se restringem à ausência de doenças. A Organização Mundial da Saúde define saúde como um estado de completo bem-estar físico, mental e social, e não apenas como a ausência de enfermidades \cite{oms1946}. Essa definição amplia o entendimento do domínio e indica que a manutenção da saúde envolve diferentes condições, comportamentos e experiências do indivíduo. Assim, o acompanhamento do próprio estado de saúde pode contribuir para que a pessoa reconheça mudanças em sua rotina, perceba padrões e tome decisões mais conscientes sobre seus hábitos.
 
-% Exemplo de como usar uma citação:
-\begin{citacao}
-A engenharia de software tem evoluído significativamente nos últimos anos \cite{inmetro2003}.
-\end{citacao}
+Entre os fatores associados ao bem-estar estão a alimentação, a prática de atividade física, o sono, a recuperação e o acompanhamento de indicadores corporais e fisiológicos. Essas dimensões não funcionam de maneira independente: alterações na alimentação podem influenciar a disposição para o exercício, a qualidade do sono pode afetar a recuperação e a prática de atividade física pode modificar necessidades nutricionais e outros indicadores de saúde. Por essa razão, o monitoramento isolado de apenas um comportamento oferece uma visão parcial da situação do usuário. Revisões sobre intervenções combinadas de atividade física, sono e dieta reforçam a importância de considerar esses fatores de forma articulada \cite{kankanhalli2019}.
 
-\section{Questionamentos}
-\label{1-questao}
-% Liste aqui as questões que seu trabalho pretende responder
-% Formule perguntas claras e objetivas
-% As questões devem estar alinhadas com seus objetivos
+O acompanhamento contínuo dessas dimensões também é relevante porque fatores de risco e de proteção para doenças crônicas se relacionam ao consumo alimentar, à atividade física e a outros comportamentos. Entretanto, monitorar esses dados exige registrá-los ao longo do tempo, interpretá-los em conjunto e compreender o contexto em que foram produzidos. Sem uma forma organizada de reunir os registros, o usuário pode acumular informações sem convertê-las em uma percepção útil sobre sua rotina.
+
+As tecnologias móveis constituem um meio relevante para esse acompanhamento porque estão presentes em atividades cotidianas e permitem registrar informações em diferentes momentos e locais. No Brasil, há mais de 200 milhões de smartphones em uso, o que evidencia a disponibilidade desse tipo de dispositivo como possível canal para aplicações de saúde \cite{vieira2022}. Aplicativos móveis podem apoiar o registro de refeições, exercícios e indicadores pessoais, além de apresentar ao usuário informações que antes poderiam permanecer dispersas ou difíceis de acompanhar.
+
+Apesar desse potencial, a existência de aplicativos móveis não garante um monitoramento acessível, integrado ou mantido ao longo do tempo. \citeonline{vieira2022} identificaram que usuários brasileiros de aplicativos de monitoramento de atividade física apresentavam, em geral, melhores condições socioeconômicas, educacionais e físicas do que os não usuários. \citeonline{livieri2025}, por sua vez, reuniram evidências de dificuldades de acesso, usabilidade, conectividade e confiança que podem contribuir para a interrupção do uso. Esses resultados indicam a necessidade de investigar soluções adequadas a diferentes perfis, sem pressupor antecipadamente que a simples integração de funcionalidades produzirá maior adesão.
+
+Outro problema observado é a fragmentação das soluções. Aplicativos de dieta, treino e saúde mantêm seus próprios registros e fluxos, sem compartilhar dados ou produzir uma interpretação conjunta. O benchmarking preliminar realizado pelos autores indicou a predominância de funcionalidades separadas, a inserção repetida de dados e a ausência de uma recomendação que considere os três pilares. Esse resultado é coerente com trabalhos que apontam a interoperabilidade como lacuna na avaliação de aplicativos de saúde \cite{lagan2020} e associam a sobrecarga de uso à redução do engajamento \cite{livieri2025}.
+
+Nesse contexto, os Sistemas Multiagentes apresentam-se como uma abordagem compatível com a natureza multidimensional do problema. Um SMA organiza o processamento em agentes autônomos, especializados em tarefas ou domínios específicos, que podem comunicar seus resultados e cooperar para alcançar um objetivo comum. No campo da saúde, \citeonline{humayun2022} propõem um sistema baseado em agentes para monitoramento médico, no qual diferentes agentes colaboram para oferecer serviços de saúde em tempo adequado. De forma semelhante, \citeonline{fernandesLucena2017} descrevem uma arquitetura de monitoramento remoto na qual agentes executam tarefas de monitoramento e notificação e podem reagir a mudanças no contexto do paciente.
+
+A principal contribuição dessa abordagem para o FitTrack está em distribuir a análise entre agentes especializados sem perder a visão integrada do usuário. O agente de dieta pode analisar adesão e macronutrientes, o de treino, volume, carga e esforço, o de saúde, sono, frequência cardíaca e recuperação e o orquestrador pode combinar os resultados, identificar conflitos e produzir uma orientação unificada. Essa organização trata as particularidades de cada domínio e preserva a análise conjunta \cite{humayun2022,fernandesLucena2017}.
+
+Embora existam trabalhos que utilizem SMA para monitoramento médico ou para a integração de dados de saúde, permanece a oportunidade de investigar uma solução móvel orientada ao automonitoramento cotidiano que reúna dieta, atividade física e indicadores de saúde em um mesmo fluxo de uso. O FitTrack é proposto neste espaço: não pretende substituir profissionais de saúde nem realizar diagnóstico clínico, mas apoiar o usuário na organização de seus dados e na compreensão de recomendações produzidas a partir deles. A questão de pesquisa decorre, portanto, da necessidade de verificar se uma arquitetura baseada em SMA pode integrar esses domínios de maneira adequada ao contexto de usuários brasileiros.
+
+\section{Questão de Pesquisa}
+\label{sec:questao-pesquisa}
+De que maneira um sistema baseado em uma arquitetura multiagente pode integrar o acompanhamento de alimentação, treinamento físico e indicadores de saúde, apresentando informações e recomendações compreensíveis e percebidas como adequadas às necessidades de seus usuários?
 
 \section{Justificativa}
-\label{1-justificativa}
-% Explique por que seu trabalho é importante
-% Apresente argumentos que justifiquem a pesquisa
+\label{sec:justificativa}
+A realização deste trabalho justifica-se, inicialmente, pela relevância de apoiar práticas de automonitoramento em saúde que considerem mais de uma dimensão da rotina do usuário. A literatura indica que os aplicativos de atividade física disponíveis ou utilizados no contexto brasileiro não alcançam de forma homogênea toda a população: no estudo de \citeonline{vieira2022}, os usuários identificados apresentaram características socioeconômicas, educacionais e físicas superiores às dos não usuários. Esse resultado reforça a necessidade de soluções que sejam compreensíveis, acessíveis e orientadas a diferentes perfis, em vez de pressuporem que o usuário já possui alta motivação, maior renda ou melhores condições de saúde.
 
-\begin{itemize}
-\item Primeiro argumento importante sobre a relevância do trabalho
-\item Segundo argumento importante sobre o impacto esperado
-\item Demais pontos que justificam a pesquisa
-\end{itemize}
+O benchmarking realizado para este trabalho contribui para delimitar essa necessidade de forma mais objetiva. Foram observadas as funcionalidades oferecidas por aplicações relacionadas à alimentação, ao treino e ao acompanhamento de saúde, considerando, entre outros aspectos, o registro dos dados, a visualização do histórico, a existência de metas, a geração de recomendações e a possibilidade de integração entre os módulos. A análise evidenciou que as soluções avaliadas tendem a privilegiar um pilar específico ou a exigir que o usuário mantenha registros em ferramentas diferentes. Como consequência, cabe ao próprio usuário consolidar informações, interpretar relações entre os dados e decidir como ajustar sua rotina. Os critérios adotados, as aplicações analisadas e os resultados do benchmarking serão detalhados no Capítulo 4, dedicado à Metodologia, enquanto o levantamento completo será apresentado no Apêndice A.
 
-% Exemplo de citação que reforce seus argumentos:
-\begin{citacao}
-O desenvolvimento contínuo de novas tecnologias demanda constante atualização das práticas de engenharia \cite{Sommerville2007}.
-\end{citacao}
+Do ponto de vista técnico e científico, a adoção de Sistemas Multiagentes é justificada pela correspondência entre a arquitetura proposta e a estrutura do problema. A separação entre agentes de dieta, treino e saúde favorece a especialização das análises, enquanto o agente orquestrador permite combinar resultados e tratar situações nas quais uma recomendação de um domínio entre em conflito com um indicador de outro. Trabalhos de monitoramento remoto baseados em SMA já demonstram a viabilidade de agentes autônomos para coletar, analisar e notificar informações de saúde \cite{fernandesLucena2017,humayun2022}. O FitTrack investiga a aplicação dessa ideia em um cenário de automonitoramento integrado, com foco no uso cotidiano por usuários brasileiros.
+
+A contribuição esperada consiste na especificação e no desenvolvimento de um sistema móvel que organize os três domínios e apresente recomendações unificadas, além da avaliação de sua utilização pelo público-alvo. A proposta não pretende produzir decisões clínicas nem substituir o acompanhamento profissional. A avaliação com usuários será utilizada para investigar a usabilidade da interface, a compreensão das informações e a adequação percebida dos fluxos e recomendações. A correção do funcionamento dos agentes e de sua integração será verificada separadamente por meio de testes técnicos e cenários controlados.
+
+A avaliação formativa de um protótipo de alta fidelidade permitirá observar como participantes aderentes ao público-alvo executam os principais fluxos propostos e interpretam as informações apresentadas. Os registros da observação poderão revelar dificuldades de interação, necessidades ainda não contempladas e oportunidades de refinamento antes da implementação integral da solução. Para orientar a caracterização do público-alvo e os critérios de seleção dos participantes, serão elaboradas personas representativas dos perfis de uso investigados.
 
 \section{Objetivos}
-\label{1-objetivos}
-% Apresente uma breve introdução aos objetivos do trabalho
-
+\label{sec:objetivos}
 \subsection{Objetivo Geral}
-\label{1-objetivos-gerais}
-% Descreva o objetivo principal do trabalho
-% Use verbos no infinitivo (desenvolver, analisar, propor, etc.)
+\label{subsec:objetivo-geral}
+Desenvolver e avaliar o FitTrack, uma aplicação móvel baseada em uma arquitetura multiagente para apoiar o acompanhamento integrado de alimentação, treinamento físico e indicadores de saúde.
 
 \subsection{Objetivos Específicos}
-\label{1-objetivos-especificos}
-% Liste os objetivos específicos que contribuirão para alcançar o objetivo geral
-
-\begin{itemize}
-\item Objetivos Específicos de viés Teórico:
+\label{subsec:objetivos-especificos}
 \begin{enumerate}
-\item Primeiro objetivo teórico (ex: analisar, investigar...)
-\item Segundo objetivo teórico (ex: comparar, avaliar...)
-\item Demais objetivos teóricos
+  \item Investigar os fundamentos do automonitoramento de alimentação, treinamento físico e indicadores de saúde, bem como a aplicação de Sistemas Multiagentes nesse contexto.
+  \item Identificar as necessidades do público-alvo e os requisitos funcionais e não funcionais do FitTrack com base na literatura e no benchmarking.
+  \item Projetar a arquitetura multiagente do FitTrack, contemplando agentes especializados e um agente orquestrador.
+  \item Projetar e avaliar um protótipo de alta fidelidade dos principais fluxos da aplicação com participantes aderentes ao público-alvo.
+  \item Implementar a aplicação e os componentes da arquitetura multiagente definidos para a solução.
+  \item Verificar o funcionamento dos agentes e a integração entre os módulos de alimentação, treinamento físico e saúde.
+  \item Avaliar a usabilidade, a compreensão das informações e a adequação percebida da solução junto ao público-alvo.
+  \item Analisar os resultados obtidos, identificando limitações e oportunidades de evolução.
 \end{enumerate}
-\item Objetivos Específicos de viés Prático:
-\begin{itemize}
-\item Objetivo prático (ex: implementar, desenvolver...)
-\end{itemize}
-\item Objetivos Específicos de viés Documental:
-\begin{itemize}
-\item Objetivo documental (ex: documentar, registrar...)
-\end{itemize}
-\end{itemize}
 
 \section{Metodologia}
-\label{1-metodologia}
-% Apresente um resumo da metodologia utilizada
-% Indique o tipo de pesquisa e principais métodos
-% Detalhe completo será feito no capítulo de metodologia
+\label{sec:metodologia-resumida}
+Quanto à natureza, esta pesquisa classifica-se como aplicada, pois busca produzir conhecimentos direcionados ao desenvolvimento de uma solução para o acompanhamento integrado de alimentação, treinamento físico e indicadores de saúde. Quanto aos objetivos, caracteriza-se como exploratória e descritiva, adotando uma abordagem quali-quantitativa. O caráter exploratório decorre da investigação da aplicação de uma arquitetura multiagente à integração desses domínios, enquanto o caráter descritivo está relacionado à observação e ao registro da interação dos participantes com a solução. A dimensão quantitativa compreenderá métricas de execução das tarefas e resultados dos instrumentos de avaliação adotados, a dimensão qualitativa abrangerá os registros de observação, o diário de campo e as respostas abertas dos participantes. As categorias de abordagem, natureza, objetivos e procedimentos seguem a classificação apresentada por \citeonline{gerhardtSilveira2009}.
 
-\section{Organização da Monografia}
-\label{1-organizacao}
-% Apresente a estrutura do trabalho, descrevendo brevemente cada capítulo
+A condução do trabalho será organizada em métodos de investigação, desenvolvimento e avaliação. A investigação será realizada por meio de pesquisa bibliográfica e benchmarking, utilizados para fundamentar o domínio, identificar soluções existentes e levantar requisitos. O desenvolvimento será orientado por uma adaptação do Scrum, contemplando, no TCC 1, a elaboração de um protótipo de alta fidelidade e, no TCC 2, a implementação da aplicação e da arquitetura multiagente. A avaliação será realizada por meio de um estudo observacional descritivo e transversal com participantes aderentes ao público-alvo, caracterizado com o apoio de personas. Durante sessões baseadas em tarefas previamente estabelecidas, serão registrados dados de observação e notas em diário de campo. Ao final, poderão ser utilizados questionários e entrevistas para investigar a usabilidade, a compreensão das informações e a adequação percebida da solução. O protocolo, a amostra, os instrumentos, os procedimentos éticos e a forma de análise serão detalhados no Capítulo 4.
+
+\section{Organização do Trabalho}
+\label{sec:organizacao-trabalho}
+Este trabalho está organizado em seis capítulos:
 
 \begin{itemize}
-\item Capítulo \ref{cap-referencial-teorico} \nameref{cap-referencial-teorico}: Fundamentação teórica do trabalho
-\item Capítulo \ref{cap-suporte-tecnologico} \nameref{cap-suporte-tecnologico}: Descrição das tecnologias utilizadas
-% Continue listando os demais capítulos
+  \item Capítulo 1 - Introdução: apresenta a contextualização do problema, a questão de pesquisa e as questões de desenvolvimento, a justificativa, os objetivos, a metodologia resumida e a organização do trabalho.
+  \item Capítulo 2 - Referencial Teórico: aborda bem-estar e automonitoramento em saúde, aplicações móveis, usabilidade e avaliação com usuários, fragmentação e adesão, fundamentos de Sistemas Multiagentes e trabalhos correlatos
+  \item Capítulo 3 - Suporte Tecnológico: descreve as tecnologias utilizadas no desenvolvimento do FitTrack, incluindo React Native, Supabase, as bases nutricionais e o framework de agentes selecionado.
+  \item Capítulo 4 - Metodologia: detalha a classificação da pesquisa, a pesquisa bibliográfica, os critérios do benchmarking, o Scrum Adaptado e o protocolo do estudo observacional, incluindo público-alvo, amostra, tarefas, registros de observação, diário de campo, instrumentos complementares e procedimentos de análise.
+  \item Capítulo 5 - Proposta do FitTrack: apresenta os requisitos, a arquitetura do Sistema Multiagente, os módulos de saúde, dieta e atividade física, o agente orquestrador e o projeto da interface móvel.
+  \item Capítulo 6 - Status do Trabalho: apresenta o andamento do projeto, os resultados obtidos ou esperados, as limitações identificadas e as possibilidades de continuidade da pesquisa.
 \end{itemize}

@@ -21,6 +21,12 @@
 % ---
 
 \newcommand{\curso}[1]{\def\imprimircurso{#1}}
+\newcommand{\autores}[2]{%
+	\def\imprimirautorUm{#1}%
+	\def\imprimirautorDois{#2}%
+	\def\imprimirautores{#1\\#2}%
+	\autor{\texorpdfstring{#1\\#2}{#1; #2}}%
+}
 
 \newcommand{\palavraChaveUm}[1]{\def\imprimirpalavrachaveum{#1}}
 \newcommand{\palavraChaveDois}[1]{\def\imprimirpalavrachavedois{#1}}
@@ -63,7 +69,7 @@
     \vspace*{\fill}
     
 	\begin{flushright}
-    	\textbf{{\large{Autor: \imprimirautor}}}
+		\textbf{{\large{Autores: \imprimirautores}}}
 		\par
     	\textbf{{\large{Orientador: \imprimirorientador}}}
 		\par

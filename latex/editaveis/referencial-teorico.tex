@@ -1,33 +1,234 @@
-\chapter{Referencial Teórico}
-\label{cap-referencial-teorico}
+﻿\chapter{Referencial Teórico}
+\label{cap:referencial-teorico}
 
-% Instruções gerais para o Referencial Teórico:
-% 1. Este capítulo deve apresentar a fundamentação teórica do seu trabalho
-% 2. Organize os conceitos do mais amplo para o mais específico
-% 3. Use citações para apoiar seus argumentos
-% 4. Crie seções lógicas e conectadas
-% 5. Mantenha o foco nos temas relevantes para seu trabalho
+Este capítulo apresenta os fundamentos teóricos que orientam o desenvolvimento e a avaliação do FitTrack. Inicialmente, são discutidos os conceitos de saúde, bem-estar e automonitoramento, com atenção à relação entre alimentação, atividade física e indicadores de saúde. Em seguida, são abordadas as aplicações móveis e a saúde digital, incluindo usabilidade, acessibilidade, prototipação e avaliação com usuários. Na sequência, discute-se a fragmentação das ferramentas de monitoramento e a importância da interoperabilidade e das recomendações contextualizadas. Por fim, são apresentados os fundamentos dos Sistemas Multiagentes e os trabalhos correlatos que ajudam a posicionar a proposta do FitTrack.
 
-\section{Primeiro Conceito Principal}
-\label{rt-conceito1}
-% Desenvolva aqui o primeiro conceito importante para seu trabalho
-% Use subseções se necessário para organizar melhor o conteúdo
+\section{Saúde, bem-estar e automonitoramento}
+\label{sec:saude-bem-estar}
+\subsection{Conceito Multidimensional de saúde e bem-estar}
+\label{subsec:conceito-saude}
+A compreensão do problema investigado exige, inicialmente, delimitar o que se entende por saúde e bem-estar. A Organização Mundial da Saúde define saúde como um estado de completo bem-estar físico, mental e social, e não apenas como a ausência de doença ou enfermidade \cite{oms1946}. Essa definição apresenta a saúde como uma condição ampla, relacionada às condições de vida, aos comportamentos e às relações estabelecidas pelos indivíduos, e não somente como um estado clínico a ser verificado em situações de doença.
 
-\begin{citacao}
-O desenvolvimento de modelos para turbulência tem sido um desafio constante na engenharia \cite{bordalo1989}.
-\end{citacao}
+A definição da OMS é relevante para este trabalho porque impede que o monitoramento seja reduzido a um único indicador. Peso, frequência cardíaca, consumo alimentar, volume de atividade física e qualidade do sono podem fornecer informações distintas sobre a rotina de uma pessoa, mas nenhum desses elementos, isoladamente, representa o seu bem-estar. O acompanhamento deve, portanto, considerar diferentes dimensões e reconhecer que os dados precisam ser interpretados de acordo com o contexto em que foram produzidos.
 
-\section{Segundo Conceito Principal}
-\label{rt-conceito2}
-% Desenvolva aqui o segundo conceito importante
-% Estabeleça conexões com o conceito anterior quando pertinente
+Nesse sentido, o bem-estar pode ser compreendido como uma condição dinâmica. Ele sofre influência de mudanças na rotina, no nível de atividade física, na alimentação, no descanso e em fatores sociais e psicológicos. Uma pessoa pode apresentar bom desempenho em uma dimensão e, simultaneamente, enfrentar dificuldades em outra. Essa característica reforça a necessidade de soluções capazes de reunir informações heterogêneas e apresentar uma visão que não seja limitada a uma única categoria de dado.
 
-\section{Terceiro Conceito Principal}
-\label{rt-conceito3}
-% Continue desenvolvendo os conceitos relevantes
-% Mantenha o foco na relevância para seu trabalho
+\subsection{Alimentação, atividade física e indicadores de saúde}
+\label{subsec:alimentacao-atividade-saude}
+A alimentação e a atividade física constituem comportamentos relevantes para a manutenção da saúde e para o acompanhamento da rotina. O registro alimentar permite observar o consumo de energia e nutrientes, a regularidade das refeições e a aderência a metas definidas pelo usuário. Já o registro de exercícios pode contemplar a frequência das sessões, o volume realizado, a intensidade percebida e a evolução do desempenho. Embora esses dados possuam finalidades específicas, sua interpretação pode ser favorecida quando eles são analisados conjuntamente.
 
-\section{Resumo do Capítulo}
-\label{rt-resumo}
-% Sintetize os principais conceitos discutidos
-% Estabeleça as conexões entre os diferentes tópicos abordados
+A relação entre as dimensões pode ser observada, por exemplo, quando uma alteração no sono ou na recuperação afeta a disposição para o treino, ou quando o aumento do volume de atividade física modifica as necessidades alimentares. \citeonline{kankanhalli2019} analisaram intervenções realizadas por meio de aplicativos para atividade física, sono e dieta e destacaram a importância de investigar as relações entre essas dimensões e as formas de personalização utilizadas. O resultado é pertinente ao FitTrack porque a proposta não se limita a registrar dados, mas busca relacioná-los para produzir uma orientação integrada. A relação entre alimentação, atividade física e indicadores de saúde é representada na Figura 1. As conexões indicam que alterações em uma dimensão podem influenciar as demais, reforçando a necessidade de uma visão integrada do automonitoramento.
+
+\begin{figure}[H]
+  \centering
+  \caption{Relação entre alimentação, atividade física e indicadores de saúde}
+  \label{fig:relacao-alimentacao-atividade-saude}
+  \includegraphics[width=0.42\textwidth,height=0.38\textheight,keepaspectratio]{figuras/relacao-alimentacao-atividade-saude}
+  \legend{Fonte: elaborado pelos autores (2026).}
+\end{figure}
+
+No contexto brasileiro, o Vigitel acompanha fatores de risco e proteção relacionados, entre outros aspectos, ao consumo alimentar e à prática de atividade física \cite{brasilVigitel2026}. Esses levantamentos demonstram a relevância de observar comportamentos cotidianos associados à saúde da população. O FitTrack não pretende substituir instrumentos epidemiológicos ou avaliações clínicas, mas utiliza a mesma compreensão geral de que hábitos e indicadores diversos precisam ser considerados na análise da saúde.
+
+É necessário destacar que os dados monitorados pelo sistema não devem ser interpretados como diagnóstico. A finalidade do FitTrack é organizar informações pessoais e apoiar o usuário na percepção de padrões e na compreensão de recomendações. Qualquer decisão clínica ou terapêutica deve continuar sob responsabilidade de profissionais habilitados, especialmente quando envolver sintomas, doenças ou mudanças relevantes no estado de saúde.
+
+\subsection{Automonitoramento e adesão a hábitos saudáveis}
+\label{subsec:automonitoramento-adesao}
+O automonitoramento consiste no acompanhamento realizado pelo próprio indivíduo sobre aspectos de sua rotina, por meio da observação, do registro e da análise de informações pessoais. No domínio da saúde, essa prática pode envolver o acompanhamento de refeições, exercícios, peso, sono, frequência cardíaca e outros indicadores. O registro contínuo permite comparar momentos diferentes e identificar padrões que dificilmente seriam percebidos por meio de observações pontuais.
+
+Entretanto, o automonitoramento também impõe custos ao usuário. A pessoa precisa inserir ou confirmar informações, compreender o significado dos registros e manter a prática ao longo do tempo. Quando o preenchimento é repetitivo, exige alternância entre várias ferramentas ou não produz um retorno compreensível, o registro pode ser percebido como uma obrigação adicional. Dessa forma, a utilidade de um sistema depende tanto da qualidade da análise quanto do esforço necessário para utilizá-lo.
+
+A revisão sistemática integrativa de \citeonline{fernandesMarin2018} aponta que aplicativos móveis podem auxiliar o controle da dieta e favorecer o gerenciamento de um estilo de vida saudável, mas seus efeitos tendem a ser mais expressivos entre pessoas motivadas e persistentes. Essa observação evidencia uma limitação importante: uma aplicação pode oferecer funcionalidades adequadas e ainda assim apresentar baixa adesão se não reduzir a fricção de uso ou não oferecer retorno percebido como útil.
+
+No FitTrack, a adesão é tratada como uma preocupação de projeto. A integração dos dados pretende reduzir a necessidade de consultar ferramentas diferentes, enquanto a apresentação de recomendações procura dar significado aos registros realizados. Essa decisão não permite afirmar que o sistema garantirá a mudança de comportamento, mas estabelece uma hipótese de projeto que será investigada por meio da avaliação com usuários reais.
+
+\section{Aplicações móveis e saúde digital}
+\label{sec:aplicacoes-saude-digital}
+\subsection{Saúde digital e Mobile Health}
+\label{subsec:mobile-health}
+A saúde digital compreende o uso de tecnologias digitais para apoiar atividades relacionadas à prevenção, ao cuidado, ao acompanhamento e à gestão da saúde. Dentro desse campo, o termo Mobile Health, ou mHealth, é utilizado para designar aplicações de saúde mediadas por dispositivos móveis, como smartphones e tablets. Esses dispositivos combinam capacidade de processamento, sensores, conectividade e interfaces de uso cotidiano, tornando possível registrar e consultar informações em diferentes contextos.
+
+A expansão desses dispositivos ampliou as possibilidades de acompanhamento fora de ambientes clínicos. Um aplicativo pode receber informações inseridas pelo usuário, dados produzidos por sensores ou dados provenientes de outros serviços. Também pode apresentar históricos, metas, alertas e recomendações. \citeonline{livieri2025} observam que as tecnologias digitais podem ampliar o controle dos pacientes sobre sua saúde e favorecer formas personalizadas de acompanhamento, embora persistam problemas de acesso, confiança, privacidade, usabilidade e adequação às necessidades dos usuários.
+
+O uso de smartphones é especialmente relevante no Brasil. \citeonline{vieira2022} destacam a existência de mais de 200 milhões de smartphones em uso no país e investigaram o perfil de adultos que utilizavam aplicativos para monitorar atividade física. O estudo encontrou 28,3\% de usuários na amostra analisada e identificou associação entre o uso e características como idade, escolaridade, condição socioeconômica, risco cardiovascular e qualidade de vida. Esses resultados indicam que a disponibilidade do dispositivo não significa que todos os grupos utilizem ou se beneficiem igualmente das aplicações.
+
+\subsection{Aplicativos móveis para dieta, atividade física e saúde}
+\label{subsec:aplicativos-saude}
+Aplicativos de dieta normalmente oferecem funcionalidades para registrar alimentos, refeições, calorias, macronutrientes e metas. Alguns utilizam bases de alimentos e permitem o acompanhamento de tendências ao longo do tempo. Aplicativos de atividade física, por sua vez, podem registrar exercícios, duração, distância, frequência, intensidade, carga e desempenho. Já aplicações voltadas ao monitoramento de saúde podem organizar peso, sono, frequência cardíaca, passos e outros indicadores.
+
+Essas aplicações podem auxiliar o gerenciamento de hábitos porque tornam o registro mais acessível e permitem consultar informações previamente armazenadas. A revisão de \citeonline{fernandesMarin2018} aponta que aplicativos de dieta podem atuar como facilitadores do gerenciamento de um estilo de vida saudável, inclusive quando relacionados a exercícios físicos. Contudo, a existência de funcionalidades de registro não resolve, por si só, o problema de interpretação dos dados ou de integração entre os diferentes domínios.
+
+A literatura brasileira também indica que as funcionalidades devem ser escolhidas considerando o perfil do público. \citeonline{ostolinDourado2025} investigaram preferências de adultos brasileiros com baixa aptidão cardiorrespiratória e observaram maior interesse por funções de monitoramento e feedback, enquanto recursos sociais e competitivos foram menos frequentes entre os participantes. Esse resultado orienta a proposta do FitTrack a priorizar informações pessoais, acompanhamento e recomendações, sem assumir que gamificação ou competição sejam elementos necessários para todos os usuários.
+
+No FitTrack, os três domínios serão reunidos em uma aplicação móvel, mas continuarão organizados em módulos especializados. Essa organização permite que cada tipo de informação seja tratado de acordo com suas particularidades, sem impedir que os resultados sejam combinados posteriormente. A definição das funcionalidades e dos fluxos de uso será aprofundada no Capítulo 5.
+
+\subsection{Usabilidade e experiência do usuário em aplicações de saúde}
+\label{subsec:usabilidade-saude}
+A usabilidade é um requisito fundamental em aplicações de saúde porque o usuário precisa realizar registros, localizar funcionalidades e compreender informações que podem influenciar decisões cotidianas. Uma interface difícil de utilizar pode provocar erros, aumentar o tempo necessário para executar tarefas e reduzir a continuidade dos registros. Em aplicações de automonitoramento, a avaliação deve considerar não apenas a execução técnica das funções, mas também a compreensão das informações e a percepção do usuário sobre os fluxos propostos.
+
+A avaliação de uma aplicação de saúde não deve considerar apenas sua aparência ou a presença de funcionalidades. \citeonline{lagan2020} propõem uma avaliação baseada em critérios como acessibilidade, privacidade e segurança, fundamentação clínica, engajamento e interoperabilidade. Esses critérios ajudam a compreender que uma aplicação pode ser tecnicamente funcional e, ainda assim, mostrar-se inadequada caso não seja acessível, confiável, compreensível ou capaz de se integrar a outras fontes de informação.
+
+\citeonline{livieri2025} identificaram problemas de usabilidade, conectividade, acesso e confiança entre os desafios percebidos pelos usuários de tecnologias digitais de saúde. Os autores também relacionam dificuldades de utilização ao abandono. No FitTrack, esses aspectos serão investigados por meio da observação da interação, de métricas associadas às tarefas e da percepção dos participantes, sem pressupor que uma avaliação pontual seja suficiente para demonstrar aumento de adesão ao longo do tempo.
+
+\subsection{Prototipação e avaliação com usuários}
+\label{subsec:prototipacao-avaliacao}
+A prototipação permite representar e examinar aspectos de uma solução interativa antes de sua implementação integral. O nível de fidelidade do protótipo influencia o comportamento dos participantes e suas avaliações subjetivas, razão pela qual sua escolha deve estar relacionada aos objetivos da avaliação \cite{sauerSonderegger2009}. No FitTrack, um protótipo de alta fidelidade será utilizado para representar os principais fluxos, conteúdos e comportamentos esperados da aplicação. Sua avaliação terá caráter formativo, buscando identificar dificuldades e orientar refinamentos na interface e nos requisitos antes do desenvolvimento completo.
+
+A usabilidade corresponde à capacidade de usuários específicos alcançarem objetivos determinados com eficácia, eficiência e satisfação em um contexto de uso definido \cite{iso2018}. Sua avaliação pode combinar a execução de tarefas representativas, a observação do comportamento e a coleta da percepção dos participantes. Em pesquisas de Interação Humano-Computador, a associação entre dados quantitativos e qualitativos permite examinar tanto o desempenho durante a interação quanto às dificuldades, interpretações e avaliações relatadas pelos usuários \cite{lazar2017}. Esses fundamentos orientam a avaliação dos fluxos centrais de automonitoramento integrados propostos para o FitTrack.
+
+As personas são modelos construídos a partir de padrões relevantes de comportamento, objetivos e necessidades dos usuários e podem apoiar decisões de projeto orientadas ao público-alvo \cite{cooper2014}. No FitTrack, elas serão utilizadas para representar perfis de uso e orientar a definição dos fluxos do protótipo. Entretanto, personas não correspondem aos participantes reais da pesquisa e não substituem a definição da população, da amostra ou dos critérios de seleção. O desenho do estudo observacional, as tarefas, os instrumentos de coleta, os procedimentos éticos e a análise dos dados serão apresentados no Capítulo 4.
+
+\section{Fragmentação e integração de dados em saúde}
+\label{sec:fragmentacao-integracao}
+\subsection{Fragmentação das ferramentas de monitoramento}
+\label{subsec:fragmentacao-ferramentas}
+A fragmentação ocorre quando informações relacionadas a um mesmo usuário são distribuídas entre aplicações, dispositivos ou serviços que não compartilham adequadamente seus dados. No monitoramento de saúde, essa situação pode aparecer quando a alimentação é acompanhada em uma aplicação, os exercícios em outra e o sono ou a frequência cardíaca em um dispositivo diferente. Cada ferramenta pode cumprir sua finalidade individual, mas o usuário permanece responsável por consolidar e interpretar o conjunto de informações. O Quadro 1 sintetiza as principais diferenças entre o acompanhamento realizado por aplicações isoladas e a proposta de monitoramento integrado discutida neste trabalho.
+
+\begin{quadro}[H]
+  \centering
+  \caption{Monitoramento fragmentado e monitoramento integrado}
+  \label{qua:monitoramento-fragmentado-integrado}
+  \begin{tabularx}{\textwidth}{|p{0.23\textwidth}|X|X|}
+    \hline
+    \textbf{Aspecto} & \textbf{Monitoramento fragmentado} & \textbf{Monitoramento integrado} \\ \hline
+    Registro de informações & Distribuído entre diferentes aplicações & Reunido em uma mesma solução \\ \hline
+    Visualização do histórico & Separada por domínio & Organizada de maneira conjunta \\ \hline
+    Interpretação dos dados & Realizada principalmente pelo usuário & Apoiada pela combinação das informações \\ \hline
+    Recomendações & Produzidas isoladamente & Contextualizadas a partir de diferentes domínios \\ \hline
+    Esforço de interação & Exige alternância entre ferramentas & Reduz a necessidade de consultar sistemas diferentes \\ \hline
+    Tratamento de conflitos & Não existe ou depende do usuário & Pode ser realizado por mecanismos de coordenação \\ \hline
+  \end{tabularx}
+  \legend{Fonte: elaborado pelos autores com base em \citeonline{lagan2020} e \citeonline{livieri2025}.}
+\end{quadro}
+A fragmentação também pode produzir repetição de tarefas. O usuário pode precisar cadastrar objetivos em mais de uma aplicação, repetir informações pessoais ou consultar vários históricos para compreender sua rotina. Além do esforço operacional, essa divisão dificulta a identificação de relações entre os dados. Uma queda no desempenho do treino, por exemplo, pode estar relacionada ao sono ou à alimentação, mas essa relação não será apresentada se cada dado permanecer isolado.
+
+A síntese de \citeonline{livieri2025} reúne relatos de dificuldades de acesso, problemas técnicos, frustração e abandono relacionados ao uso de tecnologias digitais em saúde. Embora a fragmentação seja apenas uma das dimensões desse problema, ela contribui para aumentar a complexidade da interação. A proposta do FitTrack parte dessa lacuna para investigar uma organização integrada do automonitoramento.
+
+\subsection{Interoperabilidade e integração de informações}
+\label{subsec:interoperabilidade}
+A interoperabilidade corresponde à capacidade de diferentes sistemas, componentes ou fontes trocarem informações e utilizá-las de maneira consistente. No domínio da saúde, ela envolve não apenas transportar dados, mas também preservar seu significado, sua origem, sua segurança e as permissões associadas ao uso. Uma integração adequada deve evitar que dados sejam duplicados ou interpretados de forma incompatível.
+
+\citeonline{lagan2020} incluem a interoperabilidade entre os critérios necessários para avaliar aplicações de saúde. Essa inclusão é relevante porque a qualidade de uma aplicação não depende somente daquilo que ocorre dentro de sua interface. Também é necessário considerar sua capacidade de participar de um ecossistema de informações, no qual os dados possam ser combinados de modo seguro e útil.
+
+No FitTrack, a integração é tratada em dois níveis. O primeiro corresponde à reunião dos registros de dieta, treino e saúde em uma visão comum do usuário. O segundo corresponde à combinação das análises realizadas pelos agentes especializados. Essa distinção é importante: armazenar dados em um mesmo sistema não é suficiente para produzir uma recomendação integrada, é necessário estabelecer uma forma de comunicação e coordenação entre as análises.
+
+\subsection{Recomendações contextualizadas}
+\label{subsec:recomendacoes-contextualizadas}
+Uma recomendação contextualizada é aquela que considera as condições relevantes para o usuário e para a situação analisada. No monitoramento integrado, uma recomendação não deve depender apenas de um valor isolado, como o número de calorias consumidas ou a carga utilizada em um exercício. Ela pode precisar considerar o histórico, a meta definida, a recuperação, o sono, a adesão e a relação entre os diferentes registros.
+
+A necessidade de contextualização aparece nos trabalhos de monitoramento remoto baseados em agentes. \citeonline{fernandesLucena2017} descrevem uma arquitetura capaz de reagir a mudanças no ambiente e de ajustar parâmetros de monitoramento, detecção de anomalias e notificação. Essa capacidade é compatível com o problema do FitTrack, no qual uma mesma recomendação pode ser adequada em um contexto e inadequada em outro.
+
+A recomendação integrada também precisa lidar com conflitos. Um agente de treino pode identificar condições para aumentar o volume de exercícios, enquanto o agente de saúde pode indicar sinais de recuperação insuficiente. Nessa situação, a solução não deve simplesmente exibir duas mensagens independentes. O agente orquestrador deve reunir os resultados, explicitar a prioridade adotada e produzir uma orientação coerente com os dados disponíveis.
+
+\section{Sistemas Multiagentes}
+\label{sec:sistemas-multiagentes}
+\subsection{Agentes de Software}
+\label{subsec:agentes-software}
+Um agente de software pode ser compreendido como uma entidade computacional situada em um ambiente, capaz de perceber informações, tomar decisões e executar ações de acordo com objetivos definidos. A autonomia é uma de suas características centrais: o agente pode realizar suas atividades sem que cada decisão dependa de uma intervenção humana direta, embora suas regras, limites e objetivos precisem ser previamente estabelecidos \cite{fernandesLucena2017}.
+
+Além da autonomia, agentes podem apresentar reatividade, proatividade e capacidade de comunicação. A reatividade corresponde à resposta a alterações percebidas no ambiente, a proatividade está relacionada à busca de objetivos, e a comunicação permite trocar informações com outros agentes ou com usuários. Essas características não devem ser tratadas como sinônimo de inteligência geral, mas como propriedades de uma entidade computacional projetada para executar responsabilidades delimitadas.
+
+No FitTrack, cada agente possui um domínio de atuação específico. O agente de dieta recebe e analisa dados alimentares, o agente de treino analisa dados de exercícios e o agente de saúde analisa indicadores relacionados à recuperação e ao estado físico. Essa separação permite definir responsabilidades mais claras e reduz a necessidade de concentrar todas as regras em um único componente.
+
+\subsection{Sistemas Multiagentes}
+\label{subsec:sma}
+Um Sistema Multiagentes é formado por um conjunto de agentes que interagem para realizar atividades ou resolver problemas. Segundo \citeonline{humayun2022}, um SMA pode ser entendido como um grupo de agentes autônomos que coordena suas atividades e, coletivamente, pode solucionar um problema que não seria resolvido da mesma forma por apenas um agente. A cooperação entre entidades especializadas é, portanto, um elemento central do paradigma.
+
+A utilização de múltiplos agentes é especialmente adequada para problemas que apresentam domínios diferentes, informações distribuídas e necessidade de coordenação. Cada agente pode possuir conhecimentos, regras e objetivos locais, enquanto o sistema define mecanismos para comunicação, negociação, cooperação ou coordenação. Essa característica diferencia um SMA de uma simples divisão de funções, pois as unidades precisam interagir para produzir um resultado conjunto.
+
+Em uma arquitetura centralizada, um componente principal pode concentrar a coleta, o processamento e a decisão sobre todos os dados. Em uma arquitetura multiagente, essas responsabilidades podem ser distribuídas entre agentes especializados. A distribuição não elimina a necessidade de coordenação; ao contrário, torna necessário definir como os agentes compartilharão resultados, como conflitos serão tratados e quais decisões permanecerão sob responsabilidade de cada componente. Conforme representado na Figura 2, um Sistema Multiagente distribui responsabilidades entre agentes que percebem informações do ambiente, executam atividades especializadas e comunicam seus resultados por meio de mecanismos de coordenação.
+
+\begin{figure}[H]
+  \centering
+  \caption{Estrutura conceitual de um Sistema Multiagente}
+  \label{fig:estrutura-sistema-multiagente}
+  \includegraphics[width=0.68\textwidth,height=0.32\textheight,keepaspectratio]{figuras/estrutura-sistema-multiagente}
+  \legend{Fonte: elaborado pelos autores com base em \citeonline{humayun2022} e \citeonline{fernandesLucena2017}.}
+\end{figure}
+
+\subsection{Características dos Sistemas Multiagentes aplicáveis ao FitTrack}
+\label{subsec:caracteristicas-sma-fittrack}
+A primeira característica relevante para o FitTrack é a especialização. Como dieta, treino e saúde possuem dados e regras diferentes, agentes especializados podem analisar cada domínio com maior clareza. Essa especialização não significa que os agentes atuarão de modo independente até o final do processo, pois seus resultados serão encaminhados ao agente orquestrador.
+
+A segunda característica é a comunicação. Os agentes precisam transmitir resultados, indicadores, alertas e justificativas em um formato compreensível para os demais componentes. A comunicação permite que uma análise de dieta seja considerada junto a uma análise de treino, por exemplo. Também possibilita que o orquestrador identifique quando os agentes apresentam recomendações incompatíveis.
+
+A terceira característica é a coordenação. O sistema precisa estabelecer uma ordem ou uma regra para combinar as análises. Em determinadas situações, uma indicação relacionada à recuperação pode ter prioridade sobre uma recomendação de aumento de carga. As regras de coordenação deverão ser especificadas no modelo da proposta e avaliadas nos cenários definidos pela metodologia.
+
+A quarta característica é a adaptabilidade ao contexto. Dados novos ou mudanças na situação do usuário podem alterar a recomendação final. \citeonline{fernandesLucena2017} mostram que sistemas de monitoramento podem utilizar agentes para responder a mudanças contextuais. No FitTrack, essa ideia será aplicada à análise conjunta do histórico e dos registros recentes, respeitando os limites definidos para o sistema.
+
+Por fim, a modularidade e a possibilidade de evolução são características importantes para o desenvolvimento. Um agente pode ser aperfeiçoado ou substituído sem exigir a reimplementação completa dos demais, desde que seus contratos de comunicação sejam preservados. Essa propriedade favorece a evolução futura do FitTrack, embora também exija cuidado com consistência, segurança e manutenção das interfaces entre os agentes. O Quadro 2 relaciona as principais características dos Sistemas Multiagentes às necessidades de integração investigadas pelo FitTrack.
+
+\begin{quadro}[H]
+  \centering
+  \caption{Características dos Sistemas Multiagentes relacionadas ao FitTrack}
+  \label{qua:caracteristicas-sma-fittrack}
+  \begin{tabularx}{\textwidth}{|p{0.19\textwidth}|p{0.31\textwidth}|X|}
+    \hline
+    \textbf{Característica} & \textbf{Conceito} & \textbf{Relação com o problema investigado} \\ \hline
+    Especialização & Distribuição de responsabilidades entre agentes & Permite tratar alimentação, treinamento e saúde segundo suas particularidades \\ \hline
+    Autonomia & Execução de atividades sem intervenção constante & Possibilita que cada agente processe dados de seu domínio \\ \hline
+    Comunicação & Troca de informações entre agentes & Permite combinar resultados de análises distintas \\ \hline
+    Coordenação & Organização das ações e decisões coletivas & Apoia o tratamento de recomendações conflitantes \\ \hline
+    Adaptabilidade & Reação a alterações no ambiente ou contexto & Permite considerar mudanças nos registros do usuário \\ \hline
+    Modularidade & Separação do sistema em componentes especializados & Facilita manutenção e evolução dos módulos \\ \hline
+  \end{tabularx}
+  \legend{Fonte: elaborado pelos autores com base em \citeonline{humayun2022} e \citeonline{fernandesLucena2017}.}
+\end{quadro}
+\subsection{Sistemas Multiagentes aplicados à saúde}
+\label{subsec:sma-saude}
+A aplicação de SMA à saúde é investigada porque o domínio envolve múltiplas fontes de dados, necessidade de acompanhamento contínuo e diferentes atores ou responsabilidades. \citeonline{humayun2022} apresentam um sistema no qual agentes coletam dados de pacientes, raciocinam de forma cooperativa e propõem ações para pacientes e profissionais. O trabalho demonstra a possibilidade de utilizar agentes para transformar dados de monitoramento em ações ou serviços de saúde.
+
+\citeonline{fernandesLucena2017} propõem o framework IoT4Health para apoiar aplicações de monitoramento remoto. A arquitetura utiliza componentes multiagentes capazes de executar tarefas de monitoramento e notificação de forma autônoma e sensível ao contexto. A proposta também evidencia que a integração com sensores e serviços de armazenamento pode ser organizada em camadas, mantendo os agentes responsáveis por interpretar e reagir às informações recebidas.
+
+Apesar da proximidade com o FitTrack, esses trabalhos concentram-se principalmente em monitoramento médico, pacientes remotos, sinais vitais e comunicação com profissionais ou serviços de saúde. O FitTrack se diferencia por tratar o automonitoramento cotidiano de dieta, treino e saúde em uma mesma experiência móvel. A contribuição investigada não é somente utilizar SMA na saúde, mas avaliar se a divisão entre agentes especializados e um agente orquestrador pode reduzir a fragmentação e melhorar a compreensão das recomendações pelo usuário.
+
+\section{Trabalhos correlatos}
+\label{sec:trabalhos-correlatos}
+\subsection{Sistemas Multiagentes aplicados ao monitoramento de saúde}
+\label{subsec:correlatos-sma-saude}
+O trabalho de \citeonline{humayun2022} é o principal trabalho correlato quanto ao uso de SMA para monitoramento de saúde. Sua proposta reúne agentes que coletam dados, cooperam na análise e oferecem ações a pacientes e profissionais. A relação com o FitTrack está na transformação de informações de saúde em recomendações por meio da cooperação entre agentes. A diferença está no foco: enquanto Humayun et al. tratam do monitoramento médico remoto, o FitTrack prioriza a integração de hábitos e indicadores do automonitoramento cotidiano.
+
+\citeonline{fernandesLucena2017} apresentam uma arquitetura flexível para aplicações de monitoramento remoto, com agentes capazes de executar tarefas de forma autônoma e reagir a mudanças de contexto. Esse trabalho contribui para a compreensão da autonomia, da modularidade e da adaptação contextual em sistemas de saúde. No FitTrack, essas ideias são reinterpretadas para organizar agentes de dieta, treino e saúde, sem estabelecer diagnóstico ou substituir profissionais.
+
+\subsection{Aplicações móveis de saúde no contexto brasileiro}
+\label{subsec:aplicacoes-brasil}
+\citeonline{vieira2022} investigaram o perfil de adultos brasileiros que utilizam aplicativos para monitorar atividade física. O estudo é relevante porque demonstra que o uso dessas aplicações não ocorre de forma homogênea e está associado a características demográficas, socioeconômicas e físicas. Essa evidência apoia a necessidade de considerar o contexto brasileiro e de avaliar a experiência de usuários reais durante o desenvolvimento do FitTrack.
+
+\citeonline{fernandesMarin2018} analisaram o uso de aplicativos móveis para controle de dietas em adultos. Os autores identificaram que essas aplicações podem auxiliar o gerenciamento de hábitos, especialmente entre usuários motivados e persistentes. O trabalho contribui para o módulo de dieta do FitTrack, mas não resolve a integração com os módulos de treino e saúde, que constitui uma preocupação central da presente proposta.
+
+\citeonline{ostolinDourado2025} analisaram as preferências de funcionalidades de aplicativos de atividade física entre adultos brasileiros com baixa aptidão cardiorrespiratória. O estudo contribui para a definição de funcionalidades orientadas ao monitoramento e ao feedback, além de indicar que recursos sociais e competitivos não são igualmente desejados por todos os públicos. Essa conclusão reforça a opção do FitTrack por priorizar acompanhamento individual e recomendações contextualizadas.
+
+Também foram identificados trabalhos brasileiros relacionados ao monitoramento de saúde e à promoção de hábitos saudáveis, como o B-Track, o FITDATA e o Evolua Saúde \cite{dias2024,ritter2016,santos2024}. Essas soluções demonstram o interesse nacional pelo uso de aplicações para acompanhamento de condições, atividade física e hábitos. Entretanto, conforme o levantamento realizado para este trabalho, elas não apresentam a mesma combinação de módulos de dieta, treino e saúde estruturados em uma arquitetura multiagente com um agente orquestrador.
+
+\subsection{Síntese dos trabalhos correlatos}
+\label{subsec:sintese-correlatos}
+A análise dos trabalhos correlatos permite identificar três grupos de contribuição. O primeiro grupo trata do uso de Sistemas Multiagentes em saúde e demonstra a viabilidade de agentes autônomos, comunicação e reação ao contexto. O segundo grupo investiga aplicações móveis para dieta e atividade física e evidencia o potencial dessas ferramentas para apoiar hábitos, mas também suas limitações quanto à adesão e à adequação ao público. O terceiro grupo discute a avaliação de aplicações de saúde, destacando critérios como acessibilidade, privacidade, engajamento e interoperabilidade.
+
+O FitTrack situa-se na interseção desses grupos. A proposta combina a arquitetura multiagente dos trabalhos de monitoramento, a mobilidade das aplicações de saúde e a necessidade de avaliação centrada no usuário. Seu diferencial investigativo está em estudar uma organização na qual agentes especializados analisam dieta, treino e saúde e um agente orquestrador integra os resultados em uma recomendação única. O Quadro 3 sintetiza as características dos trabalhos correlatos e permite posicionar a proposta do FitTrack em relação às soluções e pesquisas analisadas.
+
+\begin{quadro}[H]
+  \centering
+  \caption{Comparação entre os trabalhos correlatos e a proposta do FitTrack}
+  \label{qua:comparacao-trabalhos-correlatos}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{|p{3cm}|p{5cm}|p{2.5cm}|p{2cm}|p{3cm}|p{2.5cm}|p{5cm}|}
+    \hline
+    \textbf{Trabalho} & \textbf{Objeto principal} & \textbf{Integra dieta, treino e saúde} & \textbf{Utiliza SMA} & \textbf{Recomendações integradas} & \textbf{Contexto brasileiro} & \textbf{Forma de avaliação ou investigação} \\ \hline
+    Humayun et al. (2022) & Sistema de monitoramento médico baseado em agentes, empregado em contexto móvel & Não & Sim & Não & Não & Estudo de caso da arquitetura proposta \\ \hline
+    Fernandes e de Lucena (2017) & Framework para monitoramento remoto de pacientes por sensores, IoT e agentes & Não & Sim & Não & Não informado & Demonstração e instanciação técnica do framework \\ \hline
+    Vieira et al. (2022) & Uso de aplicativos existentes para monitoramento da atividade física & Não & Não & Não & Sim & Estudo transversal com 354 adultos brasileiros \\ \hline
+    Fernandes e Marin (2018) & Aplicativos móveis utilizados no controle de dietas & Não & Não & Não & Não & Revisão sistemática integrativa de 13 estudos \\ \hline
+    Ostolin e Dourado (2025) & Preferências dos usuários quanto às funcionalidades de aplicativos de atividade física & Não & Não & Não & Sim & Questionário aplicado a adultos brasileiros \\ \hline
+    FitTrack & Aplicação móvel proposta para automonitoramento integrado & Sim & Sim & Sim & Sim & Questionário aplicado a adultos brasileiros \\ \hline
+  \end{tabular}%
+  }
+  \legend{Fonte: elaborado pelos autores (2026).}
+\end{quadro}
+Essa síntese não substitui o benchmarking das aplicações existentes. O benchmarking será descrito no Capítulo 4, com seus critérios, aplicações analisadas e procedimentos, e apresentado integralmente no Apêndice A. Neste capítulo, os trabalhos correlatos são utilizados para fundamentar o problema, delimitar a contribuição do FitTrack e demonstrar como a proposta se relaciona com pesquisas anteriores.
+
+\section{Considerações Finais do Capítulo}
+\label{sec:consideracoes-finais-referencial}
+Este capítulo apresentou os fundamentos teóricos do FitTrack. Inicialmente, foi discutido que saúde e bem-estar possuem natureza multidimensional e que alimentação, atividade física, sono, recuperação e indicadores fisiológicos devem ser compreendidos de maneira relacionada. Em seguida, foram apresentadas as aplicações móveis e a saúde digital, destacando seu potencial para o automonitoramento e os desafios de usabilidade, acesso e adesão. Também foram discutidas a prototipação de alta fidelidade e a avaliação com usuários como recursos para observar a interação, identificar dificuldades e refinar a solução antes de sua implementação integral.
+
+Também foi discutido que a fragmentação entre ferramentas dificulta a consolidação e a interpretação dos dados. A interoperabilidade e a contextualização das recomendações foram apresentadas como requisitos importantes para uma visão integrada do usuário. Por fim, os Sistemas Multiagentes foram descritos como uma abordagem capaz de distribuir responsabilidades entre agentes especializados e coordenar seus resultados.
+
+Os trabalhos correlatos demonstram a relevância de aplicações móveis e de arquiteturas multiagentes no domínio da saúde, mas também evidenciam a oportunidade de investigar uma solução que integre alimentação, atividade física e indicadores de saúde em um mesmo fluxo de automonitoramento. A avaliação com usuários permitirá examinar a usabilidade, a compreensão das informações e a adequação percebida da solução, enquanto testes técnicos e cenários controlados serão necessários para verificar o funcionamento dos agentes e sua integração. O próximo capítulo apresenta as tecnologias que serão utilizadas para materializar e avaliar essa proposta.
