@@ -1,5 +1,6 @@
-*.eps
 *.pdf
+!latex/figuras/*.pdf
+latex/figuras/*-eps-converted-to.pdf
 *minted*
 TCC_*
 

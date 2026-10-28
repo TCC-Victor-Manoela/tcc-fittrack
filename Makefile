@@ -13,6 +13,3 @@ pdf:
 .PHONY: clean
 clean:
 	cd latex && make clean
-hooks:
-	chmod +x ./.githooks/post-commit.sh
-	ln -f ./.githooks/post-commit.sh .git/hooks/post-commit
