@@ -1,7 +1,7 @@
 \chapter{Suporte Tecnológico}
 \label{cap:suporte-tecnologico}
 
-Este capítulo apresenta o suporte tecnológico adotado para a modelagem, a prototipação, o desenvolvimento, a validação e a organização do FitTrack. As tecnologias foram agrupadas em apoio geral e modelagem; prototipação e validação com usuários; desenvolvimento do aplicativo; camada de agentes; dados de domínio; validação do Sistema Multiagente (SMA); e organização e apoio à pesquisa. Os Quadros~\ref{qua:spade-jade} e~\ref{qua:tecnologias-apoio}, dispostos ao final do capítulo, sintetizam o nome, a descrição, o endereço eletrônico e a versão de cada recurso. Em conformidade com a delimitação apresentada no Capítulo~\ref{cap:introducao}, a avaliação com usuários investiga os fluxos, a usabilidade, a compreensão das informações e a adequação percebida da solução, enquanto a corretude das funcionalidades dos agentes e de sua integração é verificada separadamente por testes técnicos executados em cenários controlados \textit{in silico}.
+Este capítulo apresenta o suporte tecnológico adotado para a modelagem, a prototipação, o desenvolvimento, a validação e a organização do FitTrack. As tecnologias foram agrupadas em \nameref{sec:apoio-geral-modelagem}; \nameref{sec:prototipacao-validacao-usuarios}; \nameref{sec:desenvolvimento-aplicativo}; \nameref{sec:camada-agentes}; \nameref{sec:dados-dominio}; \nameref{sec:validacao-sma}; \nameref{sec:organizacao-apoio-pesquisa}, e \nameref{sec:consideracoes-finais-suporte}. Os Quadros~\ref{qua:spade-jade} e~\ref{qua:tecnologias-apoio}, dispostos ao final do capítulo, sintetizam o nome, a descrição, o endereço eletrônico e a versão de cada recurso. Em conformidade com a delimitação apresentada no \hyperref[cap:introducao]{Capítulo 1}, a avaliação com usuários investiga os fluxos, a usabilidade, a compreensão das informações e a adequação percebida da solução, enquanto a corretude das funcionalidades dos agentes e de sua integração é verificada separadamente por testes técnicos executados em cenários controlados \textit{in silico}.
 
 \section{Apoio geral e modelagem}
 \label{sec:apoio-geral-modelagem}
@@ -11,12 +11,12 @@ As tecnologias desta seção apoiam atividades transversais do trabalho. Elas pe
 \subsection{GitHub}
 \label{subsec:github}
 
-O GitHub é uma plataforma de hospedagem de repositórios baseada no Git, sistema distribuído de controle de versões utilizado para registrar e gerenciar as alterações realizadas nos artefatos do projeto \cite{git2026,github2026}. No FitTrack, será utilizado para armazenar e versionar o código-fonte, apoiar a colaboração entre os autores e preservar o histórico de alterações. As Issues e o GitHub Projects organizarão tarefas, correções e critérios de aceite, enquanto o GitHub Actions executará automaticamente verificações e testes. Esses recursos apoiarão o Scrum Adaptado descrito na Seção~\ref{sec:metodologia-resumida}, permitindo acompanhar o backlog e os incrementos do projeto \cite{github2026}.
+O GitHub é uma plataforma de hospedagem de repositórios baseada no Git, sistema distribuído de controle de versões utilizado para registrar e gerenciar as alterações realizadas nos artefatos do projeto \cite{git2026,github2026}. No FitTrack, será utilizado para armazenar e versionar o código-fonte, apoiar a colaboração entre os autores e preservar o histórico de alterações. As Issues e o GitHub Projects organizarão tarefas, correções e critérios de aceite, enquanto o GitHub Actions executará automaticamente verificações e testes. Esses recursos apoiarão o Scrum Adaptado descrito na Seção~\ref{sec:metodologia-resumida}, permitindo acompanhar o \textit{backlog} e os incrementos do projeto \cite{github2026}.
 
 \subsection{Miro}
 \label{subsec:miro}
 
-O Miro é um quadro colaborativo \textit{on-line} que permite construir e revisar representações visuais. No FitTrack, a ferramenta será utilizada para elaborar diagramas UML, o modelo entidade-relacionamento, fluxos de interação e a visão em camadas da arquitetura. Os artefatos de modelagem que descrevem a proposta, posteriormente apresentados no Capítulo~\ref{cap:proposta-fittrack}, serão produzidos ou consolidados no Miro \cite{miro2026}.
+O Miro é um quadro colaborativo \textit{on-line} que permite construir e revisar representações visuais. No FitTrack, a ferramenta será utilizada para elaborar diagramas UML, o modelo entidade-relacionamento, fluxos de interação e a visão em camadas da arquitetura. Os artefatos de modelagem que descrevem a proposta, posteriormente apresentados no \hyperref[cap:proposta-fittrack]{Capítulo 5}, serão produzidos ou consolidados no Miro \cite{miro2026}.
 
 \subsection{LaTeX (MiKTeX 26.2 )}
 \label{subsec:latex-miktex}
@@ -26,7 +26,7 @@ O LaTeX é um sistema de preparação de documentos utilizado para estruturar te
 \section{Prototipação e validação com usuários}
 \label{sec:prototipacao-validacao-usuarios}
 
-A prototipação permite representar os fluxos principais do FitTrack antes da implementação integral do aplicativo. Nesta etapa, as ferramentas selecionadas apoiam tanto a construção do protótipo de alta fidelidade quanto a coleta de evidências sobre a interação dos participantes. Essa avaliação não é utilizada para demonstrar a corretude interna dos agentes, pois seu foco está na experiência de uso e na interpretação das informações apresentadas.
+A prototipação permite representar os fluxos principais do FitTrack antes da implementação integral do aplicativo. Nesta etapa, as ferramentas selecionadas apoiam a construção do protótipo de alta fidelidade, a execução das tarefas de usabilidade, a coleta das respostas dos participantes e a organização dos dados obtidos. Essa avaliação não é utilizada para demonstrar a corretude interna dos agentes, pois seu foco está na experiência de uso e na interpretação das informações apresentadas.
 
 \subsection{Figma}
 \label{subsec:figma}
@@ -38,9 +38,19 @@ A opção pela alta fidelidade está relacionada à necessidade de apresentar ao
 \subsection{Maze}
 \label{subsec:maze}
 
-O Maze é uma plataforma de pesquisa e testes de usabilidade que permite importar protótipos do Figma e organizar tarefas orientadas a objetivos. No FitTrack, cada participante realizará missões associadas aos fluxos principais do aplicativo. A plataforma fornece métricas como taxa de sucesso, abandono, taxa de cliques incorretos e duração média, além de registrar caminhos de navegação e respostas às perguntas incluídas no estudo \cite{maze2026}.
+O Maze é uma plataforma de pesquisa e testes de usabilidade que permite importar protótipos do Figma e organizar tarefas orientadas a objetivos. No FitTrack, cada participante realizará missões associadas aos fluxos principais do aplicativo. A plataforma fornece métricas como taxa de sucesso, abandono, taxa de cliques incorretos e duração média, além de registrar os caminhos de navegação percorridos durante as tarefas \cite{maze2026}.
 
-Os resultados do Maze serão interpretados em conjunto com os registros de observação, o diário de campo e as respostas dos participantes, em consonância com as categorias discutidas por \citeonline{kronbauer2012}. A plataforma integra o estudo observacional apresentado na Seção~\ref{sec:metodologia-resumida}, mas o protocolo, a amostra, as tarefas, os procedimentos de análise e os cuidados éticos serão detalhados no Capítulo~\ref{cap:metodologia}. O protótipo não solicitará a inserção de dados reais de saúde.
+Os resultados do Maze serão interpretados em conjunto com os registros de observação, o diário de campo e as respostas coletadas por meio do Google Forms, em consonância com as categorias discutidas por \citeonline{kronbauer2012}. A plataforma integra o estudo observacional apresentado na Seção~\ref{sec:metodologia-resumida}, mas o protocolo, a amostra, as tarefas, os instrumentos de coleta, os procedimentos de análise e os cuidados éticos serão detalhados no \hyperref[cap:metodologia]{Capítulo 4}. O protótipo não solicitará a inserção de dados reais de saúde.
+
+\subsection{Google Forms}
+\label{subsec:google-forms}
+
+O Google Forms é uma ferramenta para criação e aplicação de formulários on-line. No FitTrack, será utilizado para aplicar um questionário após a execução das tarefas no Maze, com o objetivo de registrar as respostas e as percepções dos participantes sobre a usabilidade, a compreensão das informações e a adequação percebida da solução \cite{googleForms2026}. O formulário não solicitará dados reais de saúde, e o instrumento, as questões, os procedimentos de aplicação e os cuidados éticos serão detalhados no \hyperref[cap:metodologia]{Capítulo 4}.
+
+\subsection{Google Sheets}
+\label{subsec:google-sheets}
+
+O Google Sheets é uma ferramenta de planilhas eletrônicas que permite organizar dados em tabelas e representá-los por meio de gráficos. As respostas coletadas no Google Forms podem ser armazenadas em uma planilha vinculada, mantendo os dados estruturados para tratamento posterior \cite{googleFormsResponses2026}. No FitTrack, o Google Sheets será utilizado para tabular as respostas do questionário, calcular medidas descritivas compatíveis com os dados coletados e produzir tabelas e gráficos para apresentação dos resultados \cite{googleSheetsCharts2026}. As respostas abertas serão organizadas para posterior análise qualitativa, conforme os procedimentos definidos no \hyperref[cap:metodologia]{Capítulo 4}.
 
 \section{Desenvolvimento do aplicativo}
 \label{sec:desenvolvimento-aplicativo}
@@ -74,14 +84,14 @@ Dados relativos à saúde são classificados como dados pessoais sensíveis pela
 \section{Camada de Agentes}
 \label{sec:camada-agentes}
 
-A camada de agentes é responsável por separar as análises de alimentação, atividade física e saúde e coordenar seus resultados. Para essa finalidade, foi selecionado o SPADE, \textit{framework} em Python voltado ao desenvolvimento de sistemas multiagentes com comunicação baseada no protocolo XMPP. A arquitetura detalhada, as mensagens e as regras do agente orquestrador serão apresentadas no Capítulo~\ref{cap:proposta-fittrack}.
+A camada de agentes é responsável por separar as análises de alimentação, atividade física e saúde e coordenar seus resultados. Para essa finalidade, foi selecionado o SPADE, \textit{framework} em Python voltado ao desenvolvimento de sistemas multiagentes com comunicação baseada no protocolo XMPP. A arquitetura detalhada, as mensagens e as regras do agente orquestrador serão apresentadas no \hyperref[cap:proposta-fittrack]{Capítulo 5}.
 
 \subsection{SPADE}
 \label{subsec:spade}
 
 O SPADE é um \textit{framework} de código aberto para o desenvolvimento de sistemas multiagentes em Python. Sua terceira geração foi descrita por \citeonline{palanca2020} como uma atualização orientada às necessidades contemporâneas desse tipo de sistema. A plataforma utiliza identificadores \textit{Jabber ID} (JID), compostos pelo nome do agente e pelo domínio do servidor, para identificar os participantes e estabelecer conexões autenticadas.
 
-O SPADE disponibiliza comportamentos cíclicos, periódicos, executados uma única vez e baseados em máquinas de estados finitos. A comunicação ocorre por mensagens entre os JIDs, e a execução assíncrona utiliza o mecanismo \textit{asyncio} do Python. No FitTrack, esses recursos darão suporte aos agentes especializados e ao agente orquestrador, operacionalizando as características de especialização, comunicação e coordenação descritas na Seção~\ref{subsec:caracteristicas-sma-fittrack}. A arquitetura e as responsabilidades detalhadas serão apresentadas no Capítulo~\ref{cap:proposta-fittrack}.
+O SPADE disponibiliza comportamentos cíclicos, periódicos, executados uma única vez e baseados em máquinas de estados finitos. A comunicação ocorre por mensagens entre os JIDs, e a execução assíncrona utiliza o mecanismo \textit{asyncio} do Python. No FitTrack, esses recursos darão suporte aos agentes especializados e ao agente orquestrador, operacionalizando as características de especialização, comunicação e coordenação descritas na Seção~\ref{subsec:caracteristicas-sma-fittrack}. A arquitetura e as responsabilidades detalhadas serão apresentadas no \hyperref[cap:proposta-fittrack]{Capítulo 5}.
 
 A escolha do SPADE também considerou o JADE, \textit{framework} consolidado em Java e aderente às especificações da Foundation for Intelligent Physical Agents (FIPA) \cite{bellifemine2003}. O Quadro~\ref{qua:comparacao-trabalhos-relacionados} sintetiza os critérios relevantes para o FitTrack.
 
@@ -140,12 +150,12 @@ A validação do SMA será conduzida separadamente da avaliação com usuários.
 \subsection{Abordagem \textit{in silico} e dados sintéticos}
 \label{subsec:abordagem-in-silico}
 
-Neste trabalho, \textit{in silico} designa a execução de cenários computacionais controlados com entradas, regras e resultados esperados previamente definidos. Os perfis sintéticos representarão combinações de alimentação, atividade física e indicadores de saúde sem corresponder a pessoas reais. Python, NumPy e pandas apoiarão a geração e a organização desses dados, com sementes pseudoaleatórias registradas para permitir a repetição dos testes. Os parâmetros dos perfis, as limitações dos dados sintéticos e o procedimento experimental serão detalhados no Capítulo~\ref{cap:metodologia} \cite{kaabachi2025}.
+Neste trabalho, \textit{in silico} designa a execução de cenários computacionais controlados com entradas, regras e resultados esperados previamente definidos. Os perfis sintéticos representarão combinações de alimentação, atividade física e indicadores de saúde sem corresponder a pessoas reais. Python, NumPy e pandas apoiarão a geração e a organização desses dados, com sementes pseudoaleatórias registradas para permitir a repetição dos testes. Os parâmetros dos perfis, as limitações dos dados sintéticos e o procedimento experimental serão detalhados no \hyperref[cap:metodologia]{Capítulo 4} \cite{kaabachi2025}.
 
 \subsection{Testes automatizados dos agentes}
 \label{subsec:testes-automatizados-agentes}
 
-O pytest será utilizado como estrutura principal de testes em Python \cite{pytest2026}. Como o SPADE executa comportamentos assíncronos, o pytest-asyncio permitirá testar corrotinas, espera por mensagens e encerramento de comportamentos \cite{pytestAsyncio2026}. Os testes verificarão as saídas dos agentes, a troca de mensagens e a decisão do agente orquestrador em cenários controlados. Os casos e critérios de aceitação serão especificados no Capítulo~\ref{cap:metodologia}.
+O pytest será utilizado como estrutura principal de testes em Python \cite{pytest2026}. Como o SPADE executa comportamentos assíncronos, o pytest-asyncio permitirá testar corrotinas, espera por mensagens e encerramento de comportamentos \cite{pytestAsyncio2026}. Os testes verificarão as saídas dos agentes, a troca de mensagens e a decisão do agente orquestrador em cenários controlados. Os casos e critérios de aceitação serão especificados no \hyperref[cap:metodologia]{Capítulo 4}.
 
 \subsection{SonarQube Cloud}
 \label{subsec:sonarqube-cloud}
@@ -155,17 +165,17 @@ O SonarQube Cloud é um serviço de inspeção contínua e análise estática de
 \subsection{Métricas de avaliação do Sistema Multiagentes}
 \label{subsec:metricas-avaliacao-sma}
 
-A avaliação técnica do FitTrack será organizada em três dimensões. A primeira corresponde à corretude funcional, verificada pela comparação entre as respostas produzidas pelos agentes e os resultados esperados em cenários controlados. A segunda contempla a comunicação e a coordenação do Sistema Multiagente, considerando a entrega das mensagens, o tratamento de recomendações conflitantes e o tempo de processamento. A terceira abrange a qualidade interna do código, considerando indicadores como cobertura de testes, duplicação, confiabilidade, segurança, manutenibilidade e quantidade de bugs. A seleção desses indicadores considera as abordagens de avaliação e qualidade de software, adaptadas às características do FitTrack \cite{marques2026,silva2025}. As métricas, fórmulas, repetições e critérios de aceitação serão detalhados no Capítulo~\ref{cap:metodologia}.
+A avaliação técnica do FitTrack será organizada em três dimensões. A primeira corresponde à corretude funcional, verificada pela comparação entre as respostas produzidas pelos agentes e os resultados esperados em cenários controlados. A segunda contempla a comunicação e a coordenação do Sistema Multiagente, considerando a entrega das mensagens, o tratamento de recomendações conflitantes e o tempo de processamento. A terceira abrange a qualidade interna do código, considerando indicadores como cobertura de testes, duplicação, confiabilidade, segurança, manutenibilidade e quantidade de bugs. A seleção desses indicadores considera as abordagens de avaliação e qualidade de software, adaptadas às características do FitTrack \cite{marques2026,silva2025}. As métricas, fórmulas, repetições e critérios de aceitação serão detalhados no \hyperref[cap:metodologia]{Capítulo 4}.
 
 \section{Organização e apoio à pesquisa}
 \label{sec:organizacao-apoio-pesquisa}
 
-O Microsoft Teams é utilizado nas reuniões e na comunicação regular da dupla com os orientadores \cite{teams2026}, enquanto o Telegram atende aos avisos gerais e aos contatos que demandam resposta rápida \cite{telegram2026}. A escrita compartilhada é realizada no Google Docs \cite{googleDocs2026}, e posteriormente passado para o LaTeX. O Zotero apoia a organização das referências \cite{zotero2026}, e o Google Acadêmico e o Portal de Periódicos CAPES são utilizados nas buscas bibliográficas \cite{googleScholar2026,capes2026}, cujo procedimento será detalhado no Capítulo~\ref{cap:metodologia}.
+O Microsoft Teams é utilizado nas reuniões e na comunicação regular da dupla com os orientadores \cite{teams2026}, enquanto o Telegram atende aos avisos gerais e aos contatos que demandam resposta rápida \cite{telegram2026}. A escrita compartilhada é realizada no Google Docs \cite{googleDocs2026}, e posteriormente passado para o LaTeX. O Zotero apoia a organização das referências \cite{zotero2026}, e o Google Acadêmico e o Portal de Periódicos CAPES são utilizados nas buscas bibliográficas \cite{googleScholar2026,capes2026}, cujo procedimento será detalhado no \hyperref[cap:metodologia]{Capítulo 4}.
 
 \section{Considerações finais do capítulo}
 \label{sec:consideracoes-finais-suporte}
 
-Este capítulo apresentou as tecnologias que sustentam o FitTrack. Inicialmente, GitHub, Miro e LaTeX foram relacionados ao versionamento, à modelagem e à preparação da monografia. Figma e Maze foram associados à prototipação e ao estudo observacional. Na sequência, Visual Studio Code, TypeScript, React Native, Expo e Supabase foram definidos como suporte ao desenvolvimento do aplicativo. A camada multiagente foi estruturada com SPADE, servidor XMPP embutido e bibliotecas Python, enquanto TACO e FoodData Central foram selecionados como fontes de composição de alimentos. Por fim, foram estabelecidos os recursos e as métricas para validação \textit{in silico}, testes automatizados, análise estática e organização da pesquisa. O Capítulo~\ref{cap:metodologia} detalha a metodologia e o protocolo de utilização dessas ferramentas, incluindo a construção dos cenários sintéticos, os critérios de avaliação técnica e os procedimentos do estudo com usuários.
+Este capítulo apresentou as tecnologias que sustentam o FitTrack. Inicialmente, GitHub, Miro e LaTeX foram relacionados ao versionamento, à modelagem e à preparação da monografia. Figma, Maze, Google Forms e Google Sheets foram associados à prototipação, à avaliação com usuários, à coleta das respostas dos participantes e à organização dos resultados do estudo observacional. Na sequência, Visual Studio Code, TypeScript, React Native, Expo e Supabase foram definidos como suporte ao desenvolvimento do aplicativo. A camada multiagente foi estruturada com SPADE, servidor XMPP embutido e bibliotecas Python, enquanto TACO e FoodData Central foram selecionados como fontes de composição de alimentos. Por fim, foram estabelecidos os recursos e as métricas para validação \textit{in silico}, testes automatizados, análise estática e organização da pesquisa. O \hyperref[cap:metodologia]{Capítulo 4} detalha a metodologia e o protocolo de utilização dessas ferramentas, incluindo a construção dos cenários sintéticos, os critérios de avaliação técnica e os procedimentos do estudo com usuários.
 
 \begin{center}
   \captionof{quadro}{Tecnologias de apoio ao desenvolvimento, validação e modelagem}
@@ -189,6 +199,8 @@ Este capítulo apresentou as tecnologias que sustentam o FitTrack. Inicialmente,
     LaTeX & Preparação e padronização da monografia & \url{https://www.latex-project.org} & MiKTeX 26.2 \\ \hline
     Figma & Design de interfaces e prototipação interativa & \url{https://www.figma.com} & Não se aplica \\ \hline
     Maze & Testes remotos de usabilidade sobre protótipos & \url{https://maze.co} & Não se aplica \\ \hline
+    Google Forms & Aplicação do questionário pós-teste e coleta das respostas dos participantes & \url{https://forms.google.com} & Não se aplica \\ \hline
+    Google Sheets & Organização, tabulação e representação gráfica dos resultados da avaliação & \url{https://sheets.google.com} & Não se aplica \\ \hline
     Visual Studio Code & Ambiente de edição e depuração & \url{https://code.visualstudio.com} & 1.146.0 \\ \hline
     Node.js e npm & Ambiente de execução e gerenciador de pacotes do aplicativo & \url{https://nodejs.org/} & 22.14.0 \\ \hline
     TypeScript & Linguagem com tipagem estática para o aplicativo & \url{https://www.typescriptlang.org} & 7.0.2 \\ \hline
