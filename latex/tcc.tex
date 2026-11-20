@@ -27,6 +27,8 @@
 \begin{document}
 
 \frenchspacing 
+\let\cleardoublepageoriginal\cleardoublepage
+\let\cleardoublepage\clearpage
 \imprimircapa
 \imprimirfolhaderosto*
 
@@ -44,6 +46,7 @@
 % \input{editaveis/simbolos}
 \input{fixos/indiceAutomatico}
 
+\let\cleardoublepage\cleardoublepageoriginal
 \textual
 \raggedbottom
 
