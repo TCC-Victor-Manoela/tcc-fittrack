@@ -1,7 +1,80 @@
 \begin{apendicesenv}
 \partapendices
 
-\chapter{Benchmarking}
+\chapter{\textit{Benchmarking} Comparativo - Avaliação Empírica}
 \label{ap:benchmarking}
+
+\section{Metodologia de Avaliação Empírica}
+
+O mercado de aplicativos voltados ao monitoramento de saúde e desempenho físico tem crescido de forma expressiva nos últimos anos, impulsionado pela popularização de dispositivos vestíveis e pela maior consciência dos usuários sobre hábitos saudáveis \cite{grandViewResearch2026}. Apesar da variedade de soluções disponíveis, a literatura e a análise prática do mercado evidenciam uma fragmentação significativa, onde os aplicativos existentes tendem a se especializar em apenas uma das três dimensões fundamentais do acompanhamento de saúde: alimentação, atividade física ou métricas de saúde \cite{kankanhalli2019,singh2024}. Isso exige que o usuário utilize múltiplas ferramentas simultaneamente e realize transferência manual de dados entre elas.
+
+Com o objetivo de identificar lacunas nas soluções existentes e fundamentar as decisões de projeto do FitTrack, foi conduzida uma avaliação empírica de aplicativos voltados ao monitoramento de saúde e desempenho físico. A seleção dos aplicativos avaliados partiu de um \textit{benchmarking} inicial que identificou sete ferramentas relevantes no mercado: MyFitnessPal\footnote{\cite{myFitnessPalGooglePlay2026,myFitnessPalAppStore2026}.}, Strong\footnote{\cite{strongAppStore2026}.}, Hevy\footnote{\cite{hevyGooglePlay2026,hevyAppStore2026}.}, WHOOP\footnote{\cite{whoopGooglePlay2026,whoopAppStore2026}. O uso do aplicativo requer o dispositivo vestível proprietário WHOOP, sem o qual o acesso às funcionalidades é inviabilizado.}, Bevel\footnote{\cite{bevelAppStore2026}.}, Tecnonutri\footnote{\cite{tecnonutriAppStore2026}.} e Dietbox\footnote{\cite{dietbox2026}. O acesso à plataforma apresentou restrições durante o período de avaliação, inviabilizando os testes empíricos.}.
+
+Desse conjunto, dois aplicativos foram excluídos da avaliação prática antes da execução dos testes. O WHOOP exige um dispositivo vestível proprietário para funcionar, o que inviabilizou sua instalação e uso sem o hardware correspondente. O Dietbox, por sua vez, apresentou restrições de acesso à plataforma durante o período de testes. Dessa forma, a avaliação empírica foi realizada sobre os outros cinco aplicativos.
+
+Os testes foram executados em 6 de setembro de 2026, nas plataformas iOS e Android, seguindo um roteiro estruturado de avaliação organizado em cinco dimensões: (i) Módulo de Alimentação; (ii) Módulo de Atividade Física; (iii) Métricas de Saúde; (iv) Integração e Inteligência, e (v) Experiência Geral. As três primeiras dimensões foram definidas com base na literatura sobre intervenções combinadas em saúde digital, que aponta alimentação, atividade física e métricas de saúde como os pilares fundamentais do monitoramento de saúde e performance \cite{kankanhalli2019}. As dimensões de Integração e Inteligência e Experiência Geral foram acrescentadas para contemplar aspectos relevantes ao escopo do FitTrack, sendo a primeira para avaliar a capacidade dos aplicativos de conectar os três pilares e oferecer suporte por inteligência artificial, elemento central da proposta de arquitetura multiagentes do sistema. Já a segunda para verificar critérios de usabilidade e acessibilidade no contexto brasileiro, como disponibilidade para iOS e Android e interface em português. Cada critério foi classificado em três categorias, definidas com base nos princípios de criação e classificação de categorias para análise de conteúdo sistematizados \cite{carlomagnoRocha2016}, onde temos: \textbf{Sim} (funcionalidade presente e acessível); \textbf{Não} (funcionalidade ausente), e \textbf{Parcial} (funcionalidade presente com restrições de acesso, como limitação ao plano pago ou funcionamento incompleto). A definição das categorias respeitou a Regra 1 - existência de critérios claros de inclusão e exclusão, de modo que cada funcionalidade pudesse ser classificada sem ambiguidade, a Regra 2 - exclusividade mútua, garantindo que nenhuma funcionalidade pudesse ser enquadrada em mais de uma categoria simultaneamente, e a Regra 4 - exaustividade, assegurando que as três categorias contemplassem todas as possibilidades observáveis de presença ou ausência de funcionalidade, com a categoria Parcial exercendo função residual para os casos que não se enquadrassem integralmente em Sim ou Não. Os resultados consolidados são apresentados na Tabela~\ref{tab:benchmarking-aplicacoes}.
+
+% O longtable sem legenda em suporte.tex incrementa silenciosamente o contador
+% de tabelas, embora o elemento correspondente seja legendado como quadro.
+\addtocounter{table}{-1}
+\begin{table}[H]
+  \centering
+  \caption{Comparação de funcionalidades entre os principais concorrentes do FitTrack avaliados empiricamente.}
+  \label{tab:benchmarking-aplicacoes}
+  \footnotesize
+  \setlength{\tabcolsep}{2pt}
+  \renewcommand{\arraystretch}{1.15}
+  \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}X>{\centering\arraybackslash}p{0.11\textwidth}>{\centering\arraybackslash}p{0.07\textwidth}>{\centering\arraybackslash}p{0.06\textwidth}>{\centering\arraybackslash}p{0.06\textwidth}>{\centering\arraybackslash}p{0.10\textwidth}>{\centering\arraybackslash}p{0.13\textwidth}}
+    \toprule
+    \textbf{Critério} & \resizebox{\linewidth}{!}{\textbf{MyFitnessPal}} & {\scriptsize\textbf{Strong}} & {\scriptsize\textbf{Hevy}} & {\scriptsize\textbf{Bevel}} & \resizebox{\linewidth}{!}{\textbf{Tecnonutri}} & {\scriptsize\textbf{FitTrack (proposta)}} \\ \midrule
+    \multicolumn{7}{l}{\textbf{MÓDULO DE ALIMENTAÇÃO}} \\ \midrule
+    Registro de refeições & \(\surd\) & X & X & \(\surd\) & \(\surd\) & \(\surd\) \\
+    Cálculo de macros & \(\surd\) & X & X & \(\surd\) & \(\surd\) & \(\surd\) \\
+    Base TACO / PT-BR & \(\surd\) & X & X & \(\surd\) & \(\surd\) & \(\surd\) \\
+    alimentação programada por semana & \(\surd\) & X & X & \textasciitilde & \textasciitilde & \(\surd\) \\
+    Entrada em ling. natural & \textasciitilde & X & X & \(\surd\) & \(\surd\) & \(\surd\) \\ \midrule
+    \multicolumn{7}{l}{\textbf{MÓDULO DE ATIVIDADE FÍSICA}} \\ \midrule
+    Log atividade física (séries/reps/carga) & \(\surd\) & \(\surd\) & \(\surd\) & \(\surd\) & \textasciitilde & \(\surd\) \\
+    RPE e estimativa de 1RM & X & \textasciitilde & \textasciitilde & \(\surd\) & X & \(\surd\) \\
+    Histórico/progressão de carga & X & \(\surd\) & \(\surd\) & \(\surd\) & X & \(\surd\) \\ \midrule
+    \multicolumn{7}{l}{\textbf{MÉTRICAS DE SAÚDE}} \\ \midrule
+    HRV & X & X & \textasciitilde & \(\surd\) & X & \(\surd\) \\
+    Qualidade do sono & \textasciitilde & X & X & \(\surd\) & X & \(\surd\) \\
+    Sync Apple/Health Connect & \(\surd\) & \(\surd\) & \(\surd\) & \(\surd\) & \(\surd\) & \(\surd\) \\ \midrule
+    \multicolumn{7}{l}{\textbf{INTEGRAÇÃO E INTELIGÊNCIA}} \\ \midrule
+    Integração alimentação + atividade física + saúde & \textasciitilde & X & X & \textasciitilde & X & \(\surd\) \\
+    Recomend. IA / coach auto. & X & X & X & \(\surd\) & \textasciitilde & \(\surd\) \\
+    Arquitetura multiagente & X & X & X & — & — & \(\surd\) \\ \midrule
+    \multicolumn{7}{l}{\textbf{EXPERIÊNCIA GERAL}} \\ \midrule
+    iOS e Android & \(\surd\) & \(\surd\) & \(\surd\) & \textasciitilde & \textasciitilde & \(\surd\) \\
+    Versão gratuita funcional & \(\surd\) & \textasciitilde & \textasciitilde & \textasciitilde & \(\surd\) & \(\surd\) \\
+    Interface em português & \(\surd\) & \(\surd\) & \(\surd\) & \(\surd\) & \(\surd\) & \(\surd\) \\ \bottomrule
+  \end{tabularx}
+  \par\smallskip
+  \raggedright\textit{Legenda: \(\surd\) Sim \quad \textasciitilde{} Parcial \quad X Não \quad — Não avaliado}
+  \legend{Fonte: elaborado pelos autores com base em avaliação empírica realizada em setembro de 2026.}
+\end{table}
+
+\section{Análise por Aplicativo}
+
+\begin{itemize}
+  \item \textbf{MyFitnessPal:} O MyFitnessPal é o aplicativo de maior abrangência entre os avaliados no que tange ao módulo de alimentação: oferece registro de refeições organizado por horário; cálculo de macronutrientes; base de alimentos em português com cobertura de itens da Tabela Brasileira de Composição de Alimentos (TACO), referência nacional desenvolvida pela Universidade Estadual de Campinas (UNICAMP) para padronização de dados nutricionais de alimentos consumidos no Brasil \cite{nepa2011}; alimentação programada por dia da semana, e entrada parcial em linguagem natural. No módulo de atividade física, porém, a ferramenta é limitada: registra sessões de exercício, mas não oferece acompanhamento de séries, repetições e carga com progressão estruturada, nem métricas como RPE (Rate of Perceived Exertion - escala subjetiva de esforço percebido durante o exercício) ou estimativa de 1RM (uma Repetição Máxima - carga máxima que um indivíduo consegue executar em um único movimento com técnica adequada). A qualidade do sono é monitorada apenas no plano Premium. Não há integração efetiva entre os módulos de alimentação, atividade física e saúde, e nenhuma recomendação automatizada por IA é oferecida na versão gratuita. O aplicativo atende bem ao usuário que busca controle alimentar, mas não supre a necessidade de um sistema integrado de performance.
+
+  \item \textbf{Strong:} O Strong posiciona-se exclusivamente como aplicativo de atividade física, sem funcionalidade alguma relacionada à alimentação ou às métricas de saúde além da integração com o Apple Health. Oferece \textit{log} de atividade física com séries, repetições e carga; histórico com progressão, e estimativa de 1RM disponível no plano pago. A ausência de módulo de alimentação e de qualquer integração entre pilares o torna inadequado como solução única para o acompanhamento integral da performance.
+
+  \item \textbf{Hevy:} Assim como o Strong, o Hevy é focado exclusivamente no módulo de atividade física e não apresenta funcionalidades de alimentação ou monitoramento de sono. Oferece \textit{log} de atividade física completo; progressão de carga, e estimativa parcial de 1RM. O HRV (Heart Rate Variability - Variabilidade da Frequência Cardíaca), métrica fisiológica que mensura as variações no intervalo de tempo entre batimentos cardíacos consecutivos e é amplamente utilizada como indicador de recuperação, estresse e saúde autonômica \cite{taskForce1996}, é capturado de forma parcial, provavelmente via integração com o Apple Health. A ausência de integração entre os pilares e de recursos de inteligência artificial reforça sua característica de ferramenta especializada, sem caráter integrador.
+
+  \item \textbf{Bevel:} O Bevel foi o aplicativo com maior cobertura funcional entre os avaliados. Apresenta módulo de alimentação com registro de refeições; cálculo de macros; base em português, e entrada em linguagem natural. Há o módulo de atividade física com \textit{log}; RPE; estimativa de 1RM, e progressão de carga. E, por fim, apresenta as métricas de saúde, incluindo HRV e qualidade do sono. Possui também recomendações por IA ou \textit{coach} automatizado. Contudo, a integração entre os módulos de alimentação, atividade física e saúde não pôde ser totalmente verificada devido a restrições do plano gratuito. A alimentação programada por semana funciona de forma parcial, é possível registrar consumo diário, mas não há funcionalidade clara para um nutricionista estruturar um plano semanal. Além disso, o aplicativo está disponível apenas para iOS, o que limita seu alcance no mercado brasileiro.
+
+  \item \textbf{Tecnonutri:} O Tecnonutri é uma solução focada em nutrição com boa cobertura do módulo de alimentação: registro de refeições por tipo (café, almoço, lanche, ceia); cálculo de macros; base de alimentos em português; entrada em linguagem natural, e um cardápio com datas de referência, embora a alimentação programada por semana funcione de forma parcial, pois o cardápio é inserido manualmente no registro do dia. O módulo de atividade física é superficial: permite registrar o tipo de atividade e a duração, usando esses dados apenas para estimar o gasto calórico, sem controle de séries, carga ou progressão. Não oferece HRV; qualidade do sono; nem integração entre pilares. O \textit{coach} por IA está disponível apenas no plano PRO. Assim como o Bevel, está disponível somente para iOS.
+\end{itemize}
+
+\section{Síntese Comparativa e Lacunas Identificadas}
+
+A análise empírica evidencia que nenhum dos aplicativos avaliados oferece, de forma integrada e acessível, os três pilares fundamentais do acompanhamento de saúde e desempenho físico: alimentação, atividade física e métricas de saúde. Os aplicativos especializados em atividade física: Strong e Hevy apresentam excelência no seu domínio, mas ignoram completamente a dimensão nutricional e, em grande medida, as métricas de saúde. O MyFitnessPal e o Tecnonutri cobrem bem o módulo de alimentação, mas oferecem suporte superficial ao atividade física e nenhuma integração real entre os pilares. O Bevel é o que mais se aproxima de uma solução integrada, mas apresenta limitações de acesso (apenas iOS), restrições no plano gratuito e ausência de planejamento dietético semanal estruturado.
+
+Do ponto de vista da inteligência artificial, apenas o Bevel e o Tecnonutri oferecem algum nível de recomendação automatizada, ambos de forma limitada ao plano pago. Nenhum dos aplicativos avaliados adota uma arquitetura multiagentes com agentes especializados por domínio, o que representa uma lacuna técnica relevante.
+
+No contexto brasileiro, a ausência de suporte à base TACO em aplicativos de atividade física, a indisponibilidade para Android de ferramentas como Bevel e Tecnonutri, e a falta de planejamento dietético semanal integrado ao acompanhamento de atividade física e saúde constituem as principais lacunas do mercado atual. O FitTrack propõe-se a mitigar essas lacunas por meio de uma arquitetura multiagentes que integra um agente de alimentação, um agente de atividade física, um agente de saúde e um agente orquestrador, com suporte à base TACO, planejamento semanal de alimentação, disponibilidade para iOS e Android e interface em português, posicionando-se como uma solução mais adaptada à realidade do usuário brasileiro.
 
 \end{apendicesenv}
