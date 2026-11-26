@@ -1,5 +1,9 @@
 \begin{apendicesenv}
+% Evita uma folha de paridade antes da abertura dos apêndices.
+\begingroup
+\let\cleardoublepage\clearpage
 \partapendices
+\endgroup
 
 \chapter{\textit{Benchmarking} Comparativo - Avaliação Empírica}
 \label{ap:benchmarking}
@@ -76,5 +80,7 @@ A análise empírica evidencia que nenhum dos aplicativos avaliados oferece, de 
 Do ponto de vista da inteligência artificial, apenas o Bevel e o Tecnonutri oferecem algum nível de recomendação automatizada, ambos de forma limitada ao plano pago. Nenhum dos aplicativos avaliados adota uma arquitetura multiagentes com agentes especializados por domínio, o que representa uma lacuna técnica relevante.
 
 No contexto brasileiro, a ausência de suporte à base TACO em aplicativos de atividade física, a indisponibilidade para Android de ferramentas como Bevel e Tecnonutri, e a falta de planejamento dietético semanal integrado ao acompanhamento de atividade física e saúde constituem as principais lacunas do mercado atual. O FitTrack propõe-se a mitigar essas lacunas por meio de uma arquitetura multiagentes que integra um agente de alimentação, um agente de atividade física, um agente de saúde e um agente orquestrador, com suporte à base TACO, planejamento semanal de alimentação, disponibilidade para iOS e Android e interface em português, posicionando-se como uma solução mais adaptada à realidade do usuário brasileiro.
+
+\input{editaveis/apendice-b}
 
 \end{apendicesenv}

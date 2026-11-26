@@ -160,48 +160,133 @@ A análise indicou a pertinência de reunir, em uma mesma aplicação, informaç
 \section{Estudo observacional}
 \label{sec:estudo-observacional}
 
-O estudo observacional foi realizado com o objetivo de compreender as práticas atuais do público-alvo e avaliar a adequação inicial da proposta do FitTrack. Essa etapa não teve como finalidade avaliar o funcionamento do SMA, uma vez que sua implementação ocorrerá no TCC 2. O estudo concentra-se na compreensão das necessidades dos usuários; na organização das funcionalidades, e na usabilidade do protótipo.
+O estudo observacional foi realizado no TCC 1 com o objetivo de compreender a interação de usuários com o protótipo de alta fidelidade do FitTrack e obter evidências preliminares sobre sua usabilidade; a compreensão das informações apresentadas, e a adequação percebida da proposta. A avaliação limitou-se ao protótipo, e não teve como finalidade verificar o funcionamento do Sistema Multiagentes (SMA), uma vez que sua implementação e validação técnica ocorrerão no TCC 2.
 
-A observação foi conduzida sem interferência nos hábitos de alimentação ou atividade física dos participantes. Não foram prescritos planos; exercícios; metas nutricionais, ou intervenções relacionadas à saúde. Os participantes apenas executaram tarefas no protótipo.
+A coleta foi realizada remotamente e compreendeu a apresentação do Termo de Consentimento Livre e Esclarecido (\hyperref[ap:tcle]{TCLE}), presente no Apêndice~\ref{ap:tcle}; a execução de tarefas no Maze, e o preenchimento posterior de um questionário no Google Forms. O protocolo foi organizado de forma que os resultados puderam ser analisados quantitativa e qualitativamente, relacionando o desempenho nas tarefas às percepções manifestadas pelos participantes.
+
+A observação não envolveu interferência nos hábitos de alimentação, atividade física ou acompanhamento de saúde dos participantes. Foram utilizados exclusivamente os dados de exemplo disponíveis no protótipo, sem a solicitação de informações pessoais de saúde.
 
 \subsection{Participantes}
 \label{subsec:participantes-estudo}
 
-A seleção foi realizada por conveniência, buscando participantes com características compatíveis com o público-alvo da proposta. Foram priorizadas pessoas maiores de 18 anos que acompanhem, ainda que parcialmente, informações relacionadas à alimentação, à atividade física ou às métricas de saúde, por meio de aplicações, dispositivos vestíveis, planilhas ou registros próprios.
+A seleção dos participantes foi não probabilística e por conveniência, considerando o tempo disponível para a realização do estudo. Houve a participação de aproximadamente 20 pessoas recrutadas na rede de contatos dos autores.
 
-A quantidade de participantes, suas características gerais e os critérios efetivamente aplicados serão apresentados junto aos resultados. Não foram coletadas informações clínicas desnecessárias para os objetivos da pesquisa.
+Foram selecionadas pessoas maiores de 18 anos que realizem algum tipo de acompanhamento relacionado à alimentação, à atividade física ou às métricas de saúde, por meio de aplicações, dispositivos vestíveis ou outros recursos. A identificação dessa compatibilidade ocorreu por meio de informações declaradas pelos próprios participantes antes da realização do estudo.
 
-Antes da participação, foi apresentada uma explicação sobre os objetivos do estudo; as atividades solicitadas, e a forma de utilização dos dados. As respostas foram analisadas de maneira agrupada, preservando a identidade dos participantes.
+Por se tratar de uma amostra por conveniência, o estudo não busca representatividade estatística; nem a generalização dos resultados para toda a população. Sua finalidade é obter evidências preliminares sobre a interação com o protótipo e identificar dificuldades, oportunidades de melhoria e percepções relacionadas à proposta do FitTrack.
 
 \subsection{Instrumentos e coleta de dados}
 \label{subsec:instrumentos-coleta-dados}
 
-A coleta foi organizada em dois momentos.
+A coleta de dados foi realizada por meio do Maze e do Google Forms. Antes de iniciar a avaliação, os participantes tiveram acesso ao \hyperref[ap:tcle]{TCLE}, que apresenta os objetivos do estudo; os procedimentos de coleta; o caráter voluntário da participação, e a possibilidade de desistência. O prosseguimento foi condicionado ao aceite digital do termo. O modelo utilizado está disponibilizado no Apêndice~\ref{ap:tcle}, sem respostas ou informações pessoais.
 
-O primeiro momento correspondeu à execução de tarefas em um protótipo de alta fidelidade desenvolvido no Figma e disponibilizado para avaliação por meio da plataforma Maze. O protótipo representa os principais fluxos previstos para o FitTrack, contemplando a visualização das informações do dia; o acompanhamento da alimentação; o acompanhamento da atividade física, e a consulta às métricas de saúde.
+Os registros de aceite e os demais dados brutos permanecerão sob responsabilidade dos autores. Os resultados serão apresentados de forma agregada, sem a divulgação de nomes, endereços de correio eletrônico ou outras informações que permitam identificar os participantes.
 
-As tarefas representaram ações centrais da proposta, como:
+Após o aceite, os participantes realizaram no Maze um teste composto por 11 tarefas representativas dos principais fluxos do protótipo. Nove tarefas foram configuradas como \textit{goal-based}, nas quais o participante deveria atingir uma tela ou um estado determinado, e duas foram configuradas como \textit{first-click}, destinadas a identificar onde o participante tocaria inicialmente diante de uma necessidade específica.
+
+O Quadro~\ref{qua:tarefas-teste-maze} apresenta as tarefas planejadas; seus objetivos, e os respectivos tipos de teste.
+
+\begin{quadro}[H]
+\centering
+\captionsetup{font=bf}
+\caption{Tarefas do teste de usabilidade no Maze}
+\label{qua:tarefas-teste-maze}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\centering\arraybackslash}p{0.12\textwidth}|}
+\hline
+\textbf{Tarefa} & \textbf{Objetivo} & \textbf{Tipo} \\ \hline
+1. Criar uma conta e chegar à tela inicial &
+Avaliar o fluxo inicial de cadastro e o acesso à tela principal &
+\textit{Goal-based} \\ \hline
+2. Salvar uma refeição de exemplo, planejar a alimentação da semana utilizando um modelo e retornar à tela inicial &
+Avaliar o registro de refeição, o planejamento semanal da alimentação e a indicação de conclusão na tela inicial &
+\textit{Goal-based} \\ \hline
+3. Criar uma rotina de exemplo e utilizar um modelo para planejar os treinos da semana &
+Avaliar a criação da rotina e o planejamento semanal de atividade física &
+\textit{Goal-based} \\ \hline
+4. Iniciar e finalizar o primeiro treino de exemplo &
+Avaliar o fluxo de execução e conclusão de uma atividade física &
+\textit{Goal-based} \\ \hline
+5. Registrar a primeira pesagem e retornar à tela inicial &
+Avaliar o registro inicial de peso e a indicação de conclusão dos primeiros passos &
+\textit{Goal-based} \\ \hline
+6. Entrar no FitTrack utilizando uma conta de exemplo &
+Avaliar o fluxo de autenticação de um usuário que já possui cadastro &
+\textit{Goal-based} \\ \hline
+7. Indicar onde tocaria primeiro para compreender os fatores que influenciaram a classificação moderada de recuperação &
+Avaliar a encontrabilidade das informações que explicam a sugestão do agente orquestrador &
+\textit{First-click} \\ \hline
+8. Indicar onde tocaria primeiro para consultar as refeições e o treino previstos para o dia &
+Avaliar a encontrabilidade do planejamento diário de alimentação e atividade física &
+\textit{First-click} \\ \hline
+9. Utilizar a sugestão de ajuste da carga, finalizar o treino de exemplo e retornar à tela inicial &
+Avaliar a compreensão e a utilização de uma sugestão do FitTrack relacionada à recuperação &
+\textit{Goal-based} \\ \hline
+10. Atualizar o jantar com 100 g de iogurte natural, salvar a alteração e retornar à tela inicial &
+Avaliar a edição de uma refeição já registrada &
+\textit{Goal-based} \\ \hline
+11. Registrar uma pesagem de 82,4 kg, consultar o valor no histórico completo e retornar à tela inicial &
+Avaliar o registro de peso e a recuperação posterior dessa informação no histórico &
+\textit{Goal-based} \\ \hline
+\end{tabularx}
+\legend{\textbf{Fonte:} \textnormal{Elaborado pelos autores (2026).}}
+\end{quadro}
+
+Durante o teste, foram apresentadas três perguntas em escala de sete pontos. A primeira foi exibida após a tarefa de registro da refeição e planejamento semanal da alimentação; a segunda, após o registro da primeira pesagem, e a terceira, após o registro e a consulta do peso no histórico. As perguntas foram:
+
 \begin{itemize}
-\item consultar o resumo diário;
-\item consultar ou registrar informações relacionadas à alimentação;
-\item consultar ou registrar uma atividade física;
-\item visualizar ou registrar métricas de saúde;
-\item interpretar uma recomendação apresentada pela aplicação, e
-\item navegar entre as quatro áreas principais do protótipo.
+\item ``Quão fácil ou difícil foi salvar a refeição e planejar a alimentação da semana?'';
+\item ``Quão fácil ou difícil foi registrar o primeiro peso e conferir a conclusão dos primeiros passos?'', e
+\item ``Quão fácil ou difícil foi registrar o peso e reencontrá-lo no histórico?''.
 \end{itemize}
 
-O segundo momento compreendereu um questionário sobre a experiência de uso. Essa etapa buscou identificar a compreensão das funcionalidades; as dificuldades de navegação; a percepção sobre a integração das informações, e a utilidade percebida da proposta.
+As respostas variam de 1, correspondente a ``Muito difícil'', a 7, correspondente a ``Muito fácil'', tendo o ponto intermediário identificado como ``Nem fácil nem difícil''.
+
+Ao término das tarefas, o Maze apresenta duas perguntas abertas:
+
+\begin{itemize}
+\item ``Com suas palavras, que mudança o FitTrack sugeriu para o treino e por qual motivo?'', e
+\item ``Em que momento você ficou em dúvida sobre o que fazer a seguir, se isso aconteceu?''.
+\end{itemize}
+
+A primeira pergunta busca verificar a compreensão da sugestão de ajuste da atividade física e da justificativa apresentada pelo FitTrack. A segunda busca identificar momentos de incerteza que possam não ser evidenciados apenas pelas métricas quantitativas.
+
+Para as tarefas do tipo \textit{goal-based}, foram considerados indicadores como a taxa de conclusão; o tempo de execução; a ocorrência de cliques incorretos, e os caminhos de navegação percorridos. Para as tarefas do tipo \textit{first-click}, foram observados o percentual de participantes que selecionaram inicialmente a área esperada e a distribuição dos primeiros cliques. Também foram consideradas as respostas às escalas de facilidade e às questões abertas apresentadas no Maze.
+
+Após a execução das tarefas, os participantes responderam a um questionário no Google Forms. O instrumento é composto pelas seguintes questões:
+
+\begin{enumerate}
+\item se o participante conseguiu interagir com o protótipo e realizar todas, parte ou nenhuma das tarefas;
+\item quão fácil ou difícil foi encontrar as telas necessárias;
+\item quão claro ficou quando o FitTrack registrou uma ação realizada no protótipo;
+\item quão claro ficou o motivo da sugestão de ajuste da carga do treino;
+\item quão útil seria acompanhar alimentação, atividade física e métricas de saúde em uma mesma aplicação;
+\item quais partes do FitTrack o participante utilizaria em sua rotina, permitindo a seleção de planejamento ou registro de refeições, planejamento ou registro de atividade física, acompanhamento de métricas de saúde, consulta às sugestões do FitTrack ou nenhuma das alternativas;
+\item em qual situação da rotina o FitTrack poderia ser útil, e
+\item qual alteração o participante realizaria no protótipo e por quê.
+\end{enumerate}
+
+As questões relacionadas à facilidade, clareza e utilidade utilizam escalas de cinco pontos, acompanhadas de uma alternativa para os casos em que o participante não tenha conseguido avaliar o item. As duas últimas questões são abertas, permitindo o registro de percepções e sugestões não contempladas pelas alternativas anteriores.
 
 \subsection{Análise dos dados}
 \label{subsec:analise-dados-estudo}
 
-Os dados quantitativos foram organizados por meio de estatística descritiva simples, considerando medidas como frequência; percentual; média, ou mediana, quando aplicável. Na avaliação do protótipo, podem ser observados indicadores como conclusão das tarefas; tempo de execução; desvios de navegação, e seleções incorretas.
+Os dados quantitativos foram organizados por meio de estatística descritiva simples. Foram consideradas frequências absolutas, percentuais e, quando aplicável, medidas de tendência central para sintetizar as respostas às escalas utilizadas no Maze e no Google Forms.
 
-As respostas abertas foram agrupadas por temas recorrentes, como dificuldades; expectativas; funcionalidades consideradas úteis, e sugestões de melhoria. A análise buscou identificar padrões que possam orientar ajustes no protótipo e na proposta.
+A análise foi conduzida em quatro etapas. Inicialmente, registrou-se a quantidade de participantes que concluíram integral ou parcialmente a avaliação. Em seguida, foram analisados os resultados das tarefas do Maze, considerando os indicadores compatíveis com cada tipo de teste.
 
-Os resultados do estudo também poderão apoiar a elaboração ou o refinamento das personas do projeto. As personas deverão sintetizar comportamentos observados no conjunto de participantes, sem representar diretamente uma pessoa específica.
+Nas tarefas do tipo \textit{goal-based}, a taxa de conclusão foi utilizada para identificar se os participantes conseguiram alcançar o objetivo proposto. O tempo de execução, os cliques incorretos e os caminhos percorridos foram utilizados como indicadores complementares, pois uma tarefa pode ser concluída mesmo quando o participante enfrentar dificuldades ou realizar desvios durante a navegação.
 
-As alterações no protótipo foram priorizadas considerando a frequência dos problemas, sua influência sobre a realização das tarefas e sua relação com os objetivos do FitTrack. A avaliação permitiu analisar a interface e a compreensão da proposta, mas não constitui evidência de validação do SMA.
+Nas tarefas do tipo \textit{first-click}, foi verificado se o primeiro toque ocorreu na área esperada. A distribuição dos primeiros cliques foi examinada para identificar elementos que possam competir pela atenção do participante ou dificultar a localização das informações relacionadas à recuperação, à alimentação e à atividade física.
+
+As respostas às escalas apresentadas no Maze foram utilizadas para complementar os indicadores de desempenho com a percepção de facilidade dos participantes. Dessa maneira, foi possível identificar situações nas quais uma tarefa tenha sido concluída, mas ainda tenha sido percebida como difícil.
+
+Na terceira etapa, foram analisadas as respostas do questionário posterior. As questões fechadas foram organizadas por frequência e percentual; enquanto as respostas de múltipla seleção foram agrupadas de acordo com as funcionalidades indicadas. As respostas abertas foram examinadas e agrupadas por temas recorrentes, como dificuldades de navegação; clareza das informações; compreensão das sugestões; utilidade percebida, e propostas de alteração.
+
+Por fim, foi realizada uma análise integrada dos resultados do Maze e do Google Forms. Um problema foi considerado mais relevante quando ocorre de maneira recorrente, impedindo ou dificultando a conclusão de uma tarefa; provocando caminhos de navegação inadequados, ou também quando mencionado nas respostas dos participantes. Os resultados foram utilizados para identificar ajustes no protótipo e priorizá-los conforme sua frequência; seu impacto sobre a realização das tarefas, e sua relação com os objetivos do FitTrack.
+
+Os resultados serão apresentados de forma agregada no Capítulo~\ref{cap:proposta-fittrack}. Não serão divulgados nomes, endereços de correio eletrônico ou dados pessoais. Caso seja necessário utilizar algum trecho de resposta aberta, serão removidas informações que possam permitir a identificação de seu autor.
 
 \section{Organização do desenvolvimento}
 \label{sec:organizacao-desenvolvimento}
