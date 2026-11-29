@@ -42,15 +42,15 @@ O caráter descritivo está relacionado ao registro e à análise das caracterí
 \subsection{Procedimentos}
 \label{subsec:procedimentos-pesquisa}
 
-Quanto aos procedimentos, o trabalho utiliza pesquisa bibliográfica; \textit{benchmarking}; estudo observacional e, no TCC 2, experimentação computacional \textit{in silico}.
+Quanto aos procedimentos, o trabalho utiliza pesquisa bibliográfica; \textit{benchmarking}; estudo observacional e, no TCC 2, análise \textit{in silico}.
 
 A pesquisa bibliográfica fornece a fundamentação necessária para compreender os conceitos relacionados a aplicações digitais de saúde; fragmentação de informações; adesão dos usuários; Sistemas Multiagentes; validação \textit{in silico}, e geração de dados sintéticos.
 
 O \textit{benchmarking} permite identificar funcionalidades, características e limitações de aplicações existentes relacionadas à alimentação, à atividade física e ao monitoramento de saúde.
 
-O estudo observacional busca caracterizar o público-alvo; compreender suas práticas de acompanhamento, e avaliar a usabilidade e a compreensão da proposta por meio de um protótipo de alta fidelidade.
+O estudo observacional busca caracterizar o público-alvo; compreender suas práticas de acompanhamento, e avaliar a usabilidade e a compreensão da proposta, no caso desse trabalho, por meio de um protótipo de alta fidelidade.
 
-Por fim, a experimentação computacional \textit{in silico}, prevista para o TCC 2, será utilizada para avaliar o comportamento dos agentes em cenários controlados e construídos com dados sintéticos. Essa etapa não será confundida com a avaliação do protótipo realizada com participantes reais: no TCC 1, os participantes avaliarão a proposta e sua interação; no TCC 2, os cenários sintéticos serão utilizados para avaliar tecnicamente o SMA.
+Por fim, a análise \textit{in silico}, prevista para o TCC 2, será utilizada para avaliar o comportamento dos agentes em cenários controlados e construídos com dados sintéticos. Essa etapa não será confundida com a avaliação do protótipo realizada com participantes reais: no TCC 1, os participantes avaliarão a proposta e sua interação; no TCC 2, os cenários sintéticos serão utilizados para avaliar tecnicamente o SMA.
 
 \section{Pesquisa bibliográfica}
 \label{sec:pesquisa-bibliografica}
@@ -60,7 +60,7 @@ A pesquisa bibliográfica foi realizada com o objetivo de reunir a fundamentaç�
 \item fragmentação de ferramentas digitais de saúde e seus efeitos sobre a adesão dos usuários;
 \item Sistemas Multiagentes aplicados à saúde e ao bem-estar;
 \item aplicações voltadas ao acompanhamento da alimentação e da atividade física;
-\item validação \textit{in silico} de sistemas computacionais, e
+\item análise \textit{in silico} de sistemas computacionais, e
 \item geração de dados sintéticos em saúde.
 \end{itemize}
 
@@ -109,7 +109,7 @@ S12 & (``dados sintéticos'' OR ``simulação'') AND (``saúde'' OR ``sistema de
 \legend{Fonte: elaborado pelos autores (2026).}
 \endgroup
 
-Os quantitativos apresentados no Quadro~\ref{qua:resultados-buscas-bibliograficas} correspondem aos resultados obtidos após a aplicação dos filtros disponíveis em cada mecanismo de busca. Em ambas as fontes, delimitou-se o período de publicação entre 2015 e 2026. No Portal de Periódicos CAPES, aplicou-se também o filtro de acesso aberto. No Google Acadêmico, devido à ausência de um filtro específico e confiável para essa condição, a disponibilidade do texto completo foi verificada posteriormente, durante a seleção dos trabalhos. Os valores representam o total retornado antes da aplicação dos demais critérios de inclusão e exclusão.
+Os quantitativos apresentados no Quadro~\ref{qua:resultados-buscas-bibliograficas} correspondem aos resultados obtidos após a aplicação dos filtros disponíveis em cada mecanismo de busca. Em ambas as fontes, delimitou-se o período de publicação entre 2015 e 2026. No Portal de Periódicos CAPES, aplicou-se também o filtro de acesso aberto. No Google Acadêmico, devido à ausência de um filtro específico e confiável para essa condição, a disponibilidade do texto completo foi verificada posteriormente, durante a seleção dos trabalhos. Os valores correspondem ao total informado pelos mecanismos de busca após a aplicação dos filtros descritos. Para a triagem inicial, foram consultados aproximadamente 30 resultados por consulta, seguindo a ordem de relevância apresentada pela plataforma. Os critérios de inclusão e exclusão foram aplicados a esse conjunto.
 
 \subsection{Critérios de seleção}
 \label{subsec:criterios-selecao}
@@ -118,7 +118,7 @@ Foram definidos os seguintes critérios de inclusão:
 \begin{itemize}
 \item[I1:] publicações disponíveis em português, inglês ou espanhol;
 \item[I2:] publicações com texto completo disponível em acesso aberto ou pelo Portal de Periódicos CAPES;
-\item[I3:] trabalhos que abordem ao menos um dos temas centrais desta pesquisa: Sistemas Multiagentes; monitoramento de saúde ou atividade física por aplicações; acompanhamento da alimentação; fragmentação de ferramentas digitais e adesão dos usuários; validação \textit{in silico}; ou geração de dados sintéticos em saúde;
+\item[I3:] trabalhos que abordem ao menos um dos temas centrais desta pesquisa: Sistemas Multiagentes; monitoramento de saúde ou atividade física por aplicações; acompanhamento da alimentação; fragmentação de ferramentas digitais e adesão dos usuários; análise \textit{in silico}, ou geração de dados sintéticos em saúde;
 \item[I4:] artigos publicados em periódicos com revisão por pares ou em anais de conferências científicas reconhecidas, e
 \item[I5:] trabalhos publicados a partir de 2015, com exceção de obras anteriores consideradas fundamentais para a compreensão dos Sistemas Multiagentes ou de outros conceitos centrais.
 \end{itemize}
@@ -140,11 +140,21 @@ Esses critérios não foram aplicados às referências das tecnologias utilizada
 \subsection{Seleção dos trabalhos}
 \label{subsec:selecao-trabalhos}
 
-A seleção começou pela leitura dos títulos e resumos retornados pelas buscas. Os trabalhos considerados compatíveis com os temas da pesquisa foram submetidos a uma leitura exploratória de sua introdução, metodologia, resultados e conclusões. A leitura integral foi realizada quando a publicação apresentava contribuição direta para a fundamentação teórica; para a caracterização do problema, ou para as decisões metodológicas e tecnológicas do FitTrack.
+A seleção começou pela leitura dos títulos e resumos dos 30 primeiros resultados de cada consulta, conforme a ordem de relevância apresentada pelo respectivo mecanismo de busca. Os critérios de inclusão e exclusão foram aplicados a esse conjunto. Os trabalhos considerados compatíveis com os temas da pesquisa foram submetidos a uma leitura exploratória de sua introdução, metodologia, resultados e conclusões. A leitura integral foi realizada quando a publicação apresentava contribuição direta para a fundamentação teórica; para a caracterização do problema, ou para as decisões metodológicas e tecnológicas do FitTrack.
 
 Além das buscas por palavras-chave, foram realizadas consultas pelos títulos e autores dos trabalhos identificados durante a investigação. As referências das publicações selecionadas também foram examinadas para localizar estudos relacionados que não apareceram diretamente entre os primeiros resultados.
 
-Os trabalhos foram organizados de acordo com sua contribuição. Estudos sobre fragmentação, engajamento e abandono de aplicações apoiaram a caracterização do problema. Publicações sobre Sistemas Multiagentes fundamentaram a especialização dos agentes de alimentação, atividade física e saúde e a atuação do agente orquestrador. Trabalhos sobre validação \textit{in silico} e dados sintéticos contribuíram para o planejamento da avaliação técnica prevista para o TCC 2.
+Os trabalhos foram organizados de acordo com sua contribuição. Estudos sobre fragmentação, engajamento e abandono de aplicações apoiaram a caracterização do problema. Publicações sobre Sistemas Multiagentes fundamentaram a especialização dos agentes de alimentação, atividade física e saúde e a atuação do agente orquestrador. Trabalhos sobre análise \textit{in silico} e dados sintéticos contribuíram para o planejamento da avaliação técnica prevista para o TCC 2.
+
+Em suma, os principais materiais da presente pesquisa são:
+\begin{itemize}
+\item \citeonline{figueiredo2017}, que contribuíram para a caracterização do automonitoramento de saúde ao discutir as motivações e os fatores que favorecem essa prática;
+\item \citeonline{kankanhalli2019}, cuja revisão sobre intervenções que combinam atividade física, sono e alimentação em aplicativos móveis ajudou a contextualizar a proposta de acompanhamento integrado do FitTrack;
+\item \citeonline{jennings2000}, que fundamentou a adoção da abordagem orientada a agentes na concepção da solução;
+\item \citeonline{wooldridge2009}, que forneceu a base conceitual para discutir a autonomia dos agentes, suas interações e a coordenação em Sistemas Multiagentes;
+\item \citeonline{fernandesLucena2017}, que apresentaram uma aplicação de Sistemas Multiagentes ao monitoramento remoto de saúde e serviram como referência para situar o FitTrack nesse domínio, e
+\item \citeonline{kaabachi2025}, cuja revisão sobre métricas de privacidade e utilidade de dados sintéticos em saúde subsidiou o planejamento da avaliação técnica prevista para o TCC 2.
+\end{itemize}
 
 \section{\textit{Benchmarking} de aplicações}
 \label{sec:benchmarking-aplicacoes}
@@ -160,7 +170,9 @@ A análise indicou a pertinência de reunir, em uma mesma aplicação, informaç
 \section{Estudo observacional}
 \label{sec:estudo-observacional}
 
-O estudo observacional foi realizado no TCC 1 com o objetivo de compreender a interação de usuários com o protótipo de alta fidelidade do FitTrack e obter evidências preliminares sobre sua usabilidade; a compreensão das informações apresentadas, e a adequação percebida da proposta. A avaliação limitou-se ao protótipo, e não teve como finalidade verificar o funcionamento do Sistema Multiagentes (SMA), uma vez que sua implementação e validação técnica ocorrerão no TCC 2.
+O estudo observacional foi realizado no TCC 1 com o objetivo de compreender a interação de usuários com o protótipo\footnote{Protótipo de alta fidelidade do FitTrack no Figma.
+Disponível em \url{https://www.figma.com/design/7iW233aNQewi8g8Ip5AyBx/FitTrack?node-id=4-2&t=9OljJKMSyrB98O4C-1}.
+Acesso em: 29 nov. 2026.} de alta fidelidade do FitTrack e obter evidências preliminares sobre sua usabilidade; a compreensão das informações apresentadas, e a adequação percebida da proposta. A avaliação limitou-se ao protótipo, e não teve como finalidade verificar o funcionamento do Sistema Multiagentes (SMA), uma vez que sua implementação e análise técnica ocorrerão no TCC 2.
 
 A coleta foi realizada remotamente e compreendeu a apresentação do Termo de Consentimento Livre e Esclarecido (\hyperref[ap:tcle]{TCLE}), presente no Apêndice~\ref{ap:tcle}; a execução de tarefas no Maze, e o preenchimento posterior de um questionário no Google Forms. O protocolo foi organizado de forma que os resultados puderam ser analisados quantitativa e qualitativamente, relacionando o desempenho nas tarefas às percepções manifestadas pelos participantes.
 
@@ -169,7 +181,7 @@ A observação não envolveu interferência nos hábitos de alimentação, ativi
 \subsection{Participantes}
 \label{subsec:participantes-estudo}
 
-A seleção dos participantes foi não probabilística e por conveniência, considerando o tempo disponível para a realização do estudo. Houve a participação de aproximadamente 20 pessoas recrutadas na rede de contatos dos autores.
+A seleção dos participantes foi não probabilística e por conveniência, considerando o tempo disponível para a realização do estudo. Houve a participação de 20 pessoas, recrutadas na rede de contatos dos autores.
 
 Foram selecionadas pessoas maiores de 18 anos que realizem algum tipo de acompanhamento relacionado à alimentação, à atividade física ou às métricas de saúde, por meio de aplicações, dispositivos vestíveis ou outros recursos. A identificação dessa compatibilidade ocorreu por meio de informações declaradas pelos próprios participantes antes da realização do estudo.
 
@@ -182,7 +194,7 @@ A coleta de dados foi realizada por meio do Maze e do Google Forms. Antes de ini
 
 Os registros de aceite e os demais dados brutos permanecerão sob responsabilidade dos autores. Os resultados serão apresentados de forma agregada, sem a divulgação de nomes, endereços de correio eletrônico ou outras informações que permitam identificar os participantes.
 
-Após o aceite, os participantes realizaram no Maze um teste composto por 11 tarefas representativas dos principais fluxos do protótipo. Nove tarefas foram configuradas como \textit{goal-based}, nas quais o participante deveria atingir uma tela ou um estado determinado, e duas foram configuradas como \textit{first-click}, destinadas a identificar onde o participante tocaria inicialmente diante de uma necessidade específica.
+Após o aceite, os participantes realizaram, no Maze, um teste composto por onze tarefas representativas dos principais fluxos do protótipo. Nove tarefas foram configuradas como \textit{goal-based}, nas quais o participante deveria atingir uma tela ou um estado determinado, e duas foram configuradas como \textit{first-click}, destinadas a identificar onde o participante tocaria inicialmente diante de uma necessidade específica.
 
 O Quadro~\ref{qua:tarefas-teste-maze} apresenta as tarefas planejadas; seus objetivos, e os respectivos tipos de teste.
 
@@ -252,9 +264,9 @@ Ao término das tarefas, o Maze apresenta duas perguntas abertas:
 
 A primeira pergunta busca verificar a compreensão da sugestão de ajuste da atividade física e da justificativa apresentada pelo FitTrack. A segunda busca identificar momentos de incerteza que possam não ser evidenciados apenas pelas métricas quantitativas.
 
-Para as tarefas do tipo \textit{goal-based}, foram considerados indicadores como a taxa de conclusão; o tempo de execução; a ocorrência de cliques incorretos, e os caminhos de navegação percorridos. Para as tarefas do tipo \textit{first-click}, foram observados o percentual de participantes que selecionaram inicialmente a área esperada e a distribuição dos primeiros cliques. Também foram consideradas as respostas às escalas de facilidade e às questões abertas apresentadas no Maze.
+Para as tarefas do tipo \textit{goal-based}, foram considerados indicadores como a taxa de conclusão; o tempo de execução; a ocorrência de cliques incorretos, e os caminhos de navegação percorridos. Para as tarefas do tipo \textit{first-click}, foram observados o percentual de participantes que selecionaram inicialmente a área esperada e a distribuição dos primeiros cliques. Adicionalemte, foram consideradas as respostas às escalas de facilidade e às questões abertas apresentadas no Maze.
 
-Após a execução das tarefas, os participantes responderam a um questionário no Google Forms. O instrumento é composto pelas seguintes questões:
+Após a execução das tarefas, os participantes responderam a um questionário no Google Forms. O questionário abordou os seguintes aspectos:
 
 \begin{enumerate}
 \item se o participante conseguiu interagir com o protótipo e realizar todas, parte ou nenhuma das tarefas;
@@ -295,11 +307,12 @@ A adaptação do Scrum mencionada na seção~\ref{sec:metodologia-resumida} corr
 
 Não foram conduzidas formalmente \textit{sprints}; retrospectivas; reuniões de planejamento, ou as demais cerimônias previstas pelo Scrum. Dessa forma, a adaptação adotada no TCC 1 não representa a aplicação integral do \textit{framework}, mas uma orientação flexível para a evolução dos artefatos e para a organização das atividades de acordo com as prioridades do trabalho.
 
-Para o TCC 2, prevê-se uma organização incremental e iterativa do desenvolvimento. As funcionalidades serão organizadas em uma lista priorizada de trabalho, considerando as dependências técnicas, o valor para a proposta e os resultados obtidos no estudo observacional. Cada incremento deverá produzir uma parte executável e verificável da solução.
+Ainda no TCC 1, foi consolidado um \textit{backlog} preliminar do FitTrack com base nas funcionalidades e nos fluxos do protótipo de alta fidelidade. Os resultados do estudo observacional, obtidos por meio do teste de usabilidade no Maze e do questionário no Google Forms, foram utilizados para identificar ajustes no protótipo e definir as prioridades iniciais de implementação.
+
+No TCC 2, o desenvolvimento será conduzido de forma incremental e iterativa, a partir do \textit{backlog} consolidado na primeira etapa. A ordem de implementação poderá ser refinada conforme as dependências técnicas e o andamento do desenvolvimento. Cada incremento deverá produzir uma parte executável e verificável da solução.
 
 A organização pretendida compreende:
 \begin{enumerate}
-\item seleção das funcionalidades prioritárias;
 \item implementação de um conjunto relacionado de funcionalidades;
 \item realização de testes;
 \item revisão do incremento;
@@ -309,16 +322,16 @@ A organização pretendida compreende:
 
 O desenvolvimento do SMA deverá começar pelos agentes especializados de alimentação, atividade física e saúde. Em seguida, será implementado o agente orquestrador e realizada a integração com os demais componentes da aplicação.
 
-A duração dos ciclos, as práticas de acompanhamento e os artefatos utilizados serão definidos e documentados no TCC 2 de acordo com a execução efetiva do projeto. Dessa maneira, evita-se atribuir antecipadamente ao trabalho práticas que ainda não foram realizadas.
+Como parte do planejamento realizado no TCC 1, prevê-se, para o TCC 2, a combinação de práticas adaptadas de \textit{Scrum} \cite{schwaberSutherland2020} e \textit{Kanban} \cite{colemanEtAl2025}. O desenvolvimento será organizado em \textit{sprints}, com duração a ser definida no início da segunda etapa e reuniões semanais da dupla para acompanhar o progresso, discutir impedimentos e ajustar o trabalho planejado. Os requisitos foram registrados no \textit{Backlog} preliminar do Produto e priorizados pela técnica MoSCoW \cite{agileBusinessConsortium2026}. O andamento das tarefas será acompanhado em um quadro \textit{Kanban} com três colunas: A Fazer (\textit{To Do}), Em Progresso (\textit{Doing}) e Concluído (\textit{Done}).
 
-\section{Planejamento da validação do Sistema Multiagentes (SMA)}
+\section{Planejamento da análise do Sistema Multiagentes (SMA)}
 \label{sec:planejamento-validacao-sma}
 
-A validação do SMA será realizada no TCC 2, após a implementação dos agentes e de sua integração. Nesta etapa do trabalho, apresenta-se somente o planejamento geral, sem estabelecer antecipadamente um protocolo rígido, quantidades definitivas de cenários ou valores mínimos de aceitação.
+A análise do SMA será realizada no TCC 2, após a implementação dos agentes e de sua integração. Nesta etapa do trabalho, apresenta-se somente o planejamento geral, sem estabelecer antecipadamente um protocolo rígido, quantidades definitivas de cenários ou valores mínimos de aceitação.
 
-A avaliação será conduzida em ambiente controlado, utilizando dados sintéticos para representar diferentes combinações de informações relacionadas à alimentação, à atividade física e à saúde. Os cenários deverão incluir tanto situações coerentes quanto situações de conflito entre as recomendações dos agentes especializados.
+A avaliação será conduzida em ambiente controlado, utilizando dados sintéticos para representar diferentes combinações de informações relacionadas à alimentação, à atividade física e à saúde. Os cenários deverão incluir tanto situações coerentes; quanto situações de conflito entre as recomendações dos agentes especializados.
 
-Um exemplo de conflito poderá ocorrer quando o agente de atividade física identificar condições para progressão do treinamento, enquanto o agente de saúde detectar sinais associados à recuperação insuficiente. Nesse caso, será avaliado se o agente orquestrador considera as informações recebidas e produz uma resposta coerente com as regras definidas para a integração.
+Um exemplo de conflito poderá ocorrer quando o agente de atividade física identificar condições para progressão do treinamento; enquanto o agente de saúde detectar sinais associados à recuperação insuficiente. Nesse caso, será avaliado se o agente orquestrador considera as informações recebidas e produz uma resposta coerente com as regras definidas para a integração.
 
 As métricas e os instrumentos de avaliação serão refinados no TCC 2, tomando como referência a arquitetura implementada; a literatura selecionada, e trabalhos anteriores sobre Sistemas Multiagentes. Entre esses trabalhos estão a pesquisa de \citeonline{marques2026}, que utiliza métricas comportamentais e de qualidade do \textit{software} em uma simulação baseada em agentes, e o trabalho de \citeonline{silva2025}, que considera aspectos como adaptabilidade; reutilização; confiabilidade; manutenibilidade, e adequação de blocos relacionados a Sistemas Multiagentes.
 
@@ -330,7 +343,7 @@ A avaliação poderá contemplar quatro dimensões:
 \item qualidade do \textit{software}: resultados de testes automatizados e indicadores relacionados à confiabilidade, manutenibilidade, duplicação de código e ocorrência de falhas.
 \end{itemize}
 
-A definição final das métricas dependerá das responsabilidades efetivamente atribuídas a cada agente. Os cenários; dados sintéticos; resultados esperados, e critérios de interpretação deverão ser documentados junto à implementação, permitindo a reprodução dos experimentos.
+A definição final das métricas dependerá das responsabilidades efetivamente atribuídas a cada agente. No TCC 2, para cada cenário selecionado, serão registrados os dados sintéticos de entrada; o comportamento esperado; o resultado observado, e a versão do SMA avaliada. Sempre que viável, os cenários prioritários serão incorporados aos testes automatizados do projeto, com os respectivos dados de entrada e critérios de verificação.
 
 \section{Fluxo de atividades}
 \label{sec:fluxo-atividades}
@@ -340,121 +353,123 @@ O fluxo de atividades foi dividido em duas etapas, seguindo a organização do T
 \subsection{Primeira etapa do trabalho}
 \label{subsec:primeira-etapa-trabalho}
 
-A primeira etapa compreende as seguintes atividades:
+O fluxo da primeira etapa do TCC compreende as seguintes atividades e subprocessos:
 \begin{enumerate}
-\item \textbf{Definição do tema e do problema:} delimitação do problema relacionado à fragmentação das ferramentas utilizadas no acompanhamento da alimentação, da atividade física e da saúde;
-\item \textbf{Realização de pesquisa bibliográfica:} definição das palavras-chave; elaboração das \textit{strings}; realização das buscas; seleção dos trabalhos, e construção da fundamentação teórica;
-\item \textbf{Realização do \textit{benchmarking}:} análise das aplicações existentes e identificação de funcionalidades, limitações e oportunidades;
-\item \textbf{Definição do suporte tecnológico:} seleção e estudo das tecnologias candidatas para o protótipo, para a aplicação e para o SMA;
-\item \textbf{Definição da metodologia:} classificação da pesquisa e estabelecimento dos procedimentos de investigação, avaliação e desenvolvimento;
-\item \textbf{Especificação da proposta:} definição dos agentes; das responsabilidades; dos fluxos da aplicação, e das funcionalidades previstas;
-\item \textbf{Desenvolvimento do protótipo:} construção do protótipo de alta fidelidade com os principais fluxos do FitTrack;
-\item \textbf{Realização do estudo observacional:} aplicação dos instrumentos de caracterização e avaliação do protótipo;
-\item \textbf{Análise dos resultados:} organização dos dados coletados e identificação de ajustes para a proposta;
-\item \textbf{Revisão do TCC 1:} revisão dos capítulos e dos artefatos produzidos, e
-\item \textbf{Apresentação do TCC 1:} preparação e apresentação do trabalho para a banca avaliadora.
+\item \textbf{Definir o tema e o problema} (atividade): delimitar o problema relacionado à fragmentação das ferramentas utilizadas no acompanhamento da alimentação, da atividade física e da saúde;
+\item \textbf{Pesquisa bibliográfica} (subprocesso): aplicar a estratégia de busca e os critérios de seleção para identificar os trabalhos que subsidiam a fundamentação teórica;
+\item \textbf{\textit{Benchmarking}} (subprocesso): analisar as aplicações existentes para identificar funcionalidades, limitações e oportunidades para o FitTrack;
+\item \textbf{Definir o suporte tecnológico} (atividade): estudar as tecnologias candidatas e selecionar as ferramentas destinadas ao protótipo, à aplicação e ao SMA;
+\item \textbf{Definir a metodologia} (atividade): classificar a pesquisa e estabelecer os procedimentos de investigação, avaliação e desenvolvimento;
+\item \textbf{Especificar a proposta} (atividade): definir os agentes, suas responsabilidades, os fluxos da aplicação e as funcionalidades previstas;
+\item \textbf{Desenvolvimento do protótipo} (subprocesso): construir o protótipo de alta fidelidade com os principais fluxos do FitTrack;
+\item \textbf{Estudo observacional} (subprocesso): aplicar o teste de usabilidade no Maze e o questionário posterior no Google Forms para coletar dados sobre o uso e a percepção do protótipo;
+\item \textbf{Análise dos resultados} (subprocesso): analisar os dados coletados no estudo observacional e identificar ajustes na proposta;
+\item \textbf{Consolidar e priorizar o \textit{backlog} preliminar} (atividade): organizar as funcionalidades e os ajustes identificados a partir dos fluxos do protótipo e dos resultados do estudo observacional. Classificar os itens pela técnica MoSCoW.
+\item \textbf{Revisar o TCC 1} (atividade): revisar os capítulos e os artefatos produzidos na primeira etapa, e
+\item \textbf{Apresentar o TCC 1} (atividade): preparar e apresentar o trabalho à banca avaliadora.
 \end{enumerate}
 
-A Figura~\ref{fig:fluxo-atividades-tcc1} apresenta o fluxo resumido da primeira etapa.
+A Figura~\ref{fig:fluxo-atividades-tcc1} apresenta o fluxo de atividades e subprocessos da primeira etapa do TCC. Os subprocessos são representados na forma recolhida, indicada pelo marcador (+), e estão associados aos artefatos que orientam sua execução e aos resultados que produzem, por meio das setas tracejadas.
 
 \begin{figure}[H]
 \centering
-\caption{Fluxo de atividades da primeira etapa do TCC}
+\caption{Fluxo de atividades e subprocessos da primeira etapa do TCC}
 \label{fig:fluxo-atividades-tcc1}
 \includegraphics[width=0.82\textwidth,height=0.72\textheight,keepaspectratio]{figuras/Fluxo_TCC1}
 \legend{Fonte: elaborado pelos autores (2026).}
 \end{figure}
 
-O fluxo apresenta as atividades em nível geral. Os subprocessos internos não são repetidos no diagrama, pois seus procedimentos estão descritos nas seções anteriores.
-
 \subsection{Segunda etapa do trabalho}
 \label{subsec:segunda-etapa-trabalho}
 
-A segunda etapa compreenderá as seguintes atividades:
+A segunda etapa compreenderá as seguintes atividades e subprocessos:
 \begin{enumerate}
-\item \textbf{Análise dos apontamentos da banca:} revisão do trabalho e atualização da proposta;
-\item \textbf{Priorização da implementação:} organização das funcionalidades e dependências técnicas;
-\item \textbf{Implementação da aplicação:} desenvolvimento dos módulos de alimentação, atividade física e métricas de saúde;
-\item \textbf{Implementação dos agentes especializados:} construção dos agentes de alimentação, atividade física e saúde;
-\item \textbf{Implementação do agente orquestrador:} desenvolvimento das regras de integração e tratamento de conflitos;
-\item \textbf{Integração dos componentes:} comunicação entre a aplicação, a camada de dados e o SMA;
-\item \textbf{Realização de testes:} execução de testes unitários, de integração e de comportamento dos agentes;
-\item \textbf{Preparação dos dados sintéticos:} elaboração dos perfis e cenários utilizados na validação \textit{in silico};
-\item \textbf{Validação do SMA:} execução dos cenários e coleta das métricas definidas;
-\item \textbf{Análise dos resultados:} comparação entre os comportamentos esperados e obtidos;
-\item \textbf{Revisão da monografia:} atualização dos capítulos e documentação da implementação e dos resultados, e
-\item \textbf{Apresentação do TCC 2:} preparação e apresentação final para a banca avaliadora.
+\item \textbf{Analisar os apontamentos da banca} (atividade): Examinar as recomendações recebidas na apresentação do TCC 1 e identificar os ajustes necessários na proposta;
+\item \textbf{Refinar as prioridades de implementação} (atividade): Atualizar o \textit{backlog} preliminar do TCC 1 considerando os apontamentos da banca e as dependências técnicas entre os componentes;
+\item \textbf{Implementação da aplicação} (subprocesso): Desenvolver, com base no protótipo e nos requisitos, os módulos de alimentação, atividade física e métricas de saúde;
+\item \textbf{Implementação dos agentes especializados} (subprocesso): Construir os agentes de alimentação, atividade física e saúde conforme as responsabilidades e as regras definidas na arquitetura do SMA;
+\item \textbf{Implementação do agente orquestrador} (subprocesso): Desenvolver a coordenação entre os agentes especializados, incluindo as regras de combinação das análises e de tratamento de conflitos;
+\item \textbf{Integração dos componentes} (subprocesso): Estabelecer a comunicação entre a aplicação, a camada de dados e o SMA;
+\item \textbf{Testes da solução} (subprocesso): Executar testes unitários, de integração e de comportamento dos agentes e registrar seus resultados;
+\item \textbf{Preparar os dados sintéticos} (atividade): Elaborar os perfis e os dados de entrada dos cenários previstos para a análise \textit{in silico};
+\item \textbf{Análise do SMA} (subprocesso): Executar os cenários definidos, registrar os comportamentos observados e coletar as métricas selecionadas para a avaliação;
+\item \textbf{Análise dos resultados} (subprocesso): Comparar os comportamentos esperados e observados, interpretar as métricas e consolidar os resultados e as limitações identificadas;
+\item \textbf{Revisar a monografia} (atividade): Consolidar a documentação da implementação, da análise e dos resultados na versão final do trabalho, e
+\item \textbf{Apresentar o TCC 2} (atividade): Preparar e apresentar o trabalho à banca avaliadora.
 \end{enumerate}
 
-A Figura~\ref{fig:fluxo-atividades-tcc2} apresenta o fluxo resumido da segunda etapa.
+A Figura~\ref{fig:fluxo-atividades-tcc2} apresenta o fluxo de atividades e subprocessos da segunda etapa. Os subprocessos são representados na forma recolhida pelo marcador (+). As associações tracejadas indicam os artefatos que orientam a execução das etapas e os resultados produzidos.
 
 \begin{figure}[p]
 \centering
-\caption{Fluxo de atividades da segunda etapa do TCC}
+\caption{Fluxo de atividades e subprocessos da segunda etapa do TCC}
 \label{fig:fluxo-atividades-tcc2}
 \includegraphics[width=0.86\textwidth,height=0.78\textheight,keepaspectratio]{figuras/Fluxo_TCC2}
 \legend{Fonte: elaborado pelos autores (2026).}
 \end{figure}
 \clearpage
 
-Algumas atividades da segunda etapa poderão ocorrer em paralelo. A escrita deverá ser atualizada durante o desenvolvimento; enquanto os testes serão executados à medida que os componentes forem implementados. Essa sobreposição evita que a documentação e a análise sejam concentradas apenas no final do período.
+A implementação da aplicação poderá avançar em paralelo à implementação do SMA. No ramo do SMA, a implementação do agente orquestrador sucederá a dos agentes especializados. Os testes e a atualização da monografia ocorrerão ao longo dos incrementos. No fluxo geral, o subprocesso de testes após a integração reúne as verificações da solução integrada que antecedem a validação do SMA.
 
 \section{Cronograma}
 \label{sec:cronograma}
 
-Os Quadros~\ref{qua:cronograma-tcc1} e~\ref{qua:cronograma-tcc2} apresentam os cronogramas da primeira e da segunda etapas do trabalho, respectivamente. As atividades foram organizadas em nível mensal, seguindo o fluxo descrito na seção~\ref{sec:fluxo-atividades}.
+Os Quadros~\ref{qua:cronograma-tcc1} e~\ref{qua:cronograma-tcc2} apresentam os cronogramas da primeira e da segunda etapas do trabalho, respectivamente. As atividades e os subprocessos foram distribuídos por mês, em conformidade com o fluxo descrito na Seção~\ref{sec:fluxo-atividades}.
 
-O cronograma da primeira etapa considera o período do TCC 1.
+O cronograma da primeira etapa contempla o período do TCC 1.
 
 \begin{quadro}[H]
 \centering
-\caption{Cronograma de atividades da primeira etapa do TCC}
+\caption{Cronograma de tarefas e subprocessos da primeira etapa do TCC}
 \label{qua:cronograma-tcc1}
 \scriptsize
 \setlength{\tabcolsep}{2pt}
 \begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}X|*{5}{>{\centering\arraybackslash}p{0.10\textwidth}|}}
 \hline
-\textbf{Atividade} & \textbf{Ago./26} & \textbf{Set./26} & \textbf{Out./26} & \textbf{Nov./26} & \textbf{Dez./26} \\ \hline
-Definição do tema, problema e proposta inicial & X & & & & \\ \hline
-Pesquisa bibliográfica & X & X & X & X & \\ \hline
-\textit{Benchmarking} de aplicações & X & X & & & \\ \hline
-Redação e revisão da Introdução & X & X & X & X & \\ \hline
-Redação e revisão do Referencial Teórico & & X & X & X & \\ \hline
-Redação e revisão do Suporte Tecnológico & & X & X & X & \\ \hline
-Definição e redação da Metodologia & & X & X & X & \\ \hline
-Especificação da Proposta & & & X & X & \\ \hline
-Desenvolvimento do protótipo & & & X & X & \\ \hline
-Realização do estudo observacional & & & & X & \\ \hline
-Análise e refinamento da proposta & & & & X & X \\ \hline
-Revisão final do TCC 1 & & & & X & X \\ \hline
-Preparação e apresentação para a banca & & & & & X \\ \hline
+\textbf{Tarefa ou subprocesso} & \textbf{Ago./26} & \textbf{Set./26}
+& \textbf{Out./26} & \textbf{Nov./26} & \textbf{Dez./26} \\ \hline
+Definir o tema, o problema e a proposta inicial & X & & & & \\ \hline
+Pesquisa bibliográfica (subprocesso) & X & X & X & X & \\ \hline
+\textit{Benchmarking} de aplicações (subprocesso) & X & X & & & \\ \hline
+Redigir e revisar a introdução & X & X & X & X & \\ \hline
+Redigir e revisar o referencial teórico & & X & X & X & \\ \hline
+Definir e documentar o suporte tecnológico & & X & X & X & \\ \hline
+Definir e documentar a metodologia & & X & X & X & \\ \hline
+Especificar a proposta & & & X & X & \\ \hline
+Desenvolvimento do protótipo (subprocesso) & & & X & X & \\ \hline
+Estudo observacional (subprocesso) & & & & X & \\ \hline
+Análise dos resultados (subprocesso) & & & & X & \\ \hline
+Consolidar e priorizar o \textit{backlog} preliminar & & & & X & \\ \hline
+Revisar o TCC 1 & & & & X & X \\ \hline
+Preparar e apresentar o TCC 1 & & & & & X \\ \hline
 \end{tabularx}
 \legend{Fonte: elaborado pelos autores (2026).}
 \end{quadro}
 
-O cronograma da segunda etapa é preliminar e deverá ser ajustado de acordo com o calendário acadêmico e com as considerações apresentadas pela banca do TCC 1.
+O cronograma da segunda etapa é preliminar e deverá ser ajustado de acordo com o calendário acadêmico e com os apontamentos da banca do TCC 1.
 
 \begin{quadro}[H]
 \centering
-\caption{Cronograma preliminar de atividades da segunda etapa do TCC}
+\caption{Cronograma preliminar de tarefas e subprocessos da segunda etapa do TCC}
 \label{qua:cronograma-tcc2}
 \scriptsize
 \setlength{\tabcolsep}{2pt}
 \begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}X|*{5}{>{\centering\arraybackslash}p{0.10\textwidth}|}}
 \hline
-\textbf{Atividade} & \textbf{Mar./27} & \textbf{Abr./27} & \textbf{Mai./27} & \textbf{Jun./27} & \textbf{Jul./27} \\ \hline
-Correção dos apontamentos da banca & X & & & & \\ \hline
-Priorização das funcionalidades & X & X & & & \\ \hline
-Implementação da aplicação & X & X & X & X & \\ \hline
-Implementação dos agentes especializados & & X & X & & \\ \hline
-Implementação do agente orquestrador & & & X & X & \\ \hline
-Integração dos componentes & & & X & X & \\ \hline
-Testes automatizados e de integração & & X & X & X & \\ \hline
-Preparação dos dados sintéticos & & & X & X & \\ \hline
-Validação \textit{in silico} do SMA & & & & X & \\ \hline
-Análise dos resultados & & & & X & X \\ \hline
-Atualização e revisão da monografia & X & X & X & X & X \\ \hline
-Preparação e apresentação do TCC 2 & & & & & X \\ \hline
+\textbf{Tarefa ou subprocesso} & \textbf{Mar./27} & \textbf{Abr./27}
+& \textbf{Mai./27} & \textbf{Jun./27} & \textbf{Jul./27} \\ \hline
+Analisar os apontamentos da banca & X & & & & \\ \hline
+Refinar as prioridades de implementação & X & X & & & \\ \hline
+Implementação da aplicação (subprocesso) & X & X & X & X & \\ \hline
+Implementação dos agentes especializados (subprocesso) & & X & X & & \\ \hline
+Implementação do agente orquestrador (subprocesso) & & & X & X & \\ \hline
+Integração dos componentes (subprocesso) & & & X & X & \\ \hline
+Testes da solução (subprocesso) & & X & X & X & \\ \hline
+Preparar os dados sintéticos & & & X & X & \\ \hline
+Análise do SMA (subprocesso) & & & & X & \\ \hline
+Análise dos resultados (subprocesso) & & & & X & X \\ \hline
+Atualizar e revisar a monografia & X & X & X & X & X \\ \hline
+Preparar e apresentar o TCC 2 & & & & & X \\ \hline
 \end{tabularx}
 \legend{Fonte: elaborado pelos autores (2026).}
 \end{quadro}
@@ -466,6 +481,6 @@ Este capítulo apresentou a metodologia definida para a realização do trabalho
 
 A pesquisa bibliográfica foi estruturada a partir dos temas centrais do trabalho e conduzida por meio do Google Acadêmico e do Portal de Periódicos CAPES. O \textit{benchmarking} complementou essa investigação ao permitir a observação de aplicações existentes, enquanto o estudo observacional foi definido para compreender o público-alvo e avaliar o protótipo de alta fidelidade.
 
-Também foi esclarecida a separação entre as avaliações previstas para as duas etapas. No TCC 1, foi avaliada a proposta por meio do estudo observacional e da interação dos participantes com o protótipo. No TCC 2, após a implementação, o SMA será avaliado tecnicamente por meio de cenários controlados e dados sintéticos.
+Também foi esclarecida a separação entre as avaliações previstas para as duas etapas. Na primeira etapa do trabalho, foi avaliada a proposta por meio do estudo observacional e da interação dos participantes com o protótipo. Na segunda etapa do trabalho, após a implementação, o SMA será avaliado tecnicamente por meio de cenários controlados e dados sintéticos.
 
 Por fim, foram apresentados a organização pretendida para o desenvolvimento; o planejamento geral da validação do SMA; os fluxos de atividades, e os cronogramas das duas etapas. Esses elementos orientam a execução do trabalho, mas poderão ser atualizados conforme os apontamentos da banca e as necessidades identificadas durante a implementação.

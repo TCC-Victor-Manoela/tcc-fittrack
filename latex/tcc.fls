@@ -501,6 +501,7 @@ INPUT .\editaveis\metodologia.tex
 INPUT .\editaveis\metodologia.tex
 INPUT editaveis\metodologia.tex
 INPUT C:\Users\Manoela\AppData\Local\Programs\MiKTeX\fonts\tfm\public\lm\ec-lmsso17.tfm
+INPUT C:\Users\Manoela\AppData\Local\Programs\MiKTeX\fonts\tfm\public\lm\ec-lmbx10.tfm
 INPUT C:\Users\Manoela\AppData\Local\Programs\MiKTeX\fonts\tfm\public\lm\ec-lmbxi10.tfm
 INPUT .\figuras\Fluxo_TCC1.png
 INPUT .\figuras\Fluxo_TCC1.png
@@ -539,6 +540,13 @@ INPUT .\editaveis\apendice-a.tex
 INPUT .\editaveis\apendice-a.tex
 INPUT .\editaveis\apendice-a.tex
 INPUT editaveis\apendice-a.tex
+INPUT C:\Users\Manoela\AppData\Local\Programs\MiKTeX\fonts\tfm\public\lm\ec-lmsso17.tfm
+INPUT C:\Users\Manoela\AppData\Local\Programs\MiKTeX\fonts\enc\dvips\lm\lm-mathsy.enc
+INPUT .\editaveis\apendice-b.tex
+INPUT .\editaveis\apendice-b.tex
+INPUT .\editaveis\apendice-b.tex
+INPUT .\editaveis\apendice-b.tex
+INPUT editaveis\apendice-b.tex
 INPUT .\tcc.ind
 INPUT .\tcc.ind
 INPUT tcc.ind
@@ -586,3 +594,5 @@ INPUT C:\Users\Manoela\AppData\Local\Programs\MiKTeX\fonts\type1\public\lm\lmsso
 INPUT C:\Users\Manoela\AppData\Local\Programs\MiKTeX\fonts\type1\public\lm\lmsso12.pfb
 INPUT C:\Users\Manoela\AppData\Local\Programs\MiKTeX\fonts\type1\public\lm\lmsso17.pfb
 INPUT C:\Users\Manoela\AppData\Local\Programs\MiKTeX\fonts\type1\public\lm\lmsso17.pfb
+INPUT C:\Users\Manoela\AppData\Local\Programs\MiKTeX\fonts\type1\public\lm\lmsy10.pfb
+INPUT C:\Users\Manoela\AppData\Local\Programs\MiKTeX\fonts\type1\public\lm\lmsy10.pfb
