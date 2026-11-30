@@ -1,20 +1,20 @@
 # Fdb version 4
-["bibtex tcc"] 1796003759.1582 "tcc.aux" "tcc.bbl" "tcc" 1796003766.20173 0
+["bibtex tcc"] 1796010002.0956 "tcc.aux" "tcc.bbl" "tcc" 1796010012.09801 0
   "./bibliografia.bib" 1795984516.24981 33504 aff8a3d8954d7c560fb689ddb57b4b70 ""
   "C:/Users/Manoela/AppData/Local/Programs/MiKTeX/bibtex/bib/abntex2/abntex2-options.bib" 1543103229 5396 4eb260dac60f150ae608d45252853090 ""
   "C:/Users/Manoela/AppData/Local/Programs/MiKTeX/bibtex/bst/abntex2/abntex2-alf.bst" 1543103230 60064 0819ac8568f9a482510a46e3a8a6f605 ""
-  "tcc.aux" 1796003764.33699 117208 8a65259bc59553fdee3304e476410fcf "pdflatex"
+  "tcc.aux" 1796010009.80869 123570 9e9060b7e74c57dbd916047a544050c2 "pdflatex"
   (generated)
   "tcc.bbl"
   "tcc.blg"
   (rewritten before read)
-["makeindex tcc.idx"] 1794872581.89543 "tcc.idx" "tcc.ind" "tcc" 1796003766.1999 0
-  "tcc.idx" 1796003761.66512 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+["makeindex tcc.idx"] 1794872581.89543 "tcc.idx" "tcc.ind" "tcc" 1796010012.09619 0
+  "tcc.idx" 1796010005.08105 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
   (generated)
   "tcc.ilg"
   "tcc.ind"
   (rewritten before read)
-["pdflatex"] 1796003759.68625 "tcc.tex" "tcc.pdf" "tcc" 1796003766.20385 0
+["pdflatex"] 1796010002.88918 "tcc.tex" "tcc.pdf" "tcc" 1796010012.10132 0
   "C:/Users/Manoela/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1794534430.60445 80909 eab91d9745dd2edfd62a31d53cd5fe15 ""
   "C:/Users/Manoela/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1777769082.66488 13351239 4592180091fa31f1ec54daf7eed9f582 ""
   "C:/Users/Manoela/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-ec.enc" 1256929440 2375 baa924870cfb487815765f9094cf3728 ""
@@ -227,11 +227,11 @@
   "editaveis/dedicatoria.tex" 1795139146.53293 936 ba3899ebd486e4f667f68dcbd3335867 ""
   "editaveis/informacoes.tex" 1795139149.73892 866 a443b0ae0eca8749d1b9ce94e95ef629 ""
   "editaveis/introducao.tex" 1795139857.87082 18509 d79186c0277f48de6099f12a6fb8fb85 ""
-  "editaveis/metodologia.tex" 1795992112.71039 48663 8bbef2c98217f73c22829a7fab744c9a ""
-  "editaveis/proposta.tex" 1796003747.7316 44845 1e0f0b36dbb4217423c69e93a69313cc ""
+  "editaveis/metodologia.tex" 1796007985.31054 48699 32c0b6c0ffd00b9ca4866c5ca234cb5b ""
+  "editaveis/proposta.tex" 1796009925.76988 52885 0c7cf314460952d070c83ce430137f22 ""
   "editaveis/referencial-teorico.tex" 1795532965.74816 56336 2d32f3d22a948269875b616178da5598 ""
   "editaveis/resumo.tex" 1795531656.76918 2870 fd938a0bd950f6cef3b837e2a56e0b8f ""
-  "editaveis/status-trabalho.tex" 1794873882.06383 57 e70d7d2bac92304e121e2c9311be3a85 ""
+  "editaveis/status-trabalho.tex" 1796007685.61755 16990 674b444a15569c9b3dc4effc86fae8e4 ""
   "editaveis/suporte.tex" 1795538870.60578 29580 97026c1ed3fb538cd0e54077c9c90d93 ""
   "figuras/Fluxo_TCC1.png" 1795981129.49939 407919 b1abdddc3060f1cc1c4a7cbdef7d313d ""
   "figuras/Fluxo_TCC2.png" 1795982499.166 456293 11d8df7a5c54adda943f0a09bf2790ce ""
@@ -252,16 +252,16 @@
   "fixos/listasAutomaticas.tex" 1793191704.83925 332 9255c06910cdc5aacbdfc6af64aa00f4 ""
   "fixos/pacotes.tex" 1794623406.41508 741 dd3a22c8de24c4171dcafa6bae7e1a85 ""
   "fixos/setup.tex" 1792605155.51968 660 0253296fd6077db50cb52810103ce993 ""
-  "tcc.aux" 1796003764.33699 117208 8a65259bc59553fdee3304e476410fcf "pdflatex"
-  "tcc.bbl" 1796003759.4368 28523 2d588101357a360e9d20ef3c3a6b0324 "bibtex tcc"
-  "tcc.brf" 1796003764.36829 10758 e0b30e67563a078abdf492226c4c93ec "pdflatex"
+  "tcc.aux" 1796010009.80869 123570 9e9060b7e74c57dbd916047a544050c2 "pdflatex"
+  "tcc.bbl" 1796010002.50704 28523 2d588101357a360e9d20ef3c3a6b0324 "bibtex tcc"
+  "tcc.brf" 1796010009.88975 10758 01facb6b8fcbd384eda23575b35a8e1f "pdflatex"
   "tcc.ind" 1795143395.54833 0 d41d8cd98f00b204e9800998ecf8427e "makeindex tcc.idx"
-  "tcc.loc" 1796003764.33302 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
-  "tcc.lof" 1796003764.3749 868 6d780feef11ed675adc57b9b365fce99 "pdflatex"
-  "tcc.loq" 1796003764.3749 1868 f1abf9fa43a7e2197da35fd55cc0f64f "pdflatex"
-  "tcc.lot" 1796003764.3749 722 d27586e48cdc674dc4ab8cd21a442318 "pdflatex"
+  "tcc.loc" 1796010009.80351 0 d41d8cd98f00b204e9800998ecf8427e "pdflatex"
+  "tcc.lof" 1796010009.8978 868 2d9c7dabe62cce45970cc120644e3829 "pdflatex"
+  "tcc.loq" 1796010009.89882 1995 342338578787fc12a011caa9f3290820 "pdflatex"
+  "tcc.lot" 1796010009.8978 722 feee90d1c3c1b8a60588b9b86a7e3e89 "pdflatex"
   "tcc.tex" 1795142953.7851 2202 bf07ea52d2928c738397da0434d3b78e ""
-  "tcc.toc" 1796003764.3749 12988 b9fe9cb12324a3e630c7e7638dce910e "pdflatex"
+  "tcc.toc" 1796010009.89981 13837 e3d97cc6b07563765b01429d439d9c00 "pdflatex"
   (generated)
   "tcc.aux"
   "tcc.brf"
