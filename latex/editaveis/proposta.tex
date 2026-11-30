@@ -36,20 +36,20 @@ O Quadro~\ref{qua:fittrack-rf} apresenta os requisitos funcionais de partida. O 
   \endhead
   \multicolumn{3}{@{}p{0.96\textwidth}@{}}{\footnotesize Fonte — Elaborado pelos autores (2026), com base na monografia e no protótipo. T1 a T11 identificam as tarefas do estudo observacional no Quadro~\ref{qua:tarefas-teste-maze}.} \\
   \endlastfoot
-  RF01 & Criar conta com os dados de cadastro previstos e autenticar o usuário para acessar os dados da própria conta. & Seção~\ref{subsec:supabase}; T1 e T6. \\ \hline
+  RF01 & Criar conta com os dados de cadastro previstos e autenticar o usuário para acessar os dados da própria conta. & seção~\ref{subsec:supabase}; T1 e T6. \\ \hline
   RF02 & Planejar refeições por dia da semana; selecionar refeições salvas, e aplicar um modelo alimentar ao período escolhido. & Apêndice~\ref{ap:benchmarking}; T2. \\ \hline
-  RF03 & Registrar uma refeição planejada como consumida, ajustá-la antes de registrar ou marcá-la como pulada. Recalcular os totais de energia e macronutrientes a partir dos alimentos e das quantidades registradas. & Seção~\ref{sec:dados-dominio}; T10; Figma, registro da refeição. \\ \hline
+  RF03 & Registrar uma refeição planejada como consumida, ajustá-la antes de registrar ou marcá-la como pulada. Recalcular os totais de energia e macronutrientes a partir dos alimentos e das quantidades registradas. & seção~\ref{sec:dados-dominio}; T10; Figma, registro da refeição. \\ \hline
   RF04 & Criar rotinas com exercícios e parâmetros e planejar sessões por dia da semana, inclusive pela aplicação de um modelo de treino. & Apêndice~\ref{ap:benchmarking}; T3. \\ \hline
   RF05 & Iniciar e finalizar um treino; acompanhar o tempo da sessão; marcar séries concluídas, e ajustar repetições e cargas quando aplicável. Mostrar a duração e o resumo do treino finalizado. & T4 e T9; Figma, execução e resultado. \\ \hline
   RF06 & Registrar uma pesagem; confirmar a gravação, e disponibilizar o novo valor com a data no histórico de peso. & T5 e T11. \\ \hline
-  RF07 & Exibir sono; frequência cardíaca de repouso; variabilidade da frequência cardíaca; passos, e recuperação quando houver dados. Permitir consultar o histórico e os fatores da recuperação e sinalizar a indisponibilidade de cada indicador. & Seção~\ref{subsec:fittrack-agente-de-saude}; T7; Figma, Saúde e Histórico das métricas. \\ \hline
-  RF08 & Reunir, em Hoje, os resumos e as ações de alimentação, atividade física e saúde do dia. Refletir os registros realizados e permitir o acesso às ações de cada domínio. & Seções~\ref{sec:fittrack-visao-geral-da-proposta} e~\ref{sec:fittrack-prototipo-de-alta-fidelidade}; Figma, Hoje e continuidade do dia. \\ \hline
-  RF09 & Os três agentes especializados devem analisar os dados de seus domínios. O orquestrador deve conciliar as análises; tratar conflitos, e apresentar uma sugestão com os fatores que a fundamentam, indicando limitações quando faltarem dados relevantes. & Seções~\ref{sec:planejamento-validacao-sma} e~\ref{sec:fittrack-arquitetura-do-sistema-multiagentes}; T9 cobre a interação simulada. \\ \hline
+  RF07 & Exibir sono; frequência cardíaca de repouso; variabilidade da frequência cardíaca; passos, e recuperação quando houver dados. Permitir consultar o histórico e os fatores da recuperação e sinalizar a indisponibilidade de cada indicador. & seção~\ref{subsec:fittrack-agente-de-saude}; T7; Figma, Saúde e Histórico das métricas. \\ \hline
+  RF08 & Reunir, em Hoje, os resumos e as ações de alimentação, atividade física e saúde do dia. Refletir os registros realizados e permitir o acesso às ações de cada domínio. & seções~\ref{sec:fittrack-visao-geral-da-proposta} e~\ref{sec:fittrack-prototipo-de-alta-fidelidade}; Figma, Hoje e continuidade do dia. \\ \hline
+  RF09 & Os três agentes especializados devem analisar os dados de seus domínios. O orquestrador deve conciliar as análises; tratar conflitos, e apresentar uma sugestão com os fatores que a fundamentam, indicando limitações quando faltarem dados relevantes. & seções~\ref{sec:planejamento-validacao-sma} e~\ref{sec:fittrack-arquitetura-do-sistema-multiagentes}; T9 cobre a interação simulada. \\ \hline
   RF10 & Permitir aplicar a sugestão ao treino previsto ou dispensá-la e manter o plano original. Mostrar as cargas correspondentes ao iniciar a sessão. & T9 (aplicação da sugestão); Figma, treino com ajuste e treino padrão. \\ \hline
   RF11 & Orientar o primeiro acesso, em Hoje, nas etapas de planejar a alimentação, planejar e realizar o primeiro treino, e registrar a primeira pesagem. Indicar a etapa seguinte e a conclusão de cada etapa. & T1--T5; Figma, estados de Primeiros passos. \\ \hline
   RF12 & Salvar uma refeição com seus alimentos e porções em Minhas refeições, e permitir sua reutilização no planejamento e no registro. & T2; Figma, Adicionar refeição e Minhas refeições. \\ \hline
   RF13 & Consultar, na tela Semana, o planejamento de alimentação e de atividade física de cada data e abrir os detalhes do dia pelo cartão correspondente. & T8; Figma, Semana e Planejamento do dia. \\ \hline
-  RF14 & Apresentar, em Evolução, uma visão consolidada dos registros ao longo do tempo e dar acesso ao histórico detalhado de métricas. & Seção~\ref{sec:fittrack-prototipo-de-alta-fidelidade}; Figma, Evolução. \\ \hline
+  RF14 & Apresentar, em Evolução, uma visão consolidada dos registros ao longo do tempo e dar acesso ao histórico detalhado de métricas. & seção~\ref{sec:fittrack-prototipo-de-alta-fidelidade}; Figma, Evolução. \\ \hline
   RF15 & Registrar uma avaliação corporal com medidas informadas pela pessoa e permitir consultar a avaliação salva. & Figma, Nova avaliação corporal e avaliação salva. \\ \hline
   RF16 & Criar e salvar modelos personalizados de planejamento semanal para reaplicação. & Figma, Criar \textit{template} e modelo salvo. \\ \hline
   RF17 & Permitir solicitar a recuperação de acesso e definir uma nova senha por meio de um canal verificado. & Figma, Esqueci a senha e Criar nova senha. \\ \hline
@@ -93,7 +93,7 @@ O tratamento de dados de saúde segue as diretrizes estabelecidas na seção~\re
 
 A arquitetura detalha a especialização; a comunicação, e a coordenação discutidas nas seções~\ref{subsec:caracteristicas-sma-fittrack} e~\ref{subsec:sma-saude}. A distribuição de responsabilidades segue a abordagem orientada a agentes apresentada por \citeonline{jennings2000}, \citeonline{wooldridge2009} e \citeonline{fernandesLucena2017}. Cada agente especializado analisa informações de seu domínio e comunica seu resultado ao Agente Orquestrador, que coordena as análises usadas para produzir as sugestões.
 
-A interface móvel registra e apresenta informações. A camada de persistência mantém os registros associados à conta e disponibiliza à camada de agentes os dados necessários para cada análise. Na camada de agentes, o orquestrador solicita análises aos especialistas e reúne seus resultados antes de devolver uma síntese à aplicação. A Figura~\ref{fig:fittrack-arquitetura} representa o fluxo lógico proposto.
+A aplicação móvel utiliza a camada de persistência no Supabase para registrar e consultar informações associadas à conta do usuário. Nessa mesma camada, os agentes especializados consultam os dados necessários às suas análises. O Agente Orquestrador solicita essas análises; reúne os resultados, e devolve uma síntese à aplicação. A Figura~\ref{fig:fittrack-arquitetura} apresenta a arquitetura lógica proposta para o FitTrack.
 
 \begin{figure}[H]
   \centering
@@ -102,6 +102,8 @@ A interface móvel registra e apresenta informações. A camada de persistência
   \includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{figuras/arquitetura_sma}
   \legend{Fonte — Elaborado pelos autores (2026).}
 \end{figure}
+
+As setas da Figura~\ref{fig:fittrack-arquitetura} indicam o sentido das dependências, das camadas superiores para as inferiores. As solicitações e as respostas trocadas entre os agentes são detalhadas na seção sobre o protocolo de comunicação.
 
 \subsection{Agente de Alimentação}
 \label{subsec:fittrack-agente-de-alimentacao}
@@ -125,10 +127,22 @@ O Agente Orquestrador iniciará as solicitações de análise; reunirá as respo
 
 Um cenário de conflito ocorre quando o Agente de Atividade Física identifica condições para progressão de carga e o Agente de Saúde sinaliza recuperação insuficiente no período considerado, por exemplo. Nesse cenário, a regra proposta é dar prioridade à indicação de recuperação antes de sugerir progressão. O orquestrador pode manter a carga planejada ou sugerir sua redução, acompanhada da justificativa que sustenta o ajuste. A escolha entre essas ações, seus critérios e o tratamento de situações com dados incompletos serão refinados e avaliados na segunda parte desse trabalho, de acordo com a seção~\ref{sec:planejamento-validacao-sma}.
 
-\subsection{Protocolo de comunicação entre os agentes}
+Sumarizando essas relações, tem-se a Figura~\ref{fig:trocas-agentes}, na qual evidenciam-se as principais trocas de informação entre os agentes envolvidos na solução.
+
+\begin{figure}[H]
+  \centering
+  \caption{Principais trocas de informação entre os agentes do FitTrack}
+  \label{fig:trocas-agentes}
+  \includegraphics[width=\linewidth,height=0.72\textheight,keepaspectratio]{figuras/trocas-agentes}
+  \legend{Fonte — Elaborado pelos autores (2026).}
+\end{figure}
+
+A Figura~\ref{fig:trocas-agentes} sintetiza as principais trocas de informação entre a aplicação móvel e os agentes do FitTrack. O Agente Orquestrador recebe a solicitação da aplicação e encaminha pedidos de análise aos agentes especializados. A partir das respostas recebidas, o orquestrador devolve à aplicação uma síntese ou uma sugestão acompanhada dos fatores que a fundamentam.
+
+\subsection{Protocolo de comunicação entre os agentes} 
 \label{subsec:fittrack-protocolo-de-comunicacao-entre-os-agentes}
 
-A comunicação proposta utilizará mensagens do SPADE transmitidas por XMPP, conforme a seção~\ref{sec:camada-agentes} \cite{spade2026}. O contrato inicial prevê, nos metadados, uma performativa e um identificador da solicitação. As mensagens usarão \textit{request} para solicitar uma análise, \textit{inform} para comunicar um resultado e \textit{failure} para sinalizar que a análise não foi produzida por falha de processamento. A indisponibilidade de registros pode ser informada como condição da análise, distinguindo a falta de dados de uma falha na execução.
+A comunicação proposta utilizará mensagens do SPADE transmitidas por XMPP, conforme a seção~\ref{sec:camada-agentes} \cite{spade2026}. O contrato inicial prevê, nos metadados, uma performativa e um identificador da solicitação. As mensagens usarão \textit{request} para solicitar uma análise, \textit{inform} para comunicar um resultado, e \textit{failure} para sinalizar que a análise não foi produzida por falha de processamento. A indisponibilidade de registros pode ser informada como condição da análise, distinguindo a falta de dados de uma falha na execução.
 
 O corpo da solicitação deverá identificar o contexto autorizado; o período de referência, e o domínio a analisar. A resposta deverá usar o mesmo identificador e informar o período; a síntese; os fatores considerados, e a condição dos dados. A proposta inicial prevê análise sob demanda ao consultar o resumo ou atualizar um registro relevante, com a periodicidade e as regras de reprocessamento a refinar durante a implementação. Nos ensaios controlados, o servidor XMPP embutido no SPADE permitirá executar os cenários em uma única máquina. A configuração de implantação distribuída fica para etapa posterior.
 
@@ -159,7 +173,7 @@ O protótipo de alta fidelidade do FitTrack foi desenvolvido no Figma para repre
 
 Além das telas específicas dos três módulos, o protótipo inclui as telas Hoje, Semana e Evolução. Essas telas organizam a consulta às informações da rotina em três momentos de uso: o acompanhamento do dia; a consulta ao planejamento semanal, e a visualização dos registros ao longo do tempo.
 
-No primeiro acesso, a orientação Primeiros passos na tela Hoje indica a etapa seguinte e sinaliza a conclusão de cada etapa. O usuário é orientado a planejar a alimentação; planejar o primeiro treino, e registrar a primeira pesagem. A tela Hoje apresenta o resumo do dia e dá acesso às ações e sugestões relacionadas à rotina do usuário. Nos fluxos avaliados, também funciona como ponto de retorno após ações como o ajuste da porção do jantar e o registro de uma pesagem com consulta ao histórico.
+No primeiro acesso, a orientação Primeiros passos na tela Hoje indica a etapa seguinte e sinaliza a conclusão de cada etapa. O usuário é orientado a planejar a alimentação; planejar o primeiro treino, e registrar a primeira pesagem. A tela Hoje apresenta o resumo do dia e confere acesso às ações e sugestões relacionadas à rotina do usuário. Nos fluxos avaliados, também funciona como ponto de retorno após ações como o ajuste da porção do jantar e o registro de uma pesagem com consulta ao histórico.
 
 A tela Semana reúne o planejamento de alimentação e atividade física em uma visão semanal. Ao selecionar o cartão de um dia, o usuário pode consultar as refeições e a atividade física previstas para aquela data. No Maze, a localização desse cartão foi avaliada em uma tarefa de primeiro clique, conforme o Quadro~\ref{qua:tarefas-teste-maze}.
 
@@ -197,7 +211,7 @@ O Quadro~\ref{qua:fittrack-fluxos} relaciona os fluxos com tarefa no Maze e as t
 \end{longtable}
 \endgroup
 
-A Figura~\ref{fig:fittrack-prototipo} ilustra a tela Hoje e apresenta uma tela representativa de cada módulo principal.
+A Figura~\ref{fig:fittrack-prototipo} ilustra a tela Hoje e apresenta uma tela representativa de cada módulo principal. Em cada tela, foram usadas boas práticas de design, visando melhorar a usabilidade e a experiência de usuário.
 
 \begin{figure}[H]
   \centering
@@ -227,6 +241,10 @@ A Figura~\ref{fig:fittrack-prototipo} ilustra a tela Hoje e apresenta uma tela r
   \end{minipage}
   \legend{Fonte: elaborado pelos autores (2026).}
 \end{figure}
+
+Nas telas do protótipo, o uso de cores; barras de progresso, e ícones buscou facilitar a leitura das informações e a localização das ações. Na tela Hoje (a), a seção “Sugestão do FitTrack” recebe um fundo verde-claro, e o botão “Aplicar sugestão”, em verde mais intenso, destaca a ação associada à recomendação. Uma barra de progresso apresenta a quantidade de calorias registradas em relação à meta diária. Na tela Alimentação do dia (b), barras semelhantes permitem acompanhar as calorias e as quantidades de proteínas, carboidratos e gorduras em relação às respectivas metas. As refeições são organizadas em cartões com horário, ícone e indicação de estado.
+
+Na tela Atividade física do dia (c), a identificação do treino previsto; a lista de exercícios, e a recomendação de ajuste aparecem em áreas distintas. O botão “Iniciar treino” recebe destaque em verde; enquanto “Editar treino de hoje” aparece como ação secundária. Na tela Saúde de hoje (d), a classificação de recuperação é acompanhada de uma indicação textual e de um acesso à explicação completa. As métricas são apresentadas em cartões com o nome e o valor de cada indicador, e o botão “Ver histórico completo” confere acesso aos registros anteriores.
 
 A avaliação do protótipo concentrou-se na navegação; na interpretação das informações, e na realização das ações simuladas. No fluxo de ajuste de carga, por exemplo, foi possível observar se os participantes conseguiam aplicar a sugestão apresentada e concluir a sessão de atividade física. O funcionamento dos agentes responsáveis pela geração das sugestões será investigado após a implementação do Sistema Multiagentes. Os resultados da avaliação preliminar são apresentados na seção~\ref{sec:fittrack-resultados-da-analise-preliminar-junto-ao-publico-alvo}.
 
@@ -278,7 +296,7 @@ O tempo médio e os cliques fora de áreas interativas foram extraídos do paine
 
 As cinco tarefas de primeiro acesso tiveram sucesso registrado entre 88,9\% e 95,0\%. O planejamento semanal da alimentação teve o maior tempo médio (90,1 s) e 55,8\% de cliques fora de áreas interativas. Dos 16 percursos bem-sucedidos nessa tarefa, 11 seguiram o caminho previsto e cinco chegaram ao destino por caminhos alternativos. Esses indicadores apontam esforço de navegação mesmo entre tentativas que alcançaram a tela esperada.
 
-O ajuste da porção do jantar apresentou o menor sucesso (3 de 11). Dez sessões chegaram à área de alimentação; quatro passaram pelas telas de ajuste de porção e de jantar registrado, e três retornaram à tela Hoje. Entre as oito tentativas não concluídas, sete passaram por "Comi conforme planejado" e "Minhas refeições", e seis chegaram a "Adicionar refeição". Os desvios observados indicam dificuldade para localizar a edição de uma refeição existente. As contagens por sistema operacional são insuficientes para atribuir a dificuldade a uma plataforma específica.
+O ajuste da porção do jantar apresentou o menor sucesso (3 de 11). Dez sessões chegaram à área de alimentação; quatro passaram pelas telas de ajuste de porção e de jantar registrado, e três retornaram à tela Hoje. Entre as oito tentativas não concluídas, sete passaram por "Comi conforme planejado" e "Minhas refeições", e seis chegaram a "Adicionar refeição". Os desvios observados indicam dificuldade para localizar a edição de uma refeição existente. As contagens por sistema operacional são insuficientes para atribuir a dificuldade à uma plataforma específica.
 
 A análise dos percursos também revelou diferenças entre alcançar a tela final e percorrer as etapas solicitadas. Na primeira pesagem, o Maze registrou 14 sucessos em 15 tentativas, dos quais dois pelo caminho previsto. A tela "Peso registrado" apareceu em dez dos percursos que chegaram à tela final (10 de 15 tentativas, 66,7\%). Na tarefa de registrar o peso e conferi-lo no histórico, sete de dez tentativas chegaram à tela final, mas quatro percursos passaram pelo histórico específico com o peso atualizado antes de retornar (40,0\%). Duas das três tentativas que não chegaram ao destino terminaram em "Histórico das métricas". As taxas da Tabela~\ref{tab:fittrack-percursos} devem ser lidas à luz da configuração de sucesso e dos percursos intermediários.
 
@@ -300,7 +318,7 @@ As tarefas 7 e 8, do tipo \textit{first-click}, avaliaram a localização das a�
   \legend{Fonte — Elaborado pelos autores (2026), com base no relatório de resultados do Maze.}
 \end{table}
 
-Na tarefa 7, as sete tentativas fora do alvo selecionaram o botão de histórico. A concentração em um único elemento indica que os dois acessos competiram pela atenção naquela tela. Na tarefa 8, os quatro cliques fora da área esperada se distribuíram por quatro elementos distintos. O primeiro clique registra a encontrabilidade da ação. A clareza percebida da sugestão é discutida a partir das respostas ao questionário posterior.
+Na tarefa 7, as sete tentativas fora do alvo selecionaram o botão de histórico. A concentração em um único elemento indica que os dois acessos competiram pela atenção naquela tela. Na tarefa 8, os quatro cliques fora da área esperada distribuíram-se por quatro elementos distintos. O primeiro clique registra a encontrabilidade da ação. A clareza percebida da sugestão é discutida a partir das respostas ao questionário posterior.
 
 \begin{table}[H]
   \centering
@@ -321,7 +339,7 @@ Na tarefa 7, as sete tentativas fora do alvo selecionaram o botão de histórico
 
 A escala vai de 1 (muito difícil) a 7 (muito fácil), com ponto neutro em 4.
 
-A primeira pesagem teve a maior média de facilidade (5,7), com 11 de 15 respostas entre 5 e 7. No planejamento semanal da alimentação, sete de 16 respostas ficaram no ponto neutro. A tarefa de registrar e reencontrar o peso apresentou a menor média (4,5) e quatro de dez avaliações abaixo do ponto neutro. Como as bases das perguntas variaram, a comparação é descritiva. Os materiais agregados disponíveis não apresentam a distribuição de respostas à pergunta aberta sobre a mudança sugerida no treino e seu motivo. A compreensão espontânea dessa justificativa permanece sem síntese específica neste recorte.
+A primeira pesagem teve a maior média de facilidade (5,7), com 11 de 15 respostas entre 5 e 7. No planejamento semanal da alimentação, sete de 16 respostas ficaram no ponto neutro. A tarefa de registrar e reencontrar o peso apresentou a menor média (4,5), e quatro de dez avaliações abaixo do ponto neutro. Como as bases das perguntas variaram, a comparação é descritiva. Os materiais agregados disponíveis não apresentam a distribuição de respostas à pergunta aberta sobre a mudança sugerida no treino e seu motivo. A compreensão espontânea dessa justificativa permanece sem síntese específica neste recorte.
 
 \subsection{Resultados do questionário posterior}
 \label{subsec:fittrack-resultados-do-questionario-posterior}

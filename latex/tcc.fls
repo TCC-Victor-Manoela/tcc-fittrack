@@ -424,9 +424,6 @@ INPUT tcc.lot
 INPUT .\tcc.loq
 INPUT .\tcc.loq
 INPUT tcc.loq
-INPUT .\tcc.loc
-INPUT .\tcc.loc
-INPUT tcc.loc
 INPUT .\editaveis\abreviaturas.tex
 INPUT .\editaveis\abreviaturas.tex
 INPUT .\editaveis\abreviaturas.tex
@@ -526,6 +523,12 @@ INPUT .\figuras\arquitetura_sma.png
 INPUT .\figuras\arquitetura_sma.png
 INPUT .\figuras\arquitetura_sma.png
 INPUT .\figuras\arquitetura_sma.png
+INPUT .\figuras\trocas-agentes.png
+INPUT .\figuras\trocas-agentes.png
+INPUT .\figuras\trocas-agentes.png
+INPUT .\figuras\trocas-agentes.png
+INPUT .\figuras\trocas-agentes.png
+INPUT .\figuras\trocas-agentes.png
 INPUT .\figuras\tela_hoje.png
 INPUT .\figuras\tela_hoje.png
 INPUT .\figuras\tela_hoje.png
@@ -584,7 +587,6 @@ INPUT tcc.ind
 OUTPUT tcc.lof
 OUTPUT tcc.lot
 OUTPUT tcc.loq
-OUTPUT tcc.loc
 OUTPUT tcc.toc
 INPUT tcc.aux
 INPUT .\tcc.brf
