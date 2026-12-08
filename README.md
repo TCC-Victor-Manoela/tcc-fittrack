@@ -9,10 +9,6 @@ Template para trabalhos de conclusão de curso (TCC) em LaTeX. Repositório orig
 ## Instalação
 
 1. Clone o repositório
-2. Instale os hooks do git:
-```bash
-make hooks
-```
 
 ## Como Usar
 
@@ -71,19 +67,15 @@ Recomendamos as seguintes extensões para melhor experiência de desenvolvimento
 
 ## Importante: Imagens
 
-- O template **só aceita imagens no formato EPS** (Encapsulated PostScript)
-- Para converter imagens de outros formatos para EPS, utilize conversores online como:
-  - [FreeConvert](https://www.freeconvert.com/)
-  - [CloudConvert](https://cloudconvert.com/)
-  - [Convertio](https://convertio.co/)
-
-Caso queira usar imagens em outros formatos é possível, mas você terá que modificar o template para aceitar outros formatos.
+- O template aceita imagens nos formatos PNG, JPG, JPEG, PDF e EPS.
+- Coloque as imagens em `latex/figuras/` e versione os arquivos normalmente no Git.
+- Sempre que possível, omita a extensão ao incluir uma imagem. Por exemplo:
+  ```latex
+  \includegraphics{figuras/minha-figura}
+  ```
+  Assim, o LaTeX seleciona automaticamente uma extensão suportada.
+- A compilação usa `pdflatex`. Imagens EPS existentes continuam compatíveis e são convertidas automaticamente durante a compilação; os PDFs intermediários dessa conversão não devem ser versionados.
 
 ### Sobre o Controle de Versão das Imagens
 
-Para contornar as limitações de tamanho do GitHub (imagens EPS podem ser grandes), o projeto utiliza um sistema automatizado:
-
-1. O hook `post-commit` comprime todas as imagens em `figuras.zip` e faz um commit *ammend* do arquivo zip
-2. Isso permite versionar as imagens sem exceder os limites do GitHub porque o zip fica levinho :)
-
-As imagens devem ser colocadas no diretório `latex/figuras/`.
+As imagens usadas pelo TCC são versionadas diretamente em `latex/figuras/`. O projeto não depende de arquivo ZIP nem de hook que altere commits automaticamente.

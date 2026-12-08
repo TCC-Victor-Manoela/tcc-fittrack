@@ -1,49 +1,241 @@
 \chapter{Suporte Tecnológico}
-\label{cap-suporte-tecnologico}
+\label{cap:suporte-tecnologico}
 
-\section{Ferramentas de Apoio Geral}
-\label{st-tcc}
+Este capítulo apresenta o suporte tecnológico adotado para a modelagem, a prototipação, o desenvolvimento, a validação e a organização do FitTrack. As tecnologias foram agrupadas em \nameref{sec:apoio-geral-modelagem}; \nameref{sec:prototipacao-validacao-usuarios}; \nameref{sec:desenvolvimento-aplicativo}; \nameref{sec:camada-agentes}; \nameref{sec:dados-dominio}; \nameref{sec:validacao-sma}; \nameref{sec:organizacao-apoio-pesquisa}, e \nameref{sec:consideracoes-finais-suporte}. Os Quadros~\ref{qua:spade-jade} e~\ref{qua:tecnologias-apoio}, dispostos ao final do capítulo, sintetizam o nome, a descrição, o endereço eletrônico e a versão de cada recurso. Em conformidade com a delimitação apresentada no \hyperref[cap:introducao]{Capítulo 1}, a avaliação com usuários investiga os fluxos, a usabilidade, a compreensão das informações e a adequação percebida da solução; enquanto a corretude das funcionalidades dos agentes e de sua integração é verificada separadamente por testes técnicos executados em cenários controlados \textit{in silico}.
 
+\section{Apoio geral e modelagem}
+\label{sec:apoio-geral-modelagem}
 
-\section{Ferramentas de Modelagem}
-\label{st-modelagem}
+As tecnologias desta seção apoiam atividades transversais do trabalho. Elas permitem registrar a evolução dos artefatos, organizar as tarefas do Scrum Adaptado e representar visualmente os elementos da proposta antes de sua implementação. Essa separação favorece a rastreabilidade entre planejamento, modelagem, código e evidências de validação.
 
-\section{Ferramentas de Desenvolvimento}
-\label{st-desenvolvimento}
+\subsection{GitHub}
+\label{subsec:github}
 
-\section{Resumo do Capítulo}
-\label{st-resumo}
+O GitHub é uma plataforma de hospedagem de repositórios baseada no Git, sistema distribuído de controle de versões utilizado para registrar e gerenciar as alterações realizadas nos artefatos do projeto \cite{git2026,github2026}. No FitTrack, será utilizado para armazenar e versionar o código-fonte, apoiar a colaboração entre os autores e preservar o histórico de alterações. As Issues e o GitHub Projects organizarão tarefas, correções e critérios de aceite; enquanto o GitHub Actions executará automaticamente verificações e testes. Esses recursos apoiarão o Scrum Adaptado descrito na seção~\ref{sec:metodologia-resumida}, permitindo acompanhar o \textit{backlog} e os incrementos do projeto \cite{github2026}.
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed scelerisque porta accumsan. Cras sed vestibulum lorem. Curabitur ac tincidunt urna. Praesent non faucibus risus. Praesent efficitur lacus et euismod venenatis. Nulla nec ante felis. Praesent ex libero, mollis sit amet commodo et, finibus id orci. Pellentesque ut mi accumsan sapien hendrerit maximus. Praesent iaculis sit amet erat a imperdiet. Maecenas ac leo pulvinar lacus posuere pharetra. Sed suscipit, arcu ut commodo elementum, ipsum tellus fermentum dolor, nec aliquam elit tellus et felis. Phasellus lacinia tempus tempus. In dictum mi purus, nec lobortis turpis consequat in. Etiam suscipit leo quis augue vulputate auctor.
+\subsection{Miro}
+\label{subsec:miro}
 
-% \begin{table}[h]
-% 	\centering
-% 	\caption[Principais ferramentas do trabalho]{Principais ferramentas do trabalho e as suas respectivas versões.}
-% 	\label{tabela-versoes-ferramentas}
-% 	\begin{tabular}{llll}
-%         \hline
-%         \multicolumn{1}{c}{\textbf{Ferramenta}} & \multicolumn{1}{c}{\textbf{Categoria}} & \multicolumn{1}{c}{\textbf{Link}}                                                                                                                                 & \multicolumn{1}{c}{\textbf{Versão Utilizada}} \\ \hline
-%         \LaTeX                   & Apoio Geral                                    & \href{https://www.latex-project.org/}{Acesso}                                                                                                             & 3.14159265                                    \\ \hline
-%         Zotero                                  & Apoio Geral                                    & \href{https://www.zotero.org/}{Acesso}                                                                                                                    & 6.0.37                                        \\ \hline
-%         Notion                                  & Apoio Geral                                    & \href{https://www.notion.so/product}{Acesso}                                                                                                              & 3.5.0 (3.5.0)                                 \\ \hline
-%         Telegram                                  & Apoio Geral                                    & \href{https://telegram.org/}{Acesso}                                                                                                              & 10.13.264000 AppStore                                 \\ \hline
-%         Microsoft Teams                                  & Apoio Geral                                    & \href{https://www.microsoft.com/pt-br/microsoft-teams/teams-for-home}{Acesso}                                                                                                              & 24102.2214.2869.7475                                 \\ \hline
-%         Slack                                   & Apoio Geral                                    & \href{https://slack.com/about}{Acesso}                                                                                                                    & 4.38.115                                      \\ \hline
-%         Adobe Acrobat Reader                    & Apoio Geral                                    & \href{https://www.adobe.com/br/acrobat.html}{Acesso}                                                                                                      & 2024.002.20687                                \\ \hline
-%         Freeform                                & Modelagem                              & \href{https://www.apple.com/br/newsroom/2022/12/apple-launches-freeform-a-powerful-new-app-designed-for-creative-collaboration/}{Acesso}                  & 2.4 (367.51)                                  \\ \hline
-%         StarUML                                 & Modelagem                              & \href{https://staruml.sourceforge.net/v1/}{Acesso}                                                                                                        & 5.0.2.1570                                    \\ \hline
-%         RE-Tools                                & Modelagem                              & \href{https://personal.utdallas.edu/$\sim$chung/Sam\_Supakkul/RE-Tools/NFR-Framework.html}{Acesso}                                                        & 3.2                                           \\ \hline
-%         Git                                     & Desenvolvimento                        & \href{https://git-scm.com/}{Acesso}                                                                                                                       & 2.44.0                                        \\ \hline
-%         VsCode                                  & Desenvolvimento                        & \href{https://code.visualstudio.com/docs}{Acesso}                                                                                                         & 1.88.1                                        \\ \hline
-%         GitHub                                  & Desenvolvimento                        & \href{https://github.com/}{Acesso}                                                                                                                        & 3.3.14                                        \\ \hline
-%         Docker                                  & Desenvolvimento                        & \href{https://docs.docker.com/get-docker/}{Acesso}                                                                                                        & 26.0.0                                        \\ \hline
-%         Python                                  & Desenvolvimento                        & \href{https://docs.python.org/3/faq/general.html}{Acesso}                                                                                                 & 3.12.3                                        \\ \hline
-%         Node                                  & Desenvolvimento                        & \href{https://nodejs.org/en/}{Acesso}                                                                                                 & v.22.11.0                                        \\ \hline
-%         SQL                                  & Desenvolvimento                        & -                                                                                                 & -                                        \\ \hline
-%         DBeaver                              & Desenvolvimento                        & \href{https://dbeaver.io/}{Acesso}                                                                                                          & 24.3.4.202502021521                                         \\ \hline
-%         PostgreSQL                              & Desenvolvimento                        & \href{https://www.postgresql.org/about/}{Acesso}                                                                                                          & 14.11                                         \\ \hline
-%         DuckDB                                  & Desenvolvimento                        & \href{https://duckdb.org/}{Acesso}                                                                                                                        & 0.10.1                                        \\ \hline
-%         Wireshark                                  & Desenvolvimento                        & \href{https://www.wireshark.org/}{Acesso}                                                                                                                        & 4.4.1                                        \\ \hline
-%         \end{tabular}
-% 	\legend{Fonte: Autor.}
-% \end{table}
+O Miro é um quadro colaborativo \textit{on-line} que permite construir e revisar representações visuais. No FitTrack, a ferramenta tem sido utilizada para elaborar diagramas UML, o modelo entidade-relacionamento, fluxos de interação e a visão em camadas da arquitetura. Os artefatos de modelagem que descrevem a proposta, posteriormente apresentados no \hyperref[cap:proposta-fittrack]{Capítulo 5}, foram produzidos ou consolidados no Miro \cite{miro2026}.
+
+\subsection{LaTeX (MiKTeX 26.2 )}
+\label{subsec:latex-miktex}
+
+O LaTeX é um sistema de preparação de documentos utilizado para estruturar textos acadêmicos e controlar elementos como seções, referências cruzadas, figuras, quadros e referências bibliográficas \cite{latex2026}. No presente trabalho, tem sido empregado para a padronização da monografia e para a separação entre conteúdo e formatação.
+
+\section{Prototipação e validação com usuários}
+\label{sec:prototipacao-validacao-usuarios}
+
+A prototipação permite representar os fluxos principais do FitTrack antes da implementação integral do aplicativo. Nesta etapa, as ferramentas selecionadas apoiam a construção do protótipo de alta fidelidade; a execução das tarefas de usabilidade; a coleta das respostas dos participantes, e a organização dos dados obtidos. Essa avaliação não é utilizada para demonstrar a corretude interna dos agentes, pois seu foco está na experiência de uso e na interpretação das informações apresentadas.
+
+\subsection{Figma}
+\label{subsec:figma}
+
+O Figma é uma ferramenta colaborativa de \textit{design} de interfaces e prototipação interativa \cite{figma2026}. No FitTrack, foi utilizado para construir o protótipo de alta fidelidade dos principais fluxos de alimentação, atividade física e indicadores de saúde. Esse protótipo constitui o principal insumo do quarto objetivo específico, que prevê uma avaliação preliminar dos fluxos junto ao público-alvo.
+
+A opção pela alta fidelidade está relacionada à necessidade de apresentar aos participantes uma representação visual e interativa próxima da solução pretendida. Conforme discutido na seção~\ref{subsec:prototipacao-avaliacao}, a fidelidade do protótipo pode influenciar o comportamento, a avaliação subjetiva e as emoções observadas durante testes de usabilidade \cite{sauerSonderegger2009}. Para impedir a exposição de informações pessoais e manter o controle sobre os cenários, o protótipo usa exclusivamente dados fictícios.
+
+\subsection{Maze}
+\label{subsec:maze}
+
+O Maze é uma plataforma de pesquisa e testes de usabilidade que permite importar protótipos do Figma e organizar tarefas orientadas a objetivos. No FitTrack, cada participante realiza missões associadas aos fluxos principais do aplicativo. A plataforma fornece métricas como taxa de sucesso, abandono, taxa de cliques incorretos e duração média, além de registrar os caminhos de navegação percorridos durante as tarefas \cite{maze2026}.
+
+Os resultados do Maze foram interpretados em conjunto com os registros de observação, o diário de campo e as respostas coletadas por meio do Google Forms, em consonância com as categorias discutidas por \citeonline{kronbauer2012}. A plataforma integra o estudo observacional apresentado na seção~\ref{sec:metodologia-resumida}, mas o protocolo, a amostra, as tarefas, os instrumentos de coleta, os procedimentos de análise e os cuidados éticos serão detalhados no \hyperref[cap:metodologia]{Capítulo 4}. O protótipo não solicita a inserção de dados reais de saúde.
+
+\subsection{Google Forms}
+\label{subsec:google-forms}
+
+O Google Forms é uma ferramenta para criação e aplicação de formulários \textit{on-line}. No FitTrack, foi utilizado para aplicar um questionário após a execução das tarefas no Maze, com o objetivo de registrar as respostas e as percepções dos participantes sobre a usabilidade, a compreensão das informações e a adequação percebida da solução \cite{googleForms2026}. O formulário não solicita dados reais de saúde, e o instrumento, as questões, os procedimentos de aplicação e os cuidados éticos serão detalhados no \hyperref[cap:metodologia]{Capítulo 4}.
+
+\subsection{Google Sheets}
+\label{subsec:google-sheets}
+
+O Google Sheets é uma ferramenta de planilhas eletrônicas que permite organizar dados em tabelas e representá-los por meio de gráficos. As respostas coletadas no Google Forms foram armazenadas em uma planilha vinculada, mantendo os dados estruturados para tratamento posterior \cite{googleFormsResponses2026}. No FitTrack, o Google Sheets foi utilizado para tabular as respostas do questionário, calcular medidas descritivas compatíveis com os dados coletados e produzir tabelas e gráficos para apresentação dos resultados \cite{googleSheetsCharts2026}. As respostas abertas foram organizadas para posterior análise qualitativa, conforme os procedimentos definidos no \hyperref[cap:metodologia]{Capítulo 4}.
+
+\section{Desenvolvimento do aplicativo}
+\label{sec:desenvolvimento-aplicativo}
+
+O aplicativo FitTrack será desenvolvido para dispositivos móveis, com o objetivo de disponibilizar os módulos de alimentação, atividade física e indicadores de saúde em uma única interface. A seleção tecnológica considera a possibilidade de compartilhar código entre Android e iOS, manter tipagem estática e utilizar serviços de autenticação e persistência compatíveis com o escopo acadêmico do projeto.
+
+\subsection{Visual Studio Code (1.146.0)}
+\label{subsec:visual-studio-code}
+
+O Visual Studio Code é um editor de código extensível, que reúne recursos de edição, depuração, integração com Git e suporte a diferentes linguagens \cite{microsoftVscode2026}. A versão 1.146.0 será o ambiente principal de desenvolvimento do aplicativo e dos componentes em Python.
+
+\subsection{TypeScript}
+\label{subsec:typescript}
+
+O TypeScript é uma linguagem construída sobre JavaScript, que acrescenta tipagem estática e recursos de verificação durante o desenvolvimento \cite{typescript2026}. No FitTrack, será utilizado na camada móvel para tornar explícitas as estruturas de dados e os contratos entre componentes. A identificação antecipada de incompatibilidades de tipos pode reduzir erros e facilitar a manutenção à medida que os módulos do aplicativo forem ampliados.
+
+\subsection{React Native e Expo}
+\label{subsec:react-native-expo}
+
+O React Native é um \textit{framework} para o desenvolvimento de aplicações móveis com componentes escritos em JavaScript ou TypeScript \cite{reactNative2026}. Sua adoção permite compartilhar parte significativa do código entre Android e iOS, mantendo a possibilidade de integração com recursos nativos quando necessário. Essa característica é compatível com a intenção de alcançar usuários brasileiros nas duas plataformas, considerando a ampla presença de \textit{smartphones} no país apresentada na seção~\ref{sec:contextualizacao}.
+
+O Expo será utilizado como conjunto de ferramentas sobre o React Native para executar o projeto, gerar versões instaláveis e distribuir compilações de teste \cite{expo2026}. Para notificações, a biblioteca \textit{expo-notifications} fornecerá uma interface unificada para Android e iOS. As versões das dependências serão obtidas no arquivo \textit{package.json} quando o projeto for inicializado. O Expo utiliza o Node.js como ambiente de execução de suas ferramentas de linha de comando, e o npm para o gerenciamento das dependências do aplicativo \cite{node2026}. As versões utilizadas serão registradas no Quadro~\ref{qua:tecnologias-apoio} e no arquivo \textit{package.json} do projeto.
+
+\subsection{Supabase}
+\label{subsec:supabase}
+
+O Supabase é uma plataforma de serviços de \textit{backend}, construída sobre o PostgreSQL, que reúne banco de dados relacional, autenticação e armazenamento de arquivos \cite{supabase2026}. No FitTrack, manterá as tabelas do modelo de dados; autenticará os usuários, e disponibilizará aos agentes os registros necessários. O controle de acesso será implementado por meio de \textit{Row Level Security} (RLS), relacionando cada registro ao usuário autenticado para restringir a consulta e a alteração às próprias linhas.
+
+Dados relativos à saúde são classificados como dados pessoais sensíveis pela LGPD \cite{brasilLgpd2018}. Na avaliação técnica do Sistema Multiagentes serão utilizados dados sintéticos; enquanto o protótipo destinado ao estudo com usuários apresentará dados fictícios. Na integração futura com Apple HealthKit e Health Connect, o acesso aos registros dependerá da autorização do usuário, e deverá observar finalidade informada, minimização dos dados, medidas de segurança e análise de riscos. Os dados eventualmente importados por essa integração não serão utilizados na avaliação técnica dos agentes; nem no estudo observacional. O projeto será criado na região \textit{South America} (São Paulo), código sa-east-1, pela proximidade com o público brasileiro; essa escolha favorece a residência e o desempenho dos dados, mas não comprova, isoladamente, conformidade com a LGPD.
+
+\section{Camada de Agentes}
+\label{sec:camada-agentes}
+
+A camada de agentes é responsável por separar as análises de alimentação, atividade física e saúde e coordenar seus resultados. Para essa finalidade, foi selecionado o SPADE, \textit{framework} em Python voltado ao desenvolvimento de sistemas multiagentes com comunicação baseada no protocolo XMPP. A arquitetura detalhada, as mensagens e as regras do agente orquestrador serão apresentadas no \hyperref[cap:proposta-fittrack]{Capítulo 5}.
+
+\subsection{SPADE}
+\label{subsec:spade}
+
+O SPADE é um \textit{framework} de código aberto para o desenvolvimento de sistemas multiagentes em Python. Sua terceira geração foi descrita por \citeonline{palanca2020} como uma atualização orientada às necessidades contemporâneas desse tipo de sistema. A plataforma utiliza identificadores \textit{Jabber ID} (JID), compostos pelo nome do agente e pelo domínio do servidor, para identificar os participantes e estabelecer conexões autenticadas.
+
+O SPADE disponibiliza comportamentos cíclicos, periódicos, executados uma única vez e baseados em máquinas de estados finitos. A comunicação ocorre por mensagens entre os JIDs, e a execução assíncrona utiliza o mecanismo \textit{asyncio} do Python. No FitTrack, esses recursos darão suporte aos agentes especializados e ao agente orquestrador, operacionalizando as características de especialização, comunicação e coordenação descritas na seção~\ref{subsec:caracteristicas-sma-fittrack}. A arquitetura e as responsabilidades detalhadas serão apresentadas no \hyperref[cap:proposta-fittrack]{Capítulo 5}.
+
+A escolha do SPADE também considerou o JADE, \textit{framework} consolidado em Java e aderente às especificações da Foundation for Intelligent Physical Agents (FIPA) \cite{bellifemine2003}. O Quadro~\ref{qua:spade-jade} sintetiza os critérios relevantes para o FitTrack.
+
+\begin{quadro}[H]
+  \centering
+  \caption{Comparação entre SPADE e JADE para o FitTrack}
+  \label{qua:spade-jade}
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{0.17\textwidth}|>{\raggedright\arraybackslash}p{0.23\textwidth}|>{\raggedright\arraybackslash}p{0.21\textwidth}|>{\raggedright\arraybackslash}X|}
+    \hline
+    Critério & SPADE & JADE & Implicação para o FitTrack \\ \hline
+    Linguagem & Python & Java & Python se integra diretamente às bibliotecas de análise e geração de dados sintéticos. \\ \hline
+    Comunicação & XMPP; mensagens assíncronas com metadados FIPA & Mensagens ACL e serviços aderentes à FIPA & Ambos apoiam comunicação; o SPADE exige uma infraestrutura XMPP. \\ \hline
+    Comportamento & Cíclicos, periódicos, de uma execução e máquinas de estado & Comportamentos e ciclo de vida próprios do JADE & Ambos permitem representar responsabilidades especializadas. \\ \hline
+    Ecossistema de dados & Integração direta com NumPy e pandas & Integração possível, porém separada do ecossistema Python & O SPADE reduz a necessidade de comunicação entre linguagens. \\ \hline
+    Maturidade acadêmica & \textit{Framework} mais recente & Ampla utilização na literatura e suporte ao padrão FIPA & O JADE oferece maior tradição; o SPADE apresenta maior aderência à \textit{stack} tecnológica escolhida. \\ \hline
+  \end{tabularx}
+  \legend{Fonte: elaborado pelos autores (2026).}
+\end{quadro}
+
+Diante desses critérios, o SPADE foi selecionado por manter a lógica dos agentes, o tratamento tabular e a geração de dados sintéticos no ecossistema Python. O uso de XMPP e sua menor presença na literatura, quando comparado ao JADE, serão registrados como limitações da escolha.
+
+\subsection{Servidor XMPP}
+\label{subsec:servidor-xmpp}
+
+O SPADE utiliza o \textit{Extensible Messaging and Presence Protocol} (XMPP) para registrar, autenticar e manter a comunicação entre agentes \cite{spade2026}. Nos testes controlados do FitTrack, será adotado o servidor XMPP embutido do próprio SPADE, iniciado e encerrado com o processo de teste. A solução reduz a configuração e favorece a reprodutibilidade em uma única máquina, mas não avalia comunicação distribuída; nem falhas de rede. Uma implantação futura deverá utilizar um servidor XMPP externo, protegido e monitorado.
+
+\subsection{Python (3.13), NumPy e pandas}
+\label{subsec:python-numpy-pandas}
+
+O Python 3.13 será utilizado na implementação dos agentes e na geração dos cenários sintéticos \cite{python2026}. A biblioteca NumPy apoiará cálculos numéricos; geração de sequências pseudoaleatórias, e operações sobre vetores \cite{harris2020}. O pandas organizará registros tabulares e métricas semanais \cite{mckinney2010}.
+
+\section{Dados de domínio}
+\label{sec:dados-dominio}
+
+Os agentes necessitam de fontes de dados que representam os elementos do domínio. Para o módulo de alimentação, serão utilizadas bases de composição de alimentos. Para os demais módulos, a validação técnica será realizada com valores sintéticos. O aplicativo poderá, adicionalmente, integrar-se ao Apple HealthKit e ao Health Connect para importar registros provenientes de dispositivos e aplicativos de saúde. Essa integração será complementar, e seus dados não serão utilizados na validação técnica do Sistema Multiagentes; nem no estudo observacional.
+
+\subsection{Base de alimentos TACO e USDA FoodData Central}
+\label{subsec:taco-usda-fooddata}
+
+A Tabela Brasileira de Composição de Alimentos (TACO), produzida pelo Núcleo de Estudos e Pesquisas em Alimentação da Universidade Estadual de Campinas, será a referência prioritária para alimentos brasileiros. O FitTrack utilizará sua quarta edição revisada e ampliada, publicada em 2011 e composta por 597 alimentos \cite{nepa2011}. O FoodData Central, mantido pelo United States Department of Agriculture, complementará itens ausentes na TACO \cite{usda2026}. A origem de cada registro será preservada para evitar combinações inadequadas entre unidades e porções.
+
+No agente de alimentação, as quantidades registradas serão convertidas para a unidade de referência da base selecionada. Os valores de energia, proteínas, carboidratos e lipídios serão proporcionados à quantidade consumida e agregados por período. Como o FoodData Central é atualizado periodicamente, sua versão será identificada pela data de liberação do conjunto efetivamente utilizado.
+
+\subsection{Dados de saúde de dispositivos}
+\label{subsec:dados-saude-dispositivos}
+
+Apple HealthKit e Health Connect possibilitam a integração de registros produzidos por dispositivos e aplicativos de saúde, incluindo dados de sono, frequência cardíaca, variabilidade da frequência cardíaca e atividade física \cite{apple2026,googleHealthConnect2026}. A implementação dessa funcionalidade dependerá das permissões concedidas pelo usuário; da disponibilidade dos indicadores no dispositivo utilizado, e da configuração dos módulos nativos nas plataformas iOS e Android. No FitTrack, essa integração poderá ser implementada como uma forma complementar de entrada de dados. Entretanto, a validação técnica dos agentes continuará baseada exclusivamente em dados sintéticos, evitando que os resultados dependam da disponibilidade ou das características de um modelo específico de \textit{wearable}.
+
+\section{Validação do Sistema Multiagentes}
+\label{sec:validacao-sma}
+
+A validação do SMA será conduzida separadamente da avaliação com usuários. Enquanto o estudo observacional investiga a interface e a compreensão das informações, os testes desta seção verificam se os agentes executam as regras previstas; comunicam seus resultados, e produzem uma decisão integrada coerente com os cenários definidos. A separação impede que uma percepção positiva do protótipo seja tratada como evidência de corretude da implementação.
+
+\subsection{Abordagem \textit{in silico} e dados sintéticos}
+\label{subsec:abordagem-in-silico}
+
+Neste trabalho, \textit{in silico} designa a execução de cenários computacionais controlados com entradas, regras e resultados esperados previamente definidos. Os perfis sintéticos representarão combinações de alimentação, atividade física e indicadores de saúde sem corresponder a pessoas reais. Python, NumPy e pandas apoiarão a geração e a organização desses dados, com sementes pseudoaleatórias registradas para permitir a repetição dos testes. Os parâmetros dos perfis, as limitações dos dados sintéticos e o procedimento experimental serão detalhados no \hyperref[cap:metodologia]{Capítulo 4} \cite{kaabachi2025}.
+
+\subsection{Testes automatizados dos agentes}
+\label{subsec:testes-automatizados-agentes}
+
+O pytest será utilizado como estrutura principal de testes em Python \cite{pytest2026}. Como o SPADE executa comportamentos assíncronos, o pytest-asyncio permitirá testar corrotinas, espera por mensagens e encerramento de comportamentos \cite{pytestAsyncio2026}. Os testes verificarão as saídas dos agentes, a troca de mensagens e a decisão do agente orquestrador em cenários controlados. Os casos e critérios de aceitação serão especificados no \hyperref[cap:metodologia]{Capítulo 4}.
+
+\subsection{SonarQube Cloud}
+\label{subsec:sonarqube-cloud}
+
+O SonarQube Cloud é um serviço de inspeção contínua e análise estática de código \cite{sonarqube2026}. No FitTrack, será conectado aos repositórios do aplicativo e da camada de agentes para acompanhar problemas de confiabilidade, segurança e manutenibilidade, além de medidas de cobertura, complexidade e duplicação. A solução em nuvem foi escolhida por dispensar a manutenção de infraestrutura própria e integrar-se ao fluxo do GitHub. O SonarQube Cloud complementará os testes funcionais, sem ser utilizado como evidência isolada da corretude das regras ou da integração entre agentes.
+
+\subsection{Métricas de avaliação do Sistema Multiagentes}
+\label{subsec:metricas-avaliacao-sma}
+
+A avaliação técnica do FitTrack será organizada em três dimensões. A primeira corresponde à corretude funcional, verificada pela comparação entre as respostas produzidas pelos agentes e os resultados esperados em cenários controlados. A segunda contempla a comunicação e a coordenação do Sistema Multiagente, considerando a entrega das mensagens, o tratamento de recomendações conflitantes e o tempo de processamento. A terceira abrange a qualidade interna do código, considerando indicadores como cobertura de testes, duplicação, confiabilidade, segurança, manutenibilidade e quantidade de \textit{bugs}. A seleção desses indicadores considera as abordagens de avaliação e qualidade de software, adaptadas às características do FitTrack \cite{marques2026,silva2025}. As métricas, fórmulas, repetições e critérios de aceitação serão detalhados no \hyperref[cap:metodologia]{Capítulo 4}.
+
+\section{Organização e apoio à pesquisa}
+\label{sec:organizacao-apoio-pesquisa}
+
+O Microsoft Teams é utilizado nas reuniões e na comunicação regular da dupla com os orientadores \cite{teams2026}; enquanto o Telegram atende aos avisos gerais e aos contatos que demandam resposta rápida \cite{telegram2026}. A escrita compartilhada é realizada no Google Docs \cite{googleDocs2026}, e posteriormente passado para o LaTeX. O Zotero apoia a organização das referências \cite{zotero2026}, e o Google Acadêmico e o Portal de Periódicos CAPES são utilizados nas buscas bibliográficas \cite{googleScholar2026,capes2026}, cujo procedimento será detalhado no \hyperref[cap:metodologia]{Capítulo 4}.
+
+\section{Considerações finais do capítulo}
+\label{sec:consideracoes-finais-suporte}
+
+Este capítulo apresentou as tecnologias que sustentam o FitTrack. Inicialmente, GitHub, Miro e LaTeX foram relacionados ao versionamento, à modelagem e à preparação da monografia. Figma, Maze, Google Forms e Google Sheets foram associados à prototipação, à avaliação com usuários, à coleta das respostas dos participantes e à organização dos resultados do estudo observacional. Na sequência, Visual Studio Code, TypeScript, React Native, Expo e Supabase foram definidos como suporte ao desenvolvimento do aplicativo. A camada multiagente foi estruturada com SPADE, servidor XMPP embutido e bibliotecas Python; enquanto TACO e FoodData Central foram selecionados como fontes de composição de alimentos. Por fim, foram estabelecidos os recursos e as métricas para validação \textit{in silico}, testes automatizados, análise estática e organização da pesquisa. O \hyperref[cap:metodologia]{Capítulo 4} detalha a metodologia e o protocolo de utilização dessas ferramentas, incluindo a construção dos cenários sintéticos, os critérios de avaliação técnica e os procedimentos do estudo com usuários. Os Quadros~\ref{qua:tecnologias-apoio} e~\ref{qua:ferramentas-organizacao-pesquisa} sumarizam essas tecnologias e ferramentas de apoio, acordando \textit{links} e versões (quando aplicável).
+
+\begin{center}
+  \captionof{quadro}{Tecnologias de apoio ao desenvolvimento, validação e modelagem}
+  \label{qua:tecnologias-apoio}
+\end{center}
+\begingroup
+  \scriptsize
+  \setlength{\tabcolsep}{3pt}
+  \setlength{\LTleft}{0pt}
+  \setlength{\LTright}{0pt}
+  \begin{longtable}{|>{\raggedright\arraybackslash}p{0.14\textwidth}|>{\raggedright\arraybackslash}p{0.32\textwidth}|>{\raggedright\arraybackslash}p{0.23\textwidth}|>{\raggedright\arraybackslash}p{0.20\textwidth}|}
+    \hline
+    Nome & Descrição & Link & Versão \\ \hline
+    \endfirsthead
+    \hline
+    Nome & Descrição & Link & Versão \\ \hline
+    \endhead
+    GitHub & Versionamento, tarefas e automação de testes & \url{https://github.com} & Não se aplica \\ \hline
+    Git & Sistema de controle de versões distribuído & \url{https://git-scm.com/} & 2.48.1 \\ \hline
+    Miro & Modelagem colaborativa e diagramas & \url{https://miro.com} & Não se aplica \\ \hline
+    LaTeX & Preparação e padronização da monografia & \url{https://www.latex-project.org} & MiKTeX 26.2 \\ \hline
+    Figma & Design de interfaces e prototipação interativa & \url{https://www.figma.com} & Não se aplica \\ \hline
+    Maze & Testes remotos de usabilidade sobre protótipos & \url{https://maze.co} & Não se aplica \\ \hline
+    Google Forms & Aplicação do questionário pós-teste e coleta das respostas dos participantes & \url{https://forms.google.com} & Não se aplica \\ \hline
+    Google Sheets & Organização, tabulação e representação gráfica dos resultados da avaliação & \url{https://sheets.google.com} & Não se aplica \\ \hline
+    Visual Studio Code & Ambiente de edição e depuração & \url{https://code.visualstudio.com} & 1.146.0 \\ \hline
+    Node.js e npm & Ambiente de execução e gerenciador de pacotes do aplicativo & \url{https://nodejs.org/} & 22.14.0 \\ \hline
+    TypeScript & Linguagem com tipagem estática para o aplicativo & \url{https://www.typescriptlang.org} & 7.0.2 \\ \hline
+    React Native & Desenvolvimento móvel para Android e iOS & \url{https://reactnative.dev} & 0.88.1 \\ \hline
+    Expo & Execução, compilação e distribuição do aplicativo & \url{https://expo.dev} & SDK 58 \\ \hline
+    Supabase & Banco PostgreSQL, autenticação, armazenamento e RLS & \url{https://supabase.com} & Não se aplica \\ \hline
+    SPADE & \textit{Framework} Python para Sistemas Multiagentes & \url{https://spade-mas.readthedocs.io} & 4.1.4 \\ \hline
+    XMPP embutido & Servidor de comunicação iniciado pelo SPADE & \url{https://spade-mas.readthedocs.io} & Vinculada ao SPADE \\ \hline
+    Python & Implementação dos agentes e geração dos cenários & \url{https://www.python.org} & 3.13 \\ \hline
+    NumPy & Cálculos numéricos e geração pseudoaleatória & \url{https://numpy.org} & 2.5.4 \\ \hline
+    pandas & Organização e análise tabular & \url{https://pandas.pydata.org} & 3.1.1 \\ \hline
+    pytest & Testes automatizados em Python & \url{https://pytest.org} & 9.2.0 \\ \hline
+    pytest-asyncio & Testes de componentes assíncronos & \url{https://pytest-asyncio.readthedocs.io} & 1.5.0 \\ \hline
+    SonarQube Cloud & Análise contínua da qualidade do código & \url{https://sonarcloud.io} & Não se aplica \\ \hline
+    TACO & Composição de alimentos brasileiros & \url{https://nepa.unicamp.br} & 4ª edição, 2011 \\ \hline
+    USDA FoodData Central & Base complementar de composição de alimentos & \url{https://fdc.nal.usda.gov} & Versão 16.0, de 29/10/2026 \\ \hline
+  \end{longtable}
+  \legend{Fonte: elaborado pelos autores (2026).}
+\endgroup
+
+\begin{quadro}[H]
+  \centering
+  \caption{Ferramentas de organização e apoio à pesquisa}
+  \label{qua:ferramentas-organizacao-pesquisa}
+  \scriptsize
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}p{0.16\textwidth}|>{\raggedright\arraybackslash}p{0.34\textwidth}|>{\raggedright\arraybackslash}p{0.25\textwidth}|>{\raggedright\arraybackslash}X|}
+    \hline
+    Nome & Descrição & Link & Versão \\ \hline
+    Microsoft Teams & Reuniões e comunicação da dupla com os orientadores & \url{https://www.microsoft.com/microsoft-teams} & Não se aplica \\ \hline
+    Telegram & Avisos gerais e contatos que demandam resposta rápida & \url{https://telegram.org} & Não se aplica \\ \hline
+    Google Docs & Escrita colaborativa da monografia & \url{https://docs.google.com} & Não se aplica \\ \hline
+    Zotero & Organização das referências bibliográficas & \url{https://www.zotero.org} & 10.0 \\ \hline
+    Google Acadêmico & Busca de publicações acadêmicas & \url{https://scholar.google.com.br} & Não se aplica \\ \hline
+    Periódico CAPES & Busca e acesso a publicações científicas & \url{https://www.periodicos.capes.gov.br} & Não se aplica \\ \hline
+  \end{tabularx}
+  \legend{Fonte: elaborado pelos autores (2026).}
+\end{quadro}

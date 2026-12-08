@@ -1,0 +1,108 @@
+\chapter{Status do Trabalho}
+\label{cap:status-trabalho}
+
+A primeira etapa do FitTrack compreendeu a investigação do problema; a especificação da proposta, e a avaliação preliminar dos principais fluxos em um protótipo de alta fidelidade. Este capítulo apresenta o \nameref{sec:status-andamento-projeto} em relação ao planejamento; os \nameref{sec:status-resultados-tcc1}, e os \nameref{sec:status-resultados-esperados-tcc2}. Adicionalmente, são discutidas as \nameref{sec:status-limitacoes} da primeira etapa; as \nameref{sec:status-continuidade-pesquisa}; o \nameref{sec:status-uso-ia-generativa} ao longo do trabalho, e as \nameref{sec:status-consideracoes-finais} do capítulo.
+
+\section{Andamento do projeto}
+\label{sec:status-andamento-projeto}
+
+O Quadro~\ref{qua:cronograma-tcc1} apresenta o cronograma da primeira etapa do trabalho. As atividades de delimitação do tema e do problema; pesquisa bibliográfica; \textit{benchmarking}; definição do suporte tecnológico, e planejamento metodológico subsidiaram a especificação do FitTrack. A partir desses insumos, foram definidos os requisitos da aplicação; modelada a arquitetura do Sistema Multiagentes (SMA), e elaborado o protótipo de alta fidelidade.
+
+O estudo observacional permitiu examinar a interação com os fluxos representados no protótipo e identificar dificuldades de navegação, de confirmação de registros e de acesso às informações. Os resultados foram analisados e incorporados ao \textit{backlog} preliminar, que reúne as funcionalidades previstas e os ajustes propostos para a implementação. A revisão final da monografia e a preparação da apresentação integram o encerramento da primeira etapa. A apresentação à banca permanece prevista para dezembro de 2026, conforme o Quadro~\ref{qua:cronograma-tcc1}.
+
+O Quadro~\ref{qua:cronograma-tcc2} apresenta o planejamento preliminar do TCC 2. A segunda etapa terá início com a análise dos apontamentos da banca e o refinamento das prioridades de implementação. Em seguida, estão previstas a codificação da aplicação; a implementação dos agentes; a integração dos componentes, e a análise técnica do SMA.
+
+\subsection{Retomada da questão de pesquisa}
+\label{subsec:status-retomada-questao-pesquisa}
+
+A questão de pesquisa apresentada na seção~\ref{sec:questao-pesquisa} investiga como uma aplicação móvel baseada em uma arquitetura multiagentes pode integrar o acompanhamento de alimentação, atividade física e indicadores de saúde, e apresentar informações e recomendações compreensíveis e percebidas como adequadas por pessoas adultas interessadas no automonitoramento.
+
+A primeira etapa oferece uma resposta parcial à questão. As seções~\ref{sec:fittrack-arquitetura-do-sistema-multiagentes} e~\ref{sec:fittrack-modulos-do-fittrack} descrevem como as análises dos agentes especializados em alimentação, atividade física e saúde poderão ser combinadas pelo agente orquestrador. O protótipo representou essa integração nos fluxos de acompanhamento e na apresentação de sugestões justificadas, permitindo examinar como o público-alvo interagiu com a proposta.
+
+No questionário posterior, 13 dos 16 respondentes atribuíram notas 4 ou 5 à utilidade de reunir as três dimensões em uma mesma aplicação. A clareza do motivo do ajuste de carga recebeu notas 4 ou 5 de 10 dos 16 respondentes. Na tarefa de primeiro clique sobre recuperação, seis de 13 sessões registraram o primeiro clique no acesso esperado. Esses resultados indicam utilidade percebida na proposta de integração, e mostram que a localização da explicação é um ponto a ser refinado na interface.
+
+As evidências dizem respeito aos fluxos e às sugestões representados no protótipo. A implementação e a análise técnica, previstas para o TCC 2, permitirão verificar se os agentes produzem as análises esperadas; se o orquestrador combina essas análises de acordo com as regras definidas, e como a aplicação apresenta o resultado dessa coordenação. A compreensão e a adequação percebida das recomendações na aplicação implementada poderão ser investigadas em uma nova avaliação com o público-alvo.
+
+\subsection{Andamento dos objetivos específicos}
+\label{subsec:status-andamento-objetivos-especificos}
+
+Os quatro primeiros objetivos específicos da seção~\ref{subsec:objetivos-especificos} foram contemplados nesta etapa. A investigação dos fundamentos do automonitoramento e dos SMA foi desenvolvida no Capítulo~\ref{cap:referencial-teorico}. O levantamento das necessidades do público-alvo e dos requisitos combinou a literatura e o \textit{benchmarking}, conforme registrado na seção~\ref{sec:fittrack-requisitos-do-fittrack}. A modelagem da arquitetura definiu as responsabilidades dos agentes especializados e do agente orquestrador nas seções~\ref{sec:fittrack-arquitetura-do-sistema-multiagentes} e~\ref{sec:fittrack-modulos-do-fittrack}. A avaliação preliminar dos principais fluxos foi realizada com o protótipo de alta fidelidade e está documentada nas seções~\ref{sec:fittrack-prototipo-de-alta-fidelidade} e~\ref{sec:fittrack-resultados-da-analise-preliminar-junto-ao-publico-alvo}.
+
+A codificação do FitTrack, e a análise da correção funcional e da integração dos agentes correspondem, respectivamente, ao quinto e ao sexto objetivos. Ambas estão previstas para o TCC 2, conforme as seções~\ref{sec:planejamento-validacao-sma} e~\ref{subsec:segunda-etapa-trabalho}.
+
+O sétimo objetivo foi atendido parcialmente. O estudo observacional gerou evidências iniciais sobre a usabilidade dos fluxos; a compreensão das informações, e a adequação percebida da proposta no contexto do protótipo. O oitavo objetivo, relativo à documentação dos achados; das limitações, e das oportunidades de evolução, permanece em andamento ao longo das duas etapas.
+
+\begin{quadro}[H]
+  \centering
+  \caption{Andamento dos objetivos específicos ao final do TCC 1}
+  \label{qua:status-andamento-objetivos}
+  \small
+  \setlength{\tabcolsep}{4pt}
+  \begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}p{0.24\textwidth}|>{\raggedright\arraybackslash}p{0.25\textwidth}|}
+    \hline
+    \textbf{Objetivo específico} & \textbf{Andamento} & \textbf{Evidência ou planejamento} \\ \hline
+    1. Investigar os fundamentos do automonitoramento e da aplicação de SMA ao domínio do problema. & Concluído no TCC~1. & Capítulo~\ref{cap:referencial-teorico}. \\ \hline
+    2. Levantar as necessidades do público-alvo e os requisitos funcionais e não funcionais. & Concluído no TCC~1. & seção~\ref{sec:fittrack-requisitos-do-fittrack} e Apêndice~\ref{ap:benchmarking}. \\ \hline
+    3. Modelar a arquitetura multiagentes do FitTrack. & Concluído no TCC~1. & seções~\ref{sec:fittrack-arquitetura-do-sistema-multiagentes} e~\ref{sec:fittrack-modulos-do-fittrack}. \\ \hline
+    4. Avaliar preliminarmente os principais fluxos com um protótipo de alta fidelidade. & Concluído no TCC~1. & seções~\ref{sec:fittrack-prototipo-de-alta-fidelidade} e~\ref{sec:fittrack-resultados-da-analise-preliminar-junto-ao-publico-alvo}. \\ \hline
+    5. Codificar o aplicativo FitTrack. & Previsto para o TCC~2. & seção~\ref{subsec:segunda-etapa-trabalho} e Quadro~\ref{qua:cronograma-tcc2}. \\ \hline
+    6. Analisar a correção funcional e a integração dos agentes. & Previsto para o TCC~2. & seções~\ref{sec:planejamento-validacao-sma} e~\ref{subsec:segunda-etapa-trabalho}. \\ \hline
+    7. Avaliar a usabilidade; a compreensão das informações, e a adequação percebida junto ao público-alvo. & Parcialmente atendido pela avaliação do protótipo. & seção~\ref{sec:fittrack-resultados-da-analise-preliminar-junto-ao-publico-alvo}. \\ \hline
+    8. Documentar os achados; as limitações, e as oportunidades de evolução. & Em andamento ao longo das duas etapas. & seções~\ref{sec:fittrack-resultados-da-analise-preliminar-junto-ao-publico-alvo}, \ref{sec:fittrack-backlog-preliminar-priorizado-por-moscow}, \ref{sec:status-limitacoes} e~\ref{sec:status-continuidade-pesquisa}. \\ \hline
+  \end{tabularx}
+  \legend{Fonte — Elaborado pelos autores (2026).}
+\end{quadro}
+
+\section{Resultados obtidos no TCC 1}
+\label{sec:status-resultados-tcc1}
+
+A primeira etapa resultou na fundamentação teórica do FitTrack; na definição do suporte tecnológico, e na elaboração dos procedimentos de investigação, avaliação e desenvolvimento, apresentados nos Capítulos~\ref{cap:referencial-teorico}, \ref{cap:suporte-tecnologico} e~\ref{cap:metodologia}. O \textit{benchmarking} de cinco aplicações, documentado no Apêndice~\ref{ap:benchmarking}, também subsidiou a definição dos requisitos e o recorte das funcionalidades propostas.
+
+O Capítulo~\ref{cap:proposta-fittrack} documenta os requisitos da aplicação; a arquitetura multiagentes; as responsabilidades dos módulos, e o protótipo de alta fidelidade elaborado no Figma. O protótipo permitiu examinar os principais fluxos de acompanhamento de alimentação, atividade física e indicadores de saúde, além da apresentação de informações e sugestões na tela Hoje.
+
+O estudo observacional produziu registros de navegação no Maze e respostas ao questionário posterior no Google Forms. A análise identificou dificuldades na edição da porção de uma refeição planejada; no acesso ao histórico de peso após o registro, e na localização da explicação sobre recuperação. Também mostrou que a chegada à tela final podia ser contabilizada como conclusão mesmo quando etapas intermediárias exigidas pela tarefa eram omitidas. Esses achados subsidiaram os ajustes de interface e a revisão dos critérios de sucesso descritos no Quadro~\ref{qua:fittrack-ajustes}.
+
+O \textit{backlog} preliminar da seção~\ref{sec:fittrack-backlog-preliminar-priorizado-por-moscow} consolidou 21 itens priorizados pela técnica MoSCoW. O Quadro~\ref{qua:fittrack-backlog} relaciona os itens aos requisitos; às tarefas avaliadas, ou às respostas do questionário, permitindo acompanhar a origem das prioridades propostas para o TCC 2.
+
+\section{Resultados esperados no TCC 2}
+\label{sec:status-resultados-esperados-tcc2}
+
+Espera-se implementar uma versão funcional do FitTrack que permita registrar e consultar informações de alimentação, atividade física e indicadores de saúde, bem como apresentar sugestões integradas com suas justificativas. O desenvolvimento partirá dos requisitos e do \textit{backlog} preliminar, com refinamento das prioridades conforme os apontamentos da banca; as dependências técnicas, e os ajustes identificados na avaliação do protótipo.
+
+A implementação do SMA compreenderá os três agentes especializados e o agente orquestrador. Após a integração dos componentes, a análise em ambiente controlado deverá abranger as quatro dimensões previstas na seção~\ref{sec:planejamento-validacao-sma}: correção funcional; coordenação; desempenho, e qualidade do software. Para cada cenário selecionado, serão registrados os dados de entrada; o comportamento esperado; o resultado observado, e a versão do SMA avaliada. Os cenários incluirão situações em que as análises dos agentes sejam convergentes e situações que exijam tratamento de conflitos pelo orquestrador.
+
+A aplicação funcional e os resultados da análise técnica permitirão avançar na resposta à questão de pesquisa. Uma nova avaliação com o público-alvo, caso incorporada ao planejamento da segunda etapa, poderá examinar a usabilidade; a compreensão das informações, e a adequação percebida das recomendações na aplicação implementada.
+
+\section{Limitações identificadas}
+\label{sec:status-limitacoes}
+
+O recrutamento por conveniência na rede de contatos dos autores limita a possibilidade de generalizar os achados para o público-alvo. Foram enviados 20 convites; registradas 24 sessões com aceite do \hyperref[ap:tcle]{TCLE} no Maze, e obtidas 16 respostas ao questionário posterior. As sessões do Maze representam registros de acesso, e o estudo não conseguiu vincular esses registros às respostas do questionário. Por esse motivo, os resultados das duas plataformas foram analisados de forma agregada.
+
+Das 24 sessões com aceite, dez foram concluídas. As sessões incompletas contribuíram com os registros disponíveis nos blocos com desfecho registrado, de modo que a base de observações varia entre as tarefas. Além disso, o critério de chegada à tela final adotado no Maze permitiu contabilizar como concluídos alguns percursos que omitiram etapas intermediárias solicitadas. A interpretação do sucesso dessas tarefas depende, portanto, da análise dos caminhos percorridos.
+
+A avaliação foi realizada com um protótipo de alta fidelidade e concentrou-se na interação com os fluxos; na interpretação das informações, e na percepção das sugestões apresentadas. O funcionamento dos agentes; a geração das recomendações, e o uso continuado da aplicação ficaram fora do alcance do estudo observacional desta etapa.
+
+A análise técnica prevista para o TCC 2 utilizará dados sintéticos em cenários controlados. As evidências obtidas terão como referência as entradas e condições definidas para esses cenários. A importação de dados pelo Apple HealthKit e pelo Health Connect foi adiada no recorte atual, conforme o item B15 do Quadro~\ref{qua:fittrack-backlog}.
+
+\section{Possibilidades de continuidade da pesquisa}
+\label{sec:status-continuidade-pesquisa}
+
+Após a implementação, uma nova avaliação de usabilidade poderá verificar se os ajustes priorizados facilitaram a edição de porções; a consulta ao histórico de peso, e a localização da explicação sobre recuperação. A ampliação do recrutamento para além da rede de contatos dos autores poderá diversificar os perfis de uso observados. A revisão dos critérios de sucesso, prevista no item B13 do Quadro~\ref{qua:fittrack-backlog}, permitirá considerar as etapas intermediárias necessárias à realização de cada tarefa.
+
+Os resultados da análise técnica poderão orientar o refinamento das regras de coordenação do agente orquestrador, especialmente nos cenários em que uma sugestão de atividade física entra em conflito com um indicador de recuperação. O registro das entradas e dos comportamentos observados poderá subsidiar a revisão dos cenários e a incorporação de verificações aos testes automatizados.
+
+Em versões futuras, poderão ser retomados o detalhamento dos valores de peso no gráfico de evolução e a importação de dados pelo Apple HealthKit e pelo Health Connect, correspondentes aos itens B14 e B15 do \hyperref[qua:fittrack-backlog]{\textit{backlog} preliminar}. O detalhamento do gráfico decorre de uma sugestão registrada no questionário posterior; enquanto a importação de dados amplia as possibilidades de acompanhamento dos indicadores de saúde.
+
+\section{Uso de inteligência artificial generativa}
+\label{sec:status-uso-ia-generativa}
+
+Durante o TCC 1, o ChatGPT foi utilizado para auxiliar na revisão de trechos da monografia e na organização de suas seções. O Codex foi utilizado como apoio à formatação do texto em LaTeX.
+
+As demais atividades do trabalho foram realizadas pelos autores, incluindo a redação da monografia; a elaboração do protótipo; a condução do estudo observacional, e a análise dos resultados. Os autores revisaram as sugestões incorporadas ao texto e são responsáveis pela versão final da monografia.
+
+\section{Considerações finais}
+\label{sec:status-consideracoes-finais}
+
+O TCC 1 estabeleceu os requisitos e a arquitetura multiagentes do FitTrack e produziu um protótipo de alta fidelidade para a avaliação preliminar dos principais fluxos. O estudo observacional reuniu indícios de utilidade percebida no acompanhamento integrado de alimentação, atividade física e indicadores de saúde e identificou dificuldades específicas de interação. Os ajustes decorrentes desses achados foram incorporados ao \textit{backlog} preliminar para orientar a implementação.
+
+A questão de pesquisa foi respondida parcialmente pela especificação da arquitetura e pelas evidências obtidas com o protótipo. A implementação do FitTrack e a análise técnica do SMA no TCC 2 permitirão verificar como a integração das três dimensões se concretiza na aplicação e como o agente orquestrador trata as recomendações produzidas pelos agentes especializados.

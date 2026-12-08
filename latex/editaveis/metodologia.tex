@@ -1,185 +1,486 @@
 \chapter{Metodologia}
-\label{cap-metodologia}
+\label{cap:metodologia}
 
-% Este capítulo deve descrever detalhadamente os métodos e procedimentos utilizados na pesquisa
-% Organize as seções de forma lógica, explicando cada etapa do trabalho
+Este capítulo apresenta os procedimentos metodológicos adotados para a condução do trabalho. Inicialmente, apresenta-se a \nameref{sec:classificacao-pesquisa} quanto à abordagem; à natureza; aos objetivos, e aos procedimentos. Em seguida, são descritos a \nameref{sec:pesquisa-bibliografica}; o \nameref{sec:benchmarking-aplicacoes}; o \nameref{sec:estudo-observacional}; a \nameref{sec:organizacao-desenvolvimento} da solução, e o \nameref{sec:planejamento-validacao-sma}. Por fim, são apresentados o \nameref{sec:fluxo-atividades}; o \nameref{sec:cronograma} correspondente à primeira e à segunda etapas do Trabalho de Conclusão de Curso (TCC), e as \nameref{sec:consideracoes-finais-referencial}.
 
-\section{Classificação da Pesquisa}
-\label{mtd-classificacao-pesquisa}
+A metodologia foi organizada considerando a divisão do trabalho em duas etapas. No TCC 1, concentram-se a investigação do problema; a fundamentação teórica; a análise de aplicações existentes; o levantamento de necessidades junto ao público-alvo, e a elaboração e avaliação de um protótipo de alta fidelidade. No TCC 2, serão realizadas a implementação do FitTrack; a construção do SMA; a execução da validação \textit{in silico}, e a análise dos resultados.
 
-% Utilize a figura abaixo para ilustrar os tipos de classificação da pesquisa
-% \begin{figure}[h]
-% \centering
-% \caption[Classificação da Pesquisa Científica]{Tipos de classificação de pesquisa científica e as respectivas classificações deste trabalho.}
-% \includegraphics[keepaspectratio=true,scale=0.17]{figuras/research_types.eps}
-% \label{figura-tipos-pesquisa}
-% \legend{Fonte: \cite{inmetro2003}. Figura elaborada pelo autor.}
-% \end{figure}
+\section{Classificação da pesquisa}
+\label{sec:classificacao-pesquisa}
 
-\subsection{Abordagem de Pesquisa}
-\label{mtd-abordagem-pesquisa}
-% Descreva e justifique a abordagem escolhida:
-% - Qualitativa
-% - Quantitativa
-% - Mista
+Segundo \citeonline{gerhardtSilveira2009}, a metodologia compreende o estudo dos caminhos e dos procedimentos utilizados para a realização de uma pesquisa. Com base nessa definição, este trabalho é classificado quanto à \nameref{subsec:abordagem-pesquisa}; à \nameref{subsec:natureza-pesquisa}; aos \nameref{subsec:objetivos-pesquisa}, e aos \nameref{subsec:procedimentos-pesquisa} empregados.
 
-\subsection{Objetivo de Pesquisa}
-\label{mtd-objetivo-pesquisa}
-% Classifique quanto aos objetivos:
-% - Exploratória
-% - Descritiva
-% - Explicativa
+\subsection{Abordagem}
+\label{subsec:abordagem-pesquisa}
 
-\subsection{Natureza de Pesquisa}
-\label{mtd-natureza-pesquisa}
-% Indique e justifique a natureza:
-% - Básica
-% - Aplicada
+Quanto à abordagem, a pesquisa é classificada como qualitativa e quantitativa.
 
-\subsection{Procedimento de Pesquisa}
-\label{mtd-procedimento-pesquisa}
-% Descreva os procedimentos utilizados:
-% - Pesquisa Bibliográfica
-% - Estudo de Caso
-% - Pesquisa Experimental
-% - Outros
+A dimensão qualitativa está presente na compreensão das necessidades; dificuldades, e expectativas dos usuários em relação ao acompanhamento integrado da alimentação, da atividade física e das métricas de saúde. Essa dimensão também orienta a análise das respostas abertas coletadas no estudo observacional; das percepções dos participantes durante a avaliação do protótipo, e das justificativas apresentadas para as dificuldades de uso identificadas.
 
-\section{Método do Estudo Exploratório}
-\label{mtd-estudo-exploratorio}
-% Descreva como foi realizada a revisão bibliográfica
-% Utilize a tabela abaixo para documentar as strings de busca
-% \begin{table}[h]
-% 	\centering
-% 	\caption[\textit{Strings} de busca utilizadas na revisão bibliográfica]{\textit{Strings} de busca utilizadas na revisão bibliográfica e a quantidade resultante de artigos analisados para cada busca.}
-% 	\label{tabela-strings-busca}
-% 	\begin{tabular}{lll}
-% 		\hline
-% 		\multicolumn{1}{c}{\textbf{Base de Dados}} & \multicolumn{1}{c}{\textit{\textbf{String de Busca}}}                                                                                                                                                    & \multicolumn{1}{c}{\textbf{\begin{tabular}[c]{@{}l@{}}Nº de Artigos\\ Analisados\end{tabular}}} \\ \hline
-% 		Google Acadêmico   & \begin{tabular}[c]{@{}l@{}}data privacy\\ ``data engineering''\\ 2019-2024\end{tabular}    	& 20      \\ \hline
-% 		Google Acadêmico   & \begin{tabular}[c]{@{}l@{}}data privacy\\ ``data engineering''\\ 2023-2024\end{tabular}    	& 10      \\ \hline
-% 		Google Acadêmico   & \begin{tabular}[c]{@{}l@{}}software engineer data \\``data privacy'' 2019-2024\end{tabular}  & 30  \\ \hline
-% 		Google Acadêmico   & \begin{tabular}[c]{@{}l@{}}``data privacy'' \\software engineer data \\OR data lineage \\OR access control \\OR metadata management \\2019-2024\end{tabular}         & 20           \\ \hline
-% 		Google Acadêmico   & \begin{tabular}[c]{@{}l@{}}data privacy \\OR ``data engineering'' \\2019-2024\end{tabular} 																		  & 10    \\ \hline
-% 		Google Acadêmico   & \begin{tabular}[c]{@{}l@{}}4th industrial revolution \\technology impact \\2019-2024\end{tabular} 	  & 20    \\ \hline
-% 		Google Acadêmico   & \begin{tabular}[c]{@{}l@{}}self sovereign identity \\``data privacy''\\2019-2024\end{tabular} 	  & 10    \\ \hline
-% 	\end{tabular}
-% 	\legend{Fonte: Autor.}
-% \end{table}
+A dimensão quantitativa corresponde aos dados objetivos coletados durante a avaliação do protótipo, como taxa de conclusão das tarefas, tempo de execução, quantidade de desvios no fluxo de navegação e respostas a questões em escala. No TCC 2, essa dimensão também abrangerá as métricas técnicas obtidas durante a implementação e a validação \textit{in silico} do SMA.
 
-\section{Método da Modelagem}
-\label{mtd-modelagem}
+Apesar da presença de dados quantitativos, a primeira etapa do trabalho possui predominância qualitativa, pois busca compreender o problema; caracterizar o público-alvo, e avaliar a adequação inicial da proposta.
 
-% \begin{figure}[h]
-% 	\centering
-% 	\caption[Diagrama BPMN da Modelagem de um SIG]{Diagrama BPMN da Modelagem de um SIG para um atributo de qualidade.}
-% 	\includegraphics[keepaspectratio=true,scale=0.30]{figuras/modelagem_sig.eps}
-% 	\label{figura-modelagem-sig}
-% 	\legend{Fonte: Autor.}
-% \end{figure}
+\subsection{Natureza}
+\label{subsec:natureza-pesquisa}
 
-\section{Método Orientado a Provas de Conceito}
-\label{mtd-provas-conceito}
+\begin{sloppypar}
+Quanto à natureza, a pesquisa é classificada como aplicada. De acordo com \citeonline{gerhardtSilveira2009}, a pesquisa aplicada busca produzir conhecimentos destinados à solução de problemas específicos.
+\end{sloppypar}
 
+Neste trabalho, os conhecimentos obtidos por meio da fundamentação teórica, do \textit{benchmarking} e do estudo observacional são utilizados na especificação de uma solução computacional voltada ao acompanhamento integrado da alimentação, da atividade física e das métricas de saúde. O resultado esperado é o FitTrack, uma aplicação móvel integrada a um SMA formado por agentes especializados e por um agente orquestrador.
 
-\section{Método de Desenvolvimento}
-\label{mtd-desenvolvimento}
-% Detalhe as etapas do desenvolvimento:
-% - Ferramentas utilizadas
-% - Processos seguidos
-% - Técnicas aplicadas
+\subsection{Objetivos}
+\label{subsec:objetivos-pesquisa}
 
-\section{Método de Análise de Resultados}
-\label{mtd-analise-resultados}
-% Explique como os resultados serão:
-% - Coletados
-% - Analisados
-% - Validados
+Quanto aos objetivos, a pesquisa apresenta caráter exploratório e descritivo.
 
-\section{Cronogramas de Atividades}
-\label{mtd-cronograma}
+O caráter exploratório decorre da investigação de um problema que envolve a fragmentação das informações de saúde entre diferentes ferramentas digitais e a possibilidade de integração dessas informações por meio de um SMA. Essa investigação compreende a análise da literatura, de aplicações existentes e das necessidades do público-alvo.
 
-Esta seção descreve o fluxo de atividades e subprocessos para a realização da primeira e da segunda etapas do trabalho, bem como os cronogramas de execução associados.
+O caráter descritivo está relacionado ao registro e à análise das características dos participantes; das práticas de acompanhamento utilizadas; das dificuldades enfrentadas, e das percepções obtidas durante a avaliação do protótipo. A pesquisa não busca interferir nos hábitos de alimentação ou atividade física dos participantes, mas compreender como esses hábitos são atualmente acompanhados e como a proposta pode apoiar esse processo.
 
-\subsection{Atividades e Subprocessos da Primeira Etapa}
-\label{met-atividades-primeira-etapa}
-% Use o modelo de lista de atividades comentado como exemplo
-% Inclua o cronograma e diagrama BPMN conforme modelos comentados
-% \begin{enumerate}
-% 	\item \textbf{[Nome da Atividade 1]}: [Descrição da atividade];
-% 	\begin{itemize}
-% 		\item \textit{Status}: [Status da atividade], e
-% 		\item \textit{Resultado}: [Resultado obtido].
-% 	\end{itemize}
-	
-% 	\item \textbf{[Nome da Atividade 2]}: [Descrição da atividade];
-% 	\begin{itemize}
-% 		\item \textit{Status}: [Status da atividade], e
-% 		\item \textit{Resultado}: [Resultado obtido].
-% 	\end{itemize}
-% 	% Adicione mais atividades conforme necessário
-% \end{enumerate}
+\subsection{Procedimentos}
+\label{subsec:procedimentos-pesquisa}
 
-% A Tabela \ref{tabela-cronograma-primeira-etapa} apresenta o cronograma mensal de finalização das atividades. A Figura \ref{figura-primeira-etapa} ilustra o diagrama BPMN do fluxo de realização.
+Quanto aos procedimentos, o trabalho utiliza pesquisa bibliográfica; \textit{benchmarking}; estudo observacional e, no TCC 2, análise \textit{in silico}.
 
-% \begin{table}[h]
-% 	\centering
-% 	\caption[Cronograma de execução da Primeira Etapa]{Cronograma de finalização de atividades.}
-% 	\label{tabela-cronograma-primeira-etapa}
-% 	\begin{tabular}{r|ccccc}
-% 		\hline
-% 		\multicolumn{1}{c}{\textbf{ATIVIDADE}} & \textbf{MÊS 1} & \textbf{MÊS 2} & \textbf{MÊS 3} & \textbf{MÊS 4} & \textbf{MÊS 5} \\ \hline
-% 		[Atividade 1] & X & & & & \\ \hline
-% 		[Atividade 2] & & X & & & \\ \hline
-% 		% Adicione mais linhas conforme necessário
-% 	\end{tabular}
-% 	\legend{Fonte: Autor.}
-% \end{table}
+A pesquisa bibliográfica fornece a fundamentação necessária para compreender os conceitos relacionados a aplicações digitais de saúde; fragmentação de informações; adesão dos usuários; Sistemas Multiagentes; validação \textit{in silico}, e geração de dados sintéticos.
 
-% \begin{figure}[h]
-% 	\centering
-% 	\caption[Diagrama BPMN da Primeira Etapa]{Diagrama BPMN do processo.}
-% 	\includegraphics[keepaspectratio=true,scale=0.3]{figuras/diagrama_processo.eps}
-% 	\label{figura-primeira-etapa}
-% 	\legend{Fonte: Autor.}
-% \end{figure}
+O \textit{benchmarking} permite identificar funcionalidades, características e limitações de aplicações existentes relacionadas à alimentação, à atividade física e ao monitoramento de saúde.
 
-\subsection{Atividades e Subprocessos da Segunda Etapa}
-\label{met-atividades-segunda-etapa}
+O estudo observacional busca caracterizar o público-alvo; compreender suas práticas de acompanhamento, e avaliar a usabilidade e a compreensão da proposta, no caso desse trabalho, por meio de um protótipo de alta fidelidade.
 
-% \begin{enumerate}
-% 	\item \textbf{[Nome da Atividade 1]}: [Descrição da atividade];
-% 	\begin{itemize}
-% 		\item \textit{Status}: [Status da atividade], e
-% 		\item \textit{Resultado}: [Resultado obtido].
-% 	\end{itemize}
-% 	% Adicione mais atividades conforme necessário
-% \end{enumerate}
+Por fim, a análise \textit{in silico}, prevista para o TCC 2, será utilizada para avaliar o comportamento dos agentes em cenários controlados e construídos com dados sintéticos. Essa etapa não será confundida com a avaliação do protótipo realizada com participantes reais: no TCC 1, os participantes avaliarão a proposta e sua interação; no TCC 2, os cenários sintéticos serão utilizados para avaliar tecnicamente o SMA.
 
-% A Tabela \ref{tabela-cronograma-segunda-etapa} apresenta o cronograma mensal. A Figura \ref{figura-segunda-etapa} ilustra o diagrama BPMN do fluxo.
+\section{Pesquisa bibliográfica}
+\label{sec:pesquisa-bibliografica}
 
-% \begin{table}[h]
-% 	\centering
-% 	\caption[Cronograma de execução da Segunda Etapa]{Cronograma para finalização de atividades.}
-% 	\label{tabela-cronograma-segunda-etapa}
-% 	\begin{tabular}{r|ccccc}
-% 		\hline
-% 		\multicolumn{1}{c}{\textbf{ATIVIDADE}} & \textbf{MÊS 1} & \textbf{MÊS 2} & \textbf{MÊS 3} & \textbf{MÊS 4} & \textbf{MÊS 5} \\ \hline
-% 		[Atividade 1] & X & & & & \\ \hline
-% 		[Atividade 2] & & X & & & \\ \hline
-% 		% Adicione mais linhas conforme necessário
-% 	\end{tabular}
-% 	\legend{Fonte: Autor.}
-% \end{table}
+A pesquisa bibliográfica foi realizada com o objetivo de reunir a fundamentação necessária para a compreensão do problema e para a definição da proposta. Foram investigados cinco eixos temáticos:
+\begin{itemize}
+\item fragmentação de ferramentas digitais de saúde e seus efeitos sobre a adesão dos usuários;
+\item Sistemas Multiagentes aplicados à saúde e ao bem-estar;
+\item aplicações voltadas ao acompanhamento da alimentação e da atividade física;
+\item análise \textit{in silico} de sistemas computacionais, e
+\item geração de dados sintéticos em saúde.
+\end{itemize}
 
-% \begin{figure}[h]
-% 	\centering
-% 	\caption[Diagrama BPMN da Segunda Etapa]{Diagrama BPMN do processo.}
-% 	\includegraphics[keepaspectratio=true,scale=0.25]{figuras/diagrama_processo_2.eps}
-% 	\label{figura-segunda-etapa}
-% 	\legend{Fonte: Autor.}
-% \end{figure}
+A pesquisa possui caráter exploratório, e não se configura como uma revisão sistemática da literatura. As expressões de busca foram utilizadas como instrumentos para localizar estudos potencialmente relevantes. As buscas foram complementadas pela consulta aos título; autores; referências citadas, e documentações oficiais das ferramentas tecnológicas utilizadas no projeto.
 
-\section{Resumo do Capítulo}
-\label{mtd-resumo}
-% Sintetize os principais aspectos da metodologia
-% Reforce a adequação dos métodos aos objetivos do trabalho
+\subsection{Estratégia de busca}
+\label{subsec:estrategia-busca}
+
+As palavras-chave foram definidas em português e inglês a partir dos conceitos presentes na questão de pesquisa e nos objetivos do trabalho. Entre os principais termos estão Sistemas Multiagentes; monitoramento de saúde; saúde digital; alimentação; atividade física; fragmentação de aplicações; adesão do usuário; validação \textit{in silico}, e dados sintéticos.
+
+As buscas foram realizadas diretamente no Google Acadêmico e no Portal de Periódicos da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES). A utilização dos dois mecanismos buscou ampliar a cobertura da investigação e reduzir a dependência de uma única fonte de recuperação.
+
+A partir dos resultados apresentados por esses mecanismos, foram acessados trabalhos publicados, indexados ou disponibilizados em plataformas como IEEE Xplore, ACM Digital Library, PubMed/MEDLINE, Biblioteca Digital Brasileira de Teses e Dissertações (BDTD) e ScienceDirect. Essas plataformas foram utilizadas para acesso aos trabalhos encontrados, mas não devem ser caracterizadas como bases nas quais todas as \textit{strings} foram aplicadas diretamente.
+
+O Quadro~\ref{qua:resultados-buscas-bibliograficas} apresenta as \textit{strings} utilizadas, e os quantitativos retornados pelas duas bases de busca.
+
+\begingroup
+\def\LTcaptype{quadro}
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+\setlength{\LTleft}{0pt}
+\setlength{\LTright}{0pt}
+\begin{longtable}{|p{0.04\textwidth}|>{\raggedright\arraybackslash}p{0.50\textwidth}|p{0.17\textwidth}|p{0.15\textwidth}|}
+\caption{Resultados das buscas bibliográficas}
+\label{qua:resultados-buscas-bibliograficas} \\
+\hline
+\textbf{Id.} & \textbf{String de busca} & \textbf{Portal CAPES} & \textbf{Google Acadêmico} \\ \hline
+\endfirsthead
+\caption[]{Resultados das buscas bibliográficas (continuação)} \\
+\hline
+\textbf{Id.} & \textbf{String de busca} & \textbf{Portal CAPES} & \textbf{Google Acadêmico} \\ \hline
+\endhead
+S1 & (``multiagent system'' OR ``multi-agent system'') AND (``health monitoring'' OR ``digital health'') & 20 & 17500 \\ \hline
+S2 & (``multiagent system'' OR ``multi-agent system'') AND (``wearable'' OR ``physical activity'' OR ``exercise'') & 6 & 17600 \\ \hline
+S3 & (``sistema multiagentes'' OR ``sistema multi-agente'') AND (``saúde'' OR ``monitoramento'') & 3244 & 468 \\ \hline
+S4 & (``multiagent system'' OR ``multi-agent system'') AND (``diet'' OR ``diet tracking'' OR ``nutrition'') & 0 & 1390 \\ \hline
+S5 & (``digital health'' OR ``health app'') AND (``app fragmentation'' OR ``user adherence'' OR ``engagement'') & 1743 & 48600 \\ \hline
+S6 & (``health'' OR ``wellness'') AND (``app fragmentation'' OR ``tool fragmentation'') AND (``user adherence'' OR ``user behavior'') & 35 & 17300 \\ \hline
+S7 & (``aplicativo'' OR ``app'') AND (``fragmentação'' OR ``adesão do usuário'') AND (``saúde'' OR ``atividade física'') & 702 & 16500 \\ \hline
+S8 & (``aplicativo'' OR ``app móvel'') AND (``monitoramento'' OR ``controle'') AND (``atividade física'' OR ``dieta'') AND (``Brasil'' OR ``brasileiro'') & 35 & 18200 \\ \hline
+S9 & (``aplicativo'' OR ``app'') AND (``saúde'' OR ``bem-estar'') AND (``comportamento do usuário'' OR ``adesão'') AND (``Brasil'' OR ``brasileiro'') & 1636 & 16800 \\ \hline
+S10 & (``in silico'' OR ``in silico validation'') AND (``software'' OR ``health system'') AND (``validation'' OR ``simulation'') & 1679 & 68000 \\ \hline
+S11 & (``synthetic data'' OR ``synthetic health data'') AND (``health research'' OR ``healthcare'') AND (``generation'' OR ``simulation'') & 4409 & 17800 \\ \hline
+S12 & (``dados sintéticos'' OR ``simulação'') AND (``saúde'' OR ``sistema de saúde'') AND (``validação'' OR ``pesquisa'') & 13574 & 36400 \\ \hline
+\end{longtable}
+\legend{Fonte: elaborado pelos autores (2026).}
+\endgroup
+
+Os quantitativos apresentados no Quadro~\ref{qua:resultados-buscas-bibliograficas} correspondem aos resultados obtidos após a aplicação dos filtros disponíveis em cada mecanismo de busca. Em ambas as fontes, delimitou-se o período de publicação entre 2015 e 2026. No Portal de Periódicos CAPES, aplicou-se também o filtro de acesso aberto. No Google Acadêmico, devido à ausência de um filtro específico e confiável para essa condição, a disponibilidade do texto completo foi verificada posteriormente, durante a seleção dos trabalhos. Os valores correspondem ao total informado pelos mecanismos de busca após a aplicação dos filtros descritos. Para a triagem inicial, foram consultados aproximadamente 30 resultados por consulta, seguindo a ordem de relevância apresentada pela plataforma. Os critérios de inclusão e exclusão foram aplicados a esse conjunto.
+
+\subsection{Critérios de seleção}
+\label{subsec:criterios-selecao}
+
+Foram definidos os seguintes critérios de inclusão:
+\begin{itemize}
+\item[I1:] publicações disponíveis em português, inglês ou espanhol;
+\item[I2:] publicações com texto completo disponível em acesso aberto ou pelo Portal de Periódicos CAPES;
+\item[I3:] trabalhos que abordem ao menos um dos temas centrais desta pesquisa: Sistemas Multiagentes; monitoramento de saúde ou atividade física por aplicações; acompanhamento da alimentação; fragmentação de ferramentas digitais e adesão dos usuários; análise \textit{in silico}, ou geração de dados sintéticos em saúde;
+\item[I4:] artigos publicados em periódicos com revisão por pares ou em anais de conferências científicas reconhecidas, e
+\item[I5:] trabalhos publicados a partir de 2015, com exceção de obras anteriores consideradas fundamentais para a compreensão dos Sistemas Multiagentes ou de outros conceitos centrais.
+\end{itemize}
+
+Foram estabelecidos os seguintes critérios de exclusão:
+\begin{itemize}
+\item[E1:] publicações cujo texto completo não estivesse disponível;
+\item[E2:] publicações em idiomas diferentes de português, inglês ou espanhol;
+\item[E3:] resumos, editoriais, cartas, comentários ou resenhas sem conteúdo científico suficiente;
+\item[E4:] trabalhos sobre monitoramento de saúde sem envolvimento de tecnologia digital;
+\item[E5:] estudos exclusivamente direcionados a populações clínicas específicas, sem relação com automonitoramento de saúde geral ou desempenho físico;
+\item[E6:] aplicações destinadas exclusivamente a profissionais de saúde, sem participação direta do usuário;
+\item[E7:] publicações anteriores a 2015 que não apresentassem relevância histórica ou conceitual insubstituível, e
+\item[E8:] publicações duplicadas, mantendo-se apenas um registro e priorizando-se a versão mais completa ou publicada pela fonte de maior relevância.
+\end{itemize}
+
+Esses critérios não foram aplicados às referências das tecnologias utilizadas no projeto, como React Native; Supabase; Expo; TypeScript; Python; Node.js; Figma; Git; GitHub; SonarQube; Zotero; LaTeX; Apple HealthKit, e Google Health Connect. Nesses casos, foram priorizadas as documentações oficiais.
+
+\subsection{Seleção dos trabalhos}
+\label{subsec:selecao-trabalhos}
+
+A seleção começou pela leitura dos títulos e resumos dos 30 primeiros resultados de cada consulta, conforme a ordem de relevância apresentada pelo respectivo mecanismo de busca. Os critérios de inclusão e exclusão foram aplicados a esse conjunto. Os trabalhos considerados compatíveis com os temas da pesquisa foram submetidos a uma leitura exploratória de sua introdução, metodologia, resultados e conclusões. A leitura integral foi realizada quando a publicação apresentava contribuição direta para a fundamentação teórica; para a caracterização do problema, ou para as decisões metodológicas e tecnológicas do FitTrack.
+
+Além das buscas por palavras-chave, foram realizadas consultas pelos títulos e autores dos trabalhos identificados durante a investigação. As referências das publicações selecionadas também foram examinadas para localizar estudos relacionados que não apareceram diretamente entre os primeiros resultados.
+
+Os trabalhos foram organizados de acordo com sua contribuição. Estudos sobre fragmentação, engajamento e abandono de aplicações apoiaram a caracterização do problema. Publicações sobre Sistemas Multiagentes fundamentaram a especialização dos agentes de alimentação, atividade física e saúde e a atuação do agente orquestrador. Trabalhos sobre análise \textit{in silico} e dados sintéticos contribuíram para o planejamento da avaliação técnica prevista para o TCC 2.
+
+Em suma, os principais materiais da presente pesquisa são:
+\begin{itemize}
+\item \citeonline{figueiredo2017}, que contribuíram para a caracterização do automonitoramento de saúde ao discutir as motivações e os fatores que favorecem essa prática;
+\item \citeonline{kankanhalli2019}, cuja revisão sobre intervenções que combinam atividade física, sono e alimentação em aplicativos móveis ajudou a contextualizar a proposta de acompanhamento integrado do FitTrack;
+\item \citeonline{jennings2000}, que fundamentou a adoção da abordagem orientada a agentes na concepção da solução;
+\item \citeonline{wooldridge2009}, que forneceu a base conceitual para discutir a autonomia dos agentes, suas interações e a coordenação em Sistemas Multiagentes;
+\item \citeonline{fernandesLucena2017}, que apresentaram uma aplicação de Sistemas Multiagentes ao monitoramento remoto de saúde e serviram como referência para situar o FitTrack nesse domínio, e
+\item \citeonline{kaabachi2025}, cuja revisão sobre métricas de privacidade e utilidade de dados sintéticos em saúde subsidiou o planejamento da avaliação técnica prevista para o TCC 2.
+\end{itemize}
+
+\section{\textit{Benchmarking} de aplicações}
+\label{sec:benchmarking-aplicacoes}
+
+O \textit{benchmarking} foi realizado para identificar como aplicações existentes apoiam o acompanhamento da alimentação, da atividade física e das métricas de saúde. A análise também buscou verificar quais dimensões são oferecidas de maneira integrada e quais exigem o uso de ferramentas distintas.
+
+Foram observadas características como organização das informações; registro das atividades; visualização de indicadores; integração com dispositivos vestíveis; personalização, e apresentação de recomendações. O levantamento não teve como objetivo produzir uma classificação definitiva das aplicações, mas fornecer uma visão do cenário existente e apoiar a definição dos requisitos do FitTrack.
+
+Os resultados completos, incluindo as aplicações analisadas, os critérios utilizados e as observações realizadas, são apresentados no \hyperref[ap:benchmarking]{Apêndice A}. Nesta seção, registra-se somente a contribuição metodológica do \textit{benchmarking}: identificar funcionalidades recorrentes, lacunas de integração e oportunidades para a proposta.
+
+A análise indicou a pertinência de reunir, em uma mesma aplicação, informações de alimentação, atividade física e saúde, mantendo agentes especializados para cada dimensão e um agente orquestrador responsável pela integração das análises. As conclusões do \textit{benchmarking} também foram utilizadas na definição dos fluxos contemplados pelo protótipo.
+
+\section{Estudo observacional}
+\label{sec:estudo-observacional}
+
+O estudo observacional foi realizado no TCC 1 com o objetivo de compreender a interação de usuários com o protótipo\footnote{Protótipo de alta fidelidade do FitTrack no Figma.
+Disponível em \url{https://www.figma.com/design/7iW233aNQewi8g8Ip5AyBx/FitTrack?node-id=4-2&t=9OljJKMSyrB98O4C-1}.
+Acesso em: 29 nov. 2026.} de alta fidelidade do FitTrack e obter evidências preliminares sobre sua usabilidade; a compreensão das informações apresentadas, e a adequação percebida da proposta. A avaliação limitou-se ao protótipo, e não teve como finalidade verificar o funcionamento do Sistema Multiagentes (SMA), uma vez que sua implementação e análise técnica ocorrerão no TCC 2.
+
+A coleta foi realizada remotamente e compreendeu a apresentação do Termo de Consentimento Livre e Esclarecido (\hyperref[ap:tcle]{TCLE}), presente no Apêndice~\ref{ap:tcle}; a execução de tarefas no Maze, e o preenchimento posterior de um questionário no Google Forms. O protocolo foi organizado de forma que os resultados puderam ser analisados quantitativa e qualitativamente, relacionando o desempenho nas tarefas às percepções manifestadas pelos participantes.
+
+A observação não envolveu interferência nos hábitos de alimentação, atividade física ou acompanhamento de saúde dos participantes. Foram utilizados exclusivamente os dados de exemplo disponíveis no protótipo, sem a solicitação de informações pessoais de saúde.
+
+\subsection{Participantes}
+\label{subsec:participantes-estudo}
+
+A seleção dos participantes foi não probabilística e por conveniência, considerando o tempo disponível para a realização do estudo. Houve a participação de 20 pessoas, recrutadas na rede de contatos dos autores.
+
+Foram selecionadas pessoas maiores de 18 anos que realizem algum tipo de acompanhamento relacionado à alimentação, à atividade física ou às métricas de saúde, por meio de aplicações, dispositivos vestíveis ou outros recursos. A identificação dessa compatibilidade ocorreu por meio de informações declaradas pelos próprios participantes antes da realização do estudo.
+
+Por se tratar de uma amostra por conveniência, o estudo não busca representatividade estatística; nem a generalização dos resultados para toda a população. Sua finalidade é obter evidências preliminares sobre a interação com o protótipo e identificar dificuldades, oportunidades de melhoria e percepções relacionadas à proposta do FitTrack.
+
+\subsection{Instrumentos e coleta de dados}
+\label{subsec:instrumentos-coleta-dados}
+
+A coleta de dados foi realizada por meio do Maze e do Google Forms. Antes de iniciar a avaliação, os participantes tiveram acesso ao \hyperref[ap:tcle]{TCLE}, que apresenta os objetivos do estudo; os procedimentos de coleta; o caráter voluntário da participação, e a possibilidade de desistência. O prosseguimento foi condicionado ao aceite digital do termo. O modelo utilizado está disponibilizado no Apêndice~\ref{ap:tcle}, sem respostas ou informações pessoais.
+
+Os registros de aceite e os demais dados brutos permanecerão sob responsabilidade dos autores. Os resultados serão apresentados de forma agregada, sem a divulgação de nomes, endereços de correio eletrônico ou outras informações que permitam identificar os participantes.
+
+Após o aceite, os participantes realizaram, no Maze, um teste composto por onze tarefas representativas dos principais fluxos do protótipo. Nove tarefas foram configuradas como \textit{goal-based}, nas quais o participante deveria atingir uma tela ou um estado determinado, e duas foram configuradas como \textit{first-click}, destinadas a identificar onde o participante tocaria inicialmente diante de uma necessidade específica.
+
+O Quadro~\ref{qua:tarefas-teste-maze} apresenta as tarefas planejadas; seus objetivos, e os respectivos tipos de teste.
+
+\begin{quadro}[H]
+\centering
+\captionsetup{font=bf}
+\caption{Tarefas do teste de usabilidade no Maze}
+\label{qua:tarefas-teste-maze}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}X|>{\raggedright\arraybackslash}X|>{\centering\arraybackslash}p{0.12\textwidth}|}
+\hline
+\textbf{Tarefa} & \textbf{Objetivo} & \textbf{Tipo} \\ \hline
+1. Criar uma conta e chegar à tela inicial &
+Avaliar o fluxo inicial de cadastro e o acesso à tela principal &
+\textit{Goal-based} \\ \hline
+2. Salvar uma refeição de exemplo, planejar a alimentação da semana utilizando um modelo e retornar à tela inicial &
+Avaliar o registro de refeição, o planejamento semanal da alimentação e a indicação de conclusão na tela inicial &
+\textit{Goal-based} \\ \hline
+3. Criar uma rotina de exemplo e utilizar um modelo para planejar os treinos da semana &
+Avaliar a criação da rotina e o planejamento semanal de atividade física &
+\textit{Goal-based} \\ \hline
+4. Iniciar e finalizar o primeiro treino de exemplo &
+Avaliar o fluxo de execução e conclusão de uma atividade física &
+\textit{Goal-based} \\ \hline
+5. Registrar a primeira pesagem e retornar à tela inicial &
+Avaliar o registro inicial de peso e a indicação de conclusão dos primeiros passos &
+\textit{Goal-based} \\ \hline
+6. Entrar no FitTrack utilizando uma conta de exemplo &
+Avaliar o fluxo de autenticação de um usuário que já possui cadastro &
+\textit{Goal-based} \\ \hline
+7. Indicar onde tocaria primeiro para compreender os fatores que influenciaram a classificação moderada de recuperação &
+Avaliar a encontrabilidade das informações que explicam a sugestão do agente orquestrador &
+\textit{First-click} \\ \hline
+8. Indicar onde tocaria primeiro para consultar as refeições e o treino previstos para o dia &
+Avaliar a encontrabilidade do planejamento diário de alimentação e atividade física &
+\textit{First-click} \\ \hline
+9. Utilizar a sugestão de ajuste da carga, finalizar o treino de exemplo e retornar à tela inicial &
+Avaliar a compreensão e a utilização de uma sugestão do FitTrack relacionada à recuperação &
+\textit{Goal-based} \\ \hline
+10. Atualizar o jantar com 100 g de iogurte natural, salvar a alteração e retornar à tela inicial &
+Avaliar a edição da porção de uma refeição planejada antes do registro do consumo &
+\textit{Goal-based} \\ \hline
+11. Registrar uma pesagem de 82,4 kg, consultar o valor no histórico completo e retornar à tela inicial &
+Avaliar o registro de peso e a recuperação posterior dessa informação no histórico &
+\textit{Goal-based} \\ \hline
+\end{tabularx}
+\legend{\textbf{Fonte:} \textnormal{Elaborado pelos autores (2026).}}
+\end{quadro}
+
+Durante o teste, foram apresentadas três perguntas em escala de sete pontos. A primeira foi exibida após a tarefa de registro da refeição e planejamento semanal da alimentação; a segunda, após o registro da primeira pesagem, e a terceira, após o registro e a consulta do peso no histórico. As perguntas foram:
+
+\begin{itemize}
+\item ``Quão fácil ou difícil foi salvar a refeição e planejar a alimentação da semana?'';
+\item ``Quão fácil ou difícil foi registrar o primeiro peso e conferir a conclusão dos primeiros passos?'', e
+\item ``Quão fácil ou difícil foi registrar o peso e reencontrá-lo no histórico?''.
+\end{itemize}
+
+As respostas variam de 1, correspondente a ``Muito difícil'', a 7, correspondente a ``Muito fácil'', tendo o ponto intermediário identificado como ``Nem fácil nem difícil''.
+
+Ao término das tarefas, o Maze apresenta duas perguntas abertas:
+
+\begin{itemize}
+\item ``Com suas palavras, que mudança o FitTrack sugeriu para o treino e por qual motivo?'', e
+\item ``Em que momento você ficou em dúvida sobre o que fazer a seguir, se isso aconteceu?''.
+\end{itemize}
+
+A primeira pergunta busca verificar a compreensão da sugestão de ajuste da atividade física e da justificativa apresentada pelo FitTrack. A segunda busca identificar momentos de incerteza que possam não ser evidenciados apenas pelas métricas quantitativas.
+
+Para as tarefas do tipo \textit{goal-based}, foram considerados indicadores como a taxa de conclusão; o tempo de execução; a ocorrência de cliques incorretos, e os caminhos de navegação percorridos. Para as tarefas do tipo \textit{first-click}, foram observados o percentual de participantes que selecionaram inicialmente a área esperada e a distribuição dos primeiros cliques. Adicionalmente, foram consideradas as respostas às escalas de facilidade e às questões abertas apresentadas no Maze.
+
+Após a execução das tarefas, os participantes responderam a um questionário no Google Forms. O questionário abordou os seguintes aspectos:
+
+\begin{enumerate}
+\item se o participante conseguiu interagir com o protótipo e realizar todas, parte ou nenhuma das tarefas;
+\item quão fácil ou difícil foi encontrar as telas necessárias;
+\item quão claro ficou quando o FitTrack registrou uma ação realizada no protótipo;
+\item quão claro ficou o motivo da sugestão de ajuste da carga do treino;
+\item quão útil seria acompanhar alimentação, atividade física e métricas de saúde em uma mesma aplicação;
+\item quais partes do FitTrack o participante utilizaria em sua rotina, permitindo a seleção de planejamento ou registro de refeições, planejamento ou registro de atividade física, acompanhamento de métricas de saúde, consulta às sugestões do FitTrack ou nenhuma das alternativas;
+\item em qual situação da rotina o FitTrack poderia ser útil, e
+\item qual alteração o participante realizaria no protótipo e por quê.
+\end{enumerate}
+
+As questões relacionadas à facilidade, clareza e utilidade utilizam escalas de cinco pontos, acompanhadas de uma alternativa para os casos em que o participante não tenha conseguido avaliar o item. As duas últimas questões são abertas, permitindo o registro de percepções e sugestões não contempladas pelas alternativas anteriores.
+
+\subsection{Análise dos dados}
+\label{subsec:analise-dados-estudo}
+
+Os dados quantitativos foram organizados por meio de estatística descritiva simples. Foram consideradas frequências absolutas, percentuais e, quando aplicável, medidas de tendência central para sintetizar as respostas às escalas utilizadas no Maze e no Google Forms.
+
+A análise foi conduzida em quatro etapas. Inicialmente, registrou-se a quantidade de participantes que concluíram integral ou parcialmente a avaliação. Em seguida, foram analisados os resultados das tarefas do Maze, considerando os indicadores compatíveis com cada tipo de teste.
+
+Nas tarefas do tipo \textit{goal-based}, a taxa de conclusão foi utilizada para identificar se os participantes conseguiram alcançar o objetivo proposto. O tempo de execução, os cliques incorretos e os caminhos percorridos foram utilizados como indicadores complementares, pois uma tarefa pode ser concluída mesmo quando o participante enfrentar dificuldades ou realizar desvios durante a navegação.
+
+Nas tarefas do tipo \textit{first-click}, foi verificado se o primeiro toque ocorreu na área esperada. A distribuição dos primeiros cliques foi examinada para identificar elementos que possam competir pela atenção do participante ou dificultar a localização das informações relacionadas à recuperação, à alimentação e à atividade física.
+
+As respostas às escalas apresentadas no Maze foram utilizadas para complementar os indicadores de desempenho com a percepção de facilidade dos participantes. Dessa maneira, foi possível identificar situações nas quais uma tarefa tenha sido concluída, mas ainda tenha sido percebida como difícil.
+
+Na terceira etapa, foram analisadas as respostas do questionário posterior. As questões fechadas foram organizadas por frequência e percentual; enquanto as respostas de múltipla seleção foram agrupadas de acordo com as funcionalidades indicadas. As respostas abertas foram examinadas e agrupadas por temas recorrentes, como dificuldades de navegação; clareza das informações; compreensão das sugestões; utilidade percebida, e propostas de alteração.
+
+Por fim, foi realizada uma análise integrada dos resultados do Maze e do Google Forms. Um problema foi considerado mais relevante quando ocorre de maneira recorrente, impedindo ou dificultando a conclusão de uma tarefa; provocando caminhos de navegação inadequados, ou também quando mencionado nas respostas dos participantes. Os resultados foram utilizados para identificar ajustes no protótipo e priorizá-los conforme sua frequência; seu impacto sobre a realização das tarefas, e sua relação com os objetivos do FitTrack.
+
+Os resultados serão apresentados de forma agregada no Capítulo~\ref{cap:proposta-fittrack}. Não serão divulgados nomes, endereços de correio eletrônico ou dados pessoais. Caso seja necessário utilizar algum trecho de resposta aberta, serão removidas informações que possam permitir a identificação de seu autor.
+
+\section{Organização do desenvolvimento}
+\label{sec:organizacao-desenvolvimento}
+
+A adaptação do Scrum mencionada na seção~\ref{sec:metodologia-resumida} corresponde à estratégia geral considerada para orientar a organização do desenvolvimento do FitTrack ao longo das duas etapas do trabalho. No TCC 1, essa adaptação ocorreu de maneira inicial e não cerimonial, acompanhando as necessidades identificadas durante a pesquisa e as orientações acadêmicas. Nessa etapa, foram realizadas atividades de definição de escopo; revisão dos capítulos; levantamento bibliográfico; \textit{benchmarking}; especificação da proposta, e elaboração do protótipo.
+
+Não foram conduzidas formalmente \textit{sprints}; retrospectivas; reuniões de planejamento, ou as demais cerimônias previstas pelo Scrum. Dessa forma, a adaptação adotada no TCC 1 não representa a aplicação integral do \textit{framework}, mas uma orientação flexível para a evolução dos artefatos e para a organização das atividades de acordo com as prioridades do trabalho.
+
+Ainda no TCC 1, foi consolidado um \textit{backlog} preliminar do FitTrack com base nas funcionalidades e nos fluxos do protótipo de alta fidelidade. Os resultados do estudo observacional, obtidos por meio do teste de usabilidade no Maze e do questionário no Google Forms, foram utilizados para identificar ajustes no protótipo e definir as prioridades iniciais de implementação.
+
+No TCC 2, o desenvolvimento será conduzido de forma incremental e iterativa, a partir do \textit{backlog} consolidado na primeira etapa. A ordem de implementação poderá ser refinada conforme as dependências técnicas e o andamento do desenvolvimento. Cada incremento deverá produzir uma parte executável e verificável da solução.
+
+A organização pretendida compreende:
+\begin{enumerate}
+\item implementação de um conjunto relacionado de funcionalidades;
+\item realização de testes;
+\item revisão do incremento;
+\item registro dos resultados e problemas encontrados, e
+\item atualização das prioridades das etapas seguintes.
+\end{enumerate}
+
+O desenvolvimento do SMA deverá começar pelos agentes especializados de alimentação, atividade física e saúde. Em seguida, será implementado o agente orquestrador e realizada a integração com os demais componentes da aplicação.
+
+Como parte do planejamento realizado no TCC 1, prevê-se, para o TCC 2, a combinação de práticas adaptadas de \textit{Scrum} \cite{schwaberSutherland2020} e \textit{Kanban} \cite{colemanEtAl2025}. O desenvolvimento será organizado em \textit{sprints}, com duração a ser definida no início da segunda etapa e reuniões semanais da dupla para acompanhar o progresso, discutir impedimentos e ajustar o trabalho planejado. Os requisitos foram registrados no \textit{Backlog} preliminar do Produto e priorizados pela técnica MoSCoW \cite{agileBusinessConsortium2026}. O andamento das tarefas será acompanhado em um quadro \textit{Kanban} com três colunas: A Fazer (\textit{To Do}), Em Progresso (\textit{Doing}) e Concluído (\textit{Done}).
+
+\section{Planejamento da análise do Sistema Multiagentes (SMA)}
+\label{sec:planejamento-validacao-sma}
+
+A análise do SMA será realizada no TCC 2, após a implementação dos agentes e de sua integração. Nesta etapa do trabalho, apresenta-se somente o planejamento geral, sem estabelecer antecipadamente um protocolo rígido, quantidades definitivas de cenários ou valores mínimos de aceitação.
+
+A avaliação será conduzida em ambiente controlado, utilizando dados sintéticos para representar diferentes combinações de informações relacionadas à alimentação, à atividade física e à saúde. Os cenários deverão incluir tanto situações coerentes; quanto situações de conflito entre as recomendações dos agentes especializados.
+
+Um exemplo de conflito poderá ocorrer quando o agente de atividade física identificar condições para progressão do treinamento; enquanto o agente de saúde detectar sinais associados à recuperação insuficiente. Nesse caso, será avaliado se o agente orquestrador considera as informações recebidas e produz uma resposta coerente com as regras definidas para a integração.
+
+As métricas e os instrumentos de avaliação serão refinados no TCC 2, tomando como referência a arquitetura implementada; a literatura selecionada, e trabalhos anteriores sobre Sistemas Multiagentes. Entre esses trabalhos estão a pesquisa de \citeonline{marques2026}, que utiliza métricas comportamentais e de qualidade do \textit{software} em uma simulação baseada em agentes, e o trabalho de \citeonline{silva2025}, que considera aspectos como adaptabilidade; reutilização; confiabilidade; manutenibilidade, e adequação de blocos relacionados a Sistemas Multiagentes.
+
+A avaliação poderá contemplar quatro dimensões:
+\begin{itemize}
+\item correção funcional: correspondência entre o comportamento esperado e o resultado produzido em cada cenário;
+\item coordenação: capacidade do agente orquestrador de combinar análises e tratar conflitos;
+\item desempenho: tempo necessário para processar os dados e produzir as respostas, e
+\item qualidade do \textit{software}: resultados de testes automatizados e indicadores relacionados à confiabilidade, manutenibilidade, duplicação de código e ocorrência de falhas.
+\end{itemize}
+
+A definição final das métricas dependerá das responsabilidades efetivamente atribuídas a cada agente. No TCC 2, para cada cenário selecionado, serão registrados os dados sintéticos de entrada; o comportamento esperado; o resultado observado, e a versão do SMA avaliada. Sempre que viável, os cenários prioritários serão incorporados aos testes automatizados do projeto, com os respectivos dados de entrada e critérios de verificação.
+
+\section{Fluxo de atividades}
+\label{sec:fluxo-atividades}
+
+O fluxo de atividades foi dividido em duas etapas, seguindo a organização do TCC 1 e do TCC 2. Essa separação permite distinguir as atividades de investigação e planejamento das atividades de implementação e validação.
+
+\subsection{Primeira etapa do trabalho}
+\label{subsec:primeira-etapa-trabalho}
+
+O fluxo da primeira etapa do TCC compreende as seguintes atividades e subprocessos:
+\begin{enumerate}
+\item \textbf{Definir o tema e o problema} (atividade): delimitar o problema relacionado à fragmentação das ferramentas utilizadas no acompanhamento da alimentação, da atividade física e da saúde;
+\item \textbf{Pesquisa bibliográfica} (subprocesso): aplicar a estratégia de busca e os critérios de seleção para identificar os trabalhos que subsidiam a fundamentação teórica;
+\item \textbf{\textit{Benchmarking}} (subprocesso): analisar as aplicações existentes para identificar funcionalidades, limitações e oportunidades para o FitTrack;
+\item \textbf{Definir o suporte tecnológico} (atividade): estudar as tecnologias candidatas e selecionar as ferramentas destinadas ao protótipo, à aplicação e ao SMA;
+\item \textbf{Definir a metodologia} (atividade): classificar a pesquisa e estabelecer os procedimentos de investigação, avaliação e desenvolvimento;
+\item \textbf{Especificar a proposta} (atividade): definir os agentes, suas responsabilidades, os fluxos da aplicação e as funcionalidades previstas;
+\item \textbf{Desenvolvimento do protótipo} (subprocesso): construir o protótipo de alta fidelidade com os principais fluxos do FitTrack;
+\item \textbf{Estudo observacional} (subprocesso): aplicar o teste de usabilidade no Maze e o questionário posterior no Google Forms para coletar dados sobre o uso e a percepção do protótipo;
+\item \textbf{Análise dos resultados} (subprocesso): analisar os dados coletados no estudo observacional e identificar ajustes na proposta;
+\item \textbf{Consolidar e priorizar o \textit{backlog} preliminar} (atividade): organizar as funcionalidades e os ajustes identificados a partir dos fluxos do protótipo e dos resultados do estudo observacional. Classificar os itens pela técnica MoSCoW.
+\item \textbf{Revisar o TCC 1} (atividade): revisar os capítulos e os artefatos produzidos na primeira etapa, e
+\item \textbf{Apresentar o TCC 1} (atividade): preparar e apresentar o trabalho à banca avaliadora.
+\end{enumerate}
+
+A Figura~\ref{fig:fluxo-atividades-tcc1} apresenta o fluxo de atividades e subprocessos da primeira etapa do TCC. Os subprocessos são representados na forma recolhida, indicada pelo marcador (+), e estão associados aos artefatos que orientam sua execução e aos resultados que produzem, por meio das setas tracejadas.
+
+\begin{figure}[H]
+\centering
+\caption{Fluxo de atividades e subprocessos da primeira etapa do TCC}
+\label{fig:fluxo-atividades-tcc1}
+\includegraphics[width=0.82\textwidth,height=0.72\textheight,keepaspectratio]{figuras/Fluxo_TCC1}
+\legend{Fonte: elaborado pelos autores (2026).}
+\end{figure}
+
+\subsection{Segunda etapa do trabalho}
+\label{subsec:segunda-etapa-trabalho}
+
+A segunda etapa compreenderá as seguintes atividades e subprocessos:
+\begin{enumerate}
+\item \textbf{Analisar os apontamentos da banca} (atividade): Examinar as recomendações recebidas na apresentação do TCC 1 e identificar os ajustes necessários na proposta;
+\item \textbf{Refinar as prioridades de implementação} (atividade): Atualizar o \textit{backlog} preliminar do TCC 1 considerando os apontamentos da banca e as dependências técnicas entre os componentes;
+\item \textbf{Implementação da aplicação} (subprocesso): Desenvolver, com base no protótipo e nos requisitos, os módulos de alimentação, atividade física e métricas de saúde;
+\item \textbf{Implementação dos agentes especializados} (subprocesso): Construir os agentes de alimentação, atividade física e saúde conforme as responsabilidades e as regras definidas na arquitetura do SMA;
+\item \textbf{Implementação do agente orquestrador} (subprocesso): Desenvolver a coordenação entre os agentes especializados, incluindo as regras de combinação das análises e de tratamento de conflitos;
+\item \textbf{Integração dos componentes} (subprocesso): Estabelecer a comunicação entre a aplicação, a camada de dados e o SMA;
+\item \textbf{Testes da solução} (subprocesso): Executar testes unitários, de integração e de comportamento dos agentes e registrar seus resultados;
+\item \textbf{Preparar os dados sintéticos} (atividade): Elaborar os perfis e os dados de entrada dos cenários previstos para a análise \textit{in silico};
+\item \textbf{Análise do SMA} (subprocesso): Executar os cenários definidos, registrar os comportamentos observados e coletar as métricas selecionadas para a avaliação;
+\item \textbf{Análise dos resultados} (subprocesso): Comparar os comportamentos esperados e observados, interpretar as métricas e consolidar os resultados e as limitações identificadas;
+\item \textbf{Revisar a monografia} (atividade): Consolidar a documentação da implementação, da análise e dos resultados na versão final do trabalho, e
+\item \textbf{Apresentar o TCC 2} (atividade): Preparar e apresentar o trabalho à banca avaliadora.
+\end{enumerate}
+
+A Figura~\ref{fig:fluxo-atividades-tcc2} apresenta o fluxo de atividades e subprocessos da segunda etapa. Os subprocessos são representados na forma recolhida pelo marcador (+). As associações tracejadas indicam os artefatos que orientam a execução das etapas e os resultados produzidos.
+
+\newpage
+\begin{figure}[H]
+\centering
+\caption{Fluxo de atividades e subprocessos da segunda etapa do TCC}
+\label{fig:fluxo-atividades-tcc2}
+\includegraphics[width=0.86\textwidth,height=0.78\textheight,keepaspectratio]{figuras/Fluxo_TCC2}
+\legend{Fonte: elaborado pelos autores (2026).}
+\end{figure}
+
+A implementação da aplicação poderá avançar em paralelo à implementação do SMA. No ramo do SMA, a implementação do agente orquestrador sucederá a dos agentes especializados. Os testes e a atualização da monografia ocorrerão ao longo dos incrementos. No fluxo geral, o subprocesso de testes após a integração reúne as verificações da solução integrada que antecedem a validação do SMA.
+
+\section{Cronograma}
+\label{sec:cronograma}
+
+Os Quadros~\ref{qua:cronograma-tcc1} e~\ref{qua:cronograma-tcc2} apresentam os cronogramas da primeira e da segunda etapas do trabalho, respectivamente. As atividades e os subprocessos foram distribuídos por mês, em conformidade com o fluxo descrito na seção~\ref{sec:fluxo-atividades}.
+
+O cronograma da primeira etapa contempla o período do TCC 1.
+
+\begin{quadro}[H]
+\centering
+\caption{Cronograma de tarefas e subprocessos da primeira etapa do TCC}
+\label{qua:cronograma-tcc1}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}X|*{5}{>{\centering\arraybackslash}p{0.10\textwidth}|}}
+\hline
+\textbf{Tarefa ou subprocesso} & \textbf{Ago./26} & \textbf{Set./26}
+& \textbf{Out./26} & \textbf{Nov./26} & \textbf{Dez./26} \\ \hline
+Definir o tema, o problema e a proposta inicial & X & & & & \\ \hline
+Pesquisa bibliográfica (subprocesso) & X & X & X & X & \\ \hline
+\textit{Benchmarking} de aplicações (subprocesso) & X & X & & & \\ \hline
+Redigir e revisar a introdução & X & X & X & X & \\ \hline
+Redigir e revisar o referencial teórico & & X & X & X & \\ \hline
+Definir e documentar o suporte tecnológico & & X & X & X & \\ \hline
+Definir e documentar a metodologia & & X & X & X & \\ \hline
+Especificar a proposta & & & X & X & \\ \hline
+Desenvolvimento do protótipo (subprocesso) & & & X & X & \\ \hline
+Estudo observacional (subprocesso) & & & & X & \\ \hline
+Análise dos resultados (subprocesso) & & & & X & \\ \hline
+Consolidar e priorizar o \textit{backlog} preliminar & & & & X & \\ \hline
+Revisar o TCC 1 & & & & X & X \\ \hline
+Preparar e apresentar o TCC 1 & & & & & X \\ \hline
+\end{tabularx}
+\legend{Fonte: elaborado pelos autores (2026).}
+\end{quadro}
+
+O cronograma da segunda etapa é preliminar e deverá ser ajustado de acordo com o calendário acadêmico e com os apontamentos da banca do TCC 1.
+
+\begin{quadro}[H]
+\centering
+\caption{Cronograma preliminar de tarefas e subprocessos da segunda etapa do TCC}
+\label{qua:cronograma-tcc2}
+\scriptsize
+\setlength{\tabcolsep}{2pt}
+\begin{tabularx}{\textwidth}{|>{\raggedright\arraybackslash}X|*{5}{>{\centering\arraybackslash}p{0.10\textwidth}|}}
+\hline
+\textbf{Tarefa ou subprocesso} & \textbf{Mar./27} & \textbf{Abr./27}
+& \textbf{Mai./27} & \textbf{Jun./27} & \textbf{Jul./27} \\ \hline
+Analisar os apontamentos da banca & X & & & & \\ \hline
+Refinar as prioridades de implementação & X & X & & & \\ \hline
+Implementação da aplicação (subprocesso) & X & X & X & X & \\ \hline
+Implementação dos agentes especializados (subprocesso) & & X & X & & \\ \hline
+Implementação do agente orquestrador (subprocesso) & & & X & X & \\ \hline
+Integração dos componentes (subprocesso) & & & X & X & \\ \hline
+Testes da solução (subprocesso) & & X & X & X & \\ \hline
+Preparar os dados sintéticos & & & X & X & \\ \hline
+Análise do SMA (subprocesso) & & & & X & \\ \hline
+Análise dos resultados (subprocesso) & & & & X & X \\ \hline
+Atualizar e revisar a monografia & X & X & X & X & X \\ \hline
+Preparar e apresentar o TCC 2 & & & & & X \\ \hline
+\end{tabularx}
+\legend{Fonte: elaborado pelos autores (2026).}
+\end{quadro}
+
+\section{Considerações finais}
+\label{sec:consideracoes-finais-metodologia}
+
+Este capítulo apresentou a metodologia definida para a realização do trabalho. A pesquisa foi classificada como aplicada, exploratória e descritiva, com abordagem qualitativa e quantitativa.
+
+A pesquisa bibliográfica foi estruturada a partir dos temas centrais do trabalho e conduzida por meio do Google Acadêmico e do Portal de Periódicos CAPES. O \textit{benchmarking} complementou essa investigação ao permitir a observação de aplicações existentes; enquanto o estudo observacional foi definido para compreender o público-alvo e avaliar o protótipo de alta fidelidade.
+
+Também foi esclarecida a separação entre as avaliações previstas para as duas etapas. Na primeira etapa do trabalho, foi avaliada a proposta por meio do estudo observacional e da interação dos participantes com o protótipo. Na segunda etapa do trabalho, após a implementação, o SMA será avaliado tecnicamente por meio de cenários controlados e dados sintéticos.
+
+Por fim, foram apresentados a organização pretendida para o desenvolvimento; o planejamento geral da validação do SMA; os fluxos de atividades, e os cronogramas das duas etapas. Esses elementos orientam a execução do trabalho, mas poderão ser atualizados conforme os apontamentos da banca e as necessidades identificadas durante a implementação.

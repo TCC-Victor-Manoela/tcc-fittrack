@@ -3,6 +3,9 @@
 \usepackage{fixos/customizacoes}
 
 % https://tex.stackexchange.com/questions/413687/how-to-show-label-names-on-list-of-custom-floats-created-with-float-package-and
+\newfloat{quadro}{htbp}{loq}
+\floatname{quadro}{Quadro}
+
 \newfloat{code}{htbp}{loc}
 \floatname{code}{Código}
 
@@ -14,6 +17,7 @@
 
 % https://tex.stackexchange.com/questions/22751/how-to-force-table-caption-on-top#:~:text=Even%20with%20the%20%5Ccaption%20command,package%20and%20its%20%5Cfloatsetup%20macro.
 \floatstyle{plaintop}
+\restylefloat{quadro}
 \restylefloat{code}
 
 \input{editaveis/informacoes}
@@ -23,15 +27,18 @@
 \begin{document}
 
 \frenchspacing 
+\let\cleardoublepageoriginal\cleardoublepage
+\let\cleardoublepage\clearpage
 \imprimircapa
 \imprimirfolhaderosto*
 
 \input{fixos/fichaCatalografica}
 % \input{editaveis/errata}
 \input{fixos/folhaDeAprovacao}
+% Elementos opcionais pendentes de conteúdo dos autores:
 \input{editaveis/dedicatoria}
 \input{editaveis/agradecimentos}
-\input{editaveis/epigrafe}
+% \input{editaveis/epigrafe}
 \input{editaveis/resumo}
 \input{editaveis/abstract}
 \input{fixos/listasAutomaticas}
@@ -39,15 +46,19 @@
 % \input{editaveis/simbolos}
 \input{fixos/indiceAutomatico}
 
+\let\cleardoublepage\cleardoublepageoriginal
 \textual
+\raggedbottom
 
 \input{editaveis/introducao}
 \input{editaveis/referencial-teorico}
-\input{editaveis/suporte.tex}
-\input{editaveis/metodologia.tex}
-\input{editaveis/proposta.tex}
-\input{editaveis/resultados.tex}
-\input{editaveis/conclusao.tex}
+\input{editaveis/suporte}
+\input{editaveis/metodologia}
+\input{editaveis/proposta}
+\input{editaveis/status-trabalho}
+% Capítulos seguintes aguardam migração do conteúdo definitivo:
+% \input{editaveis/resultados.tex}
+% \input{editaveis/conclusao.tex}
 % \input{editaveis/aspectosgerais}
 % \input{editaveis/consideracoes}
 % \input{editaveis/textoepostexto}
@@ -56,10 +67,12 @@
 
 \bookmarksetup{startatroot} 
 
+\flushbottom
 \postextual
 
 \bibliography{bibliografia} 
-\input{editaveis/apendices}
+\input{editaveis/apendice-a}
+% \input{editaveis/apendices}
 % \input{editaveis/anexos}
 \printindex
 
